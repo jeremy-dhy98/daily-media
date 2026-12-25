@@ -1,0 +1,152 @@
+name: Publish
+# Started by cron-job.org only. Never add pull_request triggers: these runs hold your logins.
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        type: choice
+        options: [youtube, poster]
+        required: true
+      start:
+        description: "First run only: what to do with media already made"
+        type: choice
+        options: [normal, first-run-post-them, first-run-skip-them]
+        default: normal
+      args:
+        description: "poster only, e.g. --dry-run"
+        default: ""
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: publish-${{ inputs.target }}
+  cancel-in-progress: false
+
+env:
+  PYTHONUTF8: "1"
+  OUT: C:\Users\Jeremy\Desktop\Yt_Outputs
+
+jobs:
+  publish:
+    runs-on: windows-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install --prefer-binary google-api-python-client google-auth-oauthlib google-auth-httplib2 httplib2 pillow cloudinary python-dotenv requests pymupdf
+
+      - name: Restore the queue
+        id: queue
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            C:\Users\Jeremy\Desktop\Yt_Outputs
+            youtube/queue
+            youtube/failed
+            youtube/state
+            youtube/upload_state
+            poster/*.json
+            poster/last_success.txt
+          key: q-${{ inputs.target }}-${{ github.run_id }}
+          restore-keys: q-${{ inputs.target }}-
+
+      - name: Refuse to start with a lost queue (it could post things twice)
+        if: inputs.start == 'normal' && steps.queue.outputs.cache-matched-key == ''
+        shell: pwsh
+        run: throw "No saved queue. Run once with start = first-run-post-them or first-run-skip-them."
+
+      - name: Collect new media
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          New-Item -ItemType Directory -Force $env:OUT | Out-Null
+          if ("${{ inputs.start }}" -eq "first-run-skip-them") {
+            gh run list --workflow daily-media.yml --status completed --limit 50 --json databaseId --jq ".[].databaseId" | Add-Content "$env:OUT\.pulled_runs"
+          } else {
+            ./pull_media.ps1 -Repo "${{ github.repository }}" -Out $env:OUT
+          }
+          $keep = if ("${{ inputs.target }}" -eq "youtube") { 'youtube_(ready_tutorial|short_teaser)|^poem_tiktok_vertical|^\.' } else { '(tiktok|pdf)_ready_tutorial|^\.' }
+          Get-ChildItem $env:OUT -File -Force | Where-Object { $_.Name -notmatch $keep } | Remove-Item -Force
+          Get-ChildItem $env:OUT -Force | Select-Object -ExpandProperty Name
+          exit 0
+
+      # ---------- YouTube ----------
+      - name: Upload to YouTube
+        if: inputs.target == 'youtube'
+        shell: bash
+        env:
+          CONFIG: ${{ secrets.YT_CONFIG_JSON }}
+          CLIENT: ${{ secrets.YT_CLIENT_SECRET_JSON }}
+          TOKEN_PY: ${{ secrets.YT_TOKEN_PYTHON_JSON }}
+          TOKEN_PO: ${{ secrets.YT_TOKEN_POETRY_JSON }}
+        run: |
+          mkdir -p youtube/tokens
+          printf '%s' "$CONFIG"   > youtube/config.json
+          printf '%s' "$CLIENT"   > youtube/client_secret.json
+          printf '%s' "$TOKEN_PY" > youtube/tokens/python.json
+          printf '%s' "$TOKEN_PO" > youtube/tokens/poetry.json
+          YT_SCRIPT_DIR="$GITHUB_WORKSPACE/youtube" python youtube/run_youtube_pc.py
+
+      # ---------- Poster ----------
+      - name: Get today's Manim renders
+        if: inputs.target == 'poster'
+        continue-on-error: true
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.BUNDLE_TOKEN }}
+          APOD_REPO: ${{ vars.APOD_REPO }}
+        run: |
+          id=$(gh api "repos/$APOD_REPO/actions/artifacts?name=tiktok-bundle&per_page=10" --jq '[.artifacts[] | select(.expired|not)][0].id')
+          gh api "repos/$APOD_REPO/actions/artifacts/$id/zip" > "$RUNNER_TEMP/b.zip"
+          7z x "$RUNNER_TEMP/b.zip" -o"$RUNNER_TEMP/b" -y > /dev/null
+          dest="/c/Users/Jeremy/Desktop/manim/Output/videos"; mkdir -p "$dest"
+          cp -rp "$RUNNER_TEMP"/b/manim/. "$dest/"
+
+      - name: Install ffmpeg
+        if: inputs.target == 'poster'
+        run: choco install ffmpeg -y --no-progress
+
+      - name: Post the tutorial
+        if: inputs.target == 'poster'
+        shell: bash
+        env:
+          SECRETS_ENV: ${{ secrets.POSTER_SECRETS_ENV }}
+          INPUT_ARGS: ${{ inputs.args }}
+          POSTER_MAX_VIDEOS_PER_RUN: "1"
+          POSTER_PARK_AFTER_FAILS: "3"
+          FACEBOOK_RETRY_PRESET: veryfast
+          CAROUSEL_WAIT_FOR_TIKTOK: "0"
+        run: |
+          last=$(cat poster/last_success.txt 2>/dev/null || true)
+          if [ -n "$last" ] && [ $(( ($(date +%s) - last) / 3600 )) -lt 40 ]; then echo "Posted less than 2 days ago: skipping."; exit 0; fi
+          printf '%s\n' "$SECRETS_ENV" | tr -d '\r' > poster/secrets.env
+          # hide every value in the public log
+          grep -E '^[A-Z0-9_]*(TOKEN|SECRET|KEY)[A-Z0-9_]*=' poster/secrets.env | cut -d= -f2- | tr -d "\"'" | while read -r v; do [ -n "$v" ] && echo "::add-mask::$v"; done || true
+          cd poster
+          set +e
+          python tutorial_poster_advanced.py --no-edit-json $INPUT_ARGS 2>&1 | tee run.log
+          code=${PIPESTATUS[0]}
+          status=$(grep -oE 'POSTER_STATUS: *[a-z_]+' run.log | tail -1 | awk '{print $2}')
+          echo "status=$status exit=$code"
+          [ "$status" = "nothing_to_post" ] && exit 0
+          [ "$status" = "ok" ] && [ "$code" = 0 ] || exit 1
+          case "$INPUT_ARGS" in *--dry-run*) ;; *) date +%s > last_success.txt ;; esac
+
+      - name: Save the queue
+        if: always() && steps.queue.outcome == 'success' && (inputs.start != 'normal' || steps.queue.outputs.cache-matched-key != '')
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            C:\Users\Jeremy\Desktop\Yt_Outputs
+            youtube/queue
+            youtube/failed
+            youtube/state
+            youtube/upload_state
+            poster/*.json
+            poster/last_success.txt
+          key: q-${{ inputs.target }}-${{ github.run_id }}
