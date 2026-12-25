@@ -5,3 +5,5 @@ __pycache__/
 assets/
 raw_media_ready/
 *.log
+
+workflow_progress*.json
