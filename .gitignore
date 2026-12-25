@@ -1,0 +1,7 @@
+*.env
+.env
+__pycache__/
+*.mp4
+assets/
+raw_media_ready/
+*.log

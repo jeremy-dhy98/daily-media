@@ -1,0 +1,115 @@
+name: Daily media
+# Started by cron-job.org (workflow_dispatch) only. Never add pull_request triggers: this run holds secrets.
+on:
+  workflow_dispatch:
+    inputs:
+      args:
+        description: "daily_workflow.py arguments, e.g. --only poetry"
+        required: false
+        default: ""
+
+permissions:
+  contents: write          # to save progress on the pipeline-state branch
+
+concurrency:
+  group: daily-media
+  cancel-in-progress: false
+
+env:
+  PYTHONUTF8: "1"
+  DESK: C:\Users\Jeremy\Desktop          # the scripts expect this path
+
+jobs:
+  make:
+    runs-on: windows-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4          # fails if the branch is missing, so progress can't silently restart
+        with:
+          ref: pipeline-state
+          path: _state
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: python -m pip install --prefer-binary -r requirements.txt
+      - run: choco install ffmpeg -y --no-progress
+
+      - uses: actions/cache@v4             # compressed videos and upload records used by compress_local.py
+        with:
+          path: backend/raw_media_ready
+          key: raw-media-${{ github.run_id }}
+          restore-keys: raw-media-
+
+      - name: Restore progress
+        shell: bash
+        run: |
+          out="/c/Users/Jeremy/Desktop/Yt_Outputs"; mkdir -p "$out" backend/raw_media_ready
+          for f in workflow_progress.json captions.json example_history.json; do [ -f "_state/$f" ] && cp "_state/$f" . ; done
+          for f in yt_output_counter.txt .poem_counter used_poems.json .format_state.json .last_theme .last_music; do [ -f "_state/$f" ] && cp "_state/$f" "$out/"; done
+          [ -f _state/upload_tracker.json ] && cp _state/upload_tracker.json backend/raw_media_ready/
+          [ -f workflow_progress.json ] && [ -f "$out/yt_output_counter.txt" ] || { echo "::error::Seed the pipeline-state branch first"; exit 1; }
+
+      - name: Fetch the APOD, quote and Bing sources for compress_local.py
+        continue-on-error: true          # a missing card must not stop the tutorial
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.BUNDLE_TOKEN }}
+          APOD_REPO: ${{ vars.APOD_REPO }}       # owner/name of the repo that runs "APOD dispatch"
+        run: |
+          set -e
+          desk="/c/Users/Jeremy/Desktop"
+          sv="$desk/StellarViewsDaily"
+          quote="$desk/manim/Output/videos/spectacular_pro/1080p60"
+          apod="$desk/PROJECTS/TUTOR_001/TUTORIALS_MOTIVATION/apod_media/archive"
+          mkdir -p "$sv" "$quote" "$apod"
+          [ -d static ] && cp static/* "$sv/"          # logo.jpg, bg1-3.png
+          id=$(gh api "repos/$APOD_REPO/actions/artifacts?name=tiktok-bundle&per_page=10" --jq '[.artifacts[] | select(.expired|not)][0].id')
+          gh api "repos/$APOD_REPO/actions/artifacts/$id/zip" > "$RUNNER_TEMP/bundle.zip"
+          b="$RUNNER_TEMP/bundle"; unzip -q -o "$RUNNER_TEMP/bundle.zip" -d "$b"     # unzip keeps file times
+          cp -p "$b"/StellarViewsDaily/bing_media.mp4 "$sv/" || echo "::warning::No Bing video in the bundle"
+          cp -p "$b"/manim/spectacular_pro/1080p60/*.mp4 "$quote/" || echo "::warning::No quote video in the bundle"
+          cp -rp "$b"/apod_archive/* "$apod/" || echo "::warning::No APOD folder in the bundle"
+
+      - name: Drop old stream zips
+        shell: bash
+        run: rm -f backend/raw_media_ready/*.zip
+
+      - name: Make the media
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          JAMENDO_CLIENT_ID: ${{ secrets.JAMENDO_CLIENT_ID }}
+          CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
+          CLOUDINARY_API_KEY: ${{ secrets.CLOUDINARY_API_KEY }}
+          CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
+        run: python daily_workflow.py ${{ github.event.inputs.args }}
+
+      - name: Hand the outputs to the other workflows
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-media
+          path: |
+            C:\Users\Jeremy\Desktop\Yt_Outputs\*.mp4
+            C:\Users\Jeremy\Desktop\Yt_Outputs\*.txt
+            C:\Users\Jeremy\Desktop\Yt_Outputs\*.json
+            C:\Users\Jeremy\Desktop\Yt_Outputs\*.pdf
+            !C:\Users\Jeremy\Desktop\Yt_Outputs\used_poems.json
+            !C:\Users\Jeremy\Desktop\Yt_Outputs\yt_output_counter.txt
+          retention-days: 14
+          if-no-files-found: warn
+
+      - name: Save progress
+        if: always()
+        shell: bash
+        run: |
+          out="/c/Users/Jeremy/Desktop/Yt_Outputs"
+          for f in workflow_progress.json captions.json example_history.json backend/raw_media_ready/upload_tracker.json "$out/yt_output_counter.txt" "$out/.poem_counter" "$out/used_poems.json" "$out/.format_state.json" "$out/.last_theme" "$out/.last_music"; do [ -f "$f" ] && cp "$f" _state/; done
+          cd _state
+          git config user.name github-actions; git config user.email actions@github.com
+          git add -A; git diff --cached --quiet || { git commit -m "progress"; git push; }
