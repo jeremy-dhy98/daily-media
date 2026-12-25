@@ -93,19 +93,35 @@ jobs:
           YT_SCRIPT_DIR="$GITHUB_WORKSPACE/youtube" python youtube/run_youtube_pc.py
 
       # ---------- Poster ----------
-      - name: Get today's Manim renders
+      - name: Get the latest Manim renders packaged by APOD
+        id: manim
         if: inputs.target == 'poster'
-        continue-on-error: true
+        continue-on-error: true          # the tutorial still posts; the last step turns the run red
         shell: bash
         env:
           GH_TOKEN: ${{ secrets.BUNDLE_TOKEN }}
           APOD_REPO: ${{ vars.APOD_REPO }}
         run: |
-          id=$(gh api "repos/$APOD_REPO/actions/artifacts?name=tiktok-bundle&per_page=10" --jq '[.artifacts[] | select(.expired|not)][0].id')
+          set -eo pipefail
+          latest=$(gh api "repos/$APOD_REPO/actions/artifacts?name=tiktok-bundle&per_page=10" --jq '[.artifacts[] | select(.expired|not)] | sort_by(.created_at) | last | "\(.id) \(.created_at)"')
+          read -r id created <<< "$latest"
+          [ "$id" != "null" ] || { echo "::error::No unexpired tiktok-bundle in $APOD_REPO"; exit 1; }
+          age=$(( ($(date +%s) - $(date -d "$created" +%s)) / 3600 ))
+          echo "Using the APOD bundle from $created (${age} h old)"
+          [ "$age" -le 26 ] || echo "::warning::The bundle is ${age} h old: the last APOD run did not package one."
           gh api "repos/$APOD_REPO/actions/artifacts/$id/zip" > "$RUNNER_TEMP/b.zip"
           7z x "$RUNNER_TEMP/b.zip" -o"$RUNNER_TEMP/b" -y > /dev/null
-          dest="/c/Users/Jeremy/Desktop/manim/Output/videos"; mkdir -p "$dest"
-          cp -rp "$RUNNER_TEMP"/b/manim/. "$dest/"
+          dest="/c/Users/Jeremy/Desktop/manim/Output/videos"
+          missing=0
+          for s in enhanced_wth_bgvid_advanced spectacular_bgvid_advanced spectacular_pro; do
+            mkdir -p "$dest/$s/1080p60"
+            if cp -p "$RUNNER_TEMP/b/manim/$s/1080p60/"*.mp4 "$dest/$s/1080p60/" 2>/dev/null; then
+              ls -l --time-style=long-iso "$dest/$s/1080p60"
+            else
+              echo "::warning::No render for $s in the bundle"; missing=1
+            fi
+          done
+          exit $missing
 
       - name: Install ffmpeg
         if: inputs.target == 'poster'
@@ -150,3 +166,10 @@ jobs:
             poster/*.json
             poster/last_success.txt
           key: q-${{ inputs.target }}-${{ github.run_id }}
+
+      - name: Report missing Manim renders
+        if: always() && steps.manim.outcome == 'failure'
+        shell: bash
+        run: |
+          echo "::error::Some Manim renders were not available. See the Manim step above."
+          exit 1

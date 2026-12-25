@@ -7,7 +7,7 @@ if ($LASTEXITCODE) { throw "Could not list runs" }
 foreach ($id in ($ids | Sort-Object { [long]$_ })) {
     if ($seen -contains $id) { continue }
     $tmp = Join-Path $env:TEMP "media_$id"
-    gh run download $id --repo $Repo -n daily-media -D $tmp
+    foreach ($try in 1..5) { Remove-Item $tmp -Recurse -Force -ErrorAction SilentlyContinue; gh run download $id --repo $Repo -n daily-media -D $tmp; if ($LASTEXITCODE -eq 0) { break }; Start-Sleep 20 }
     if ($LASTEXITCODE) { Write-Warning "No media from run $id"; continue }
     Copy-Item "$tmp\*" $Out -Recurse -Force
     Add-Content $seenFile $id
