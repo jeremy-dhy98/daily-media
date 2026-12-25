@@ -68,7 +68,7 @@ jobs:
           [ -d static ] && cp static/* "$sv/"          # logo.jpg, bg1-3.png
           id=$(gh api "repos/$APOD_REPO/actions/artifacts?name=tiktok-bundle&per_page=10" --jq '[.artifacts[] | select(.expired|not)][0].id')
           gh api "repos/$APOD_REPO/actions/artifacts/$id/zip" > "$RUNNER_TEMP/bundle.zip"
-          b="$RUNNER_TEMP/bundle"; unzip -q -o "$RUNNER_TEMP/bundle.zip" -d "$b"     # unzip keeps file times
+          b="$RUNNER_TEMP/bundle"; 7z x "$RUNNER_TEMP/bundle.zip" -o"$b" -y > /dev/null     # 7z keeps file times
           cp -p "$b"/StellarViewsDaily/bing_media.mp4 "$sv/" || echo "::warning::No Bing video in the bundle"
           cp -p "$b"/manim/spectacular_pro/1080p60/*.mp4 "$quote/" || echo "::warning::No quote video in the bundle"
           cp -rp "$b"/apod_archive/* "$apod/" || echo "::warning::No APOD folder in the bundle"
