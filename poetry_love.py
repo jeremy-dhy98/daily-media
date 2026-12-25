@@ -159,7 +159,12 @@ if not ELEVEN_KEY:
 def get_next_output_path(base_dir=None, start_counter=50):
     dest_dir = Path(base_dir) if base_dir else OUTPUT_DIR
     dest_dir.mkdir(parents=True, exist_ok=True)
-    counter = start_counter
+    # .poem_counter keeps numbering going on a fresh runner, where earlier poems are not on disk
+    counter_file = dest_dir / ".poem_counter"
+    try:
+        counter = max(start_counter, int(counter_file.read_text().strip()) + 1)
+    except Exception:
+        counter = start_counter
     while True:
         target_path = dest_dir / f"poem_tiktok_vertical_{counter}.mp4"
         if not target_path.exists():
