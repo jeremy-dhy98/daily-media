@@ -1,0 +1,1547 @@
+[
+  {
+    "topic": "Can you explain what is Python programming language, why it is popular for data science, and show basic example use cases?",
+    "pdf_name": "explain_what_is_python_programming_language_why_it_is_popular_for_data_science_and_show_basic_example_use_cases.pdf",
+    "created_time": "2026-09-09T08:46:52.559002+00:00",
+    "caption": "Can you explain what is Python programming language, why it is popular for data science, and show basic example use cases?",
+    "model": "automated",
+    "order": 120
+  },
+  {
+    "topic": "Can you explain what is Python programming language, why it is popular for data science, and show basic example use cases?",
+    "pdf_name": "can_you_explain_what_is_python_programming_languag.pdf",
+    "created_time": "2026-09-09T11:49:54",
+    "caption": "Ever wondered why Python is the absolute go-to language for data science? In this comprehensive tutorial, we break down exactly what makes Python so popular and show you how to get started. You will discover Pythons clean, beginner-friendly syntax, learn how to manipulate datasets using the powerful Pandas library, and see how to bring your data to life with Matplotlib visualizations. Whether you are completely new to programming or looking to transition into data analytics, this step-by-step guide is the perfect place to start. Click the link to watch the tutorial and kickstart your data journey today. #Python #DataScience #LearnToCode #Programming #DataAnalytics",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what is Python programming language, why it is popular for data science, and show basic example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-09T10:17:01+00:00",
+    "caption": "Ever wondered why Python is the absolute gold standard for data science and analytics? In our latest tutorial, we break down exactly what Python is, why top tech companies rely on it, and how you can use it with basic, real-world examples. Whether you are a complete beginner or looking to upgrade your tech skills, this guide will give you the perfect foundation to start coding with confidence. Click the link to watch the full tutorial and take your first step into the world of data. #Python #DataScience #CodingForBeginners #TechTutorial #LearnPython",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what is Python programming language, why it is popular for data science, and show basic example use cases?",
+    "pdf_name": "explain_what_is_python_programming_language_why_it_is_popular_for_data_science_and_show_basic_example_use_cases.pdf",
+    "created_time": "2026-09-09T21:25:03.305334+00:00",
+    "caption": "Can you explain what is Python programming language, why it is popular for data science, and show basic example use cases?",
+    "model": "automated",
+    "order": 121
+  },
+  {
+    "topic": "Can you explain what is Python programming language, why it is popular for data science, and show basic example use cases?",
+    "pdf_name": "can_you_explain_what_is_python_programming_languag.pdf",
+    "created_time": "2026-09-10T00:29:05",
+    "caption": "Ever wondered why Python is the undisputed king of data science? In our latest tutorial, we break down exactly what Python is and why its powerful ecosystem of libraries like Pandas and NumPy makes it the ultimate tool for data professionals. You will get a hands-on look at a practical coding example, walking through how to inspect, clean, and analyze a real-world sales dataset. Whether you are a complete beginner or looking to sharpen your analytics skills, this guide provides the perfect foundation to start transforming raw data into actionable insights. Click the link below to watch the full tutorial and start your data journey today. #Python #DataScience #DataAnalytics #LearnToCode #Pandas",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain how to set up a Python environment using Jupyter Notebooks and Google Colab and show their example use cases?",
+    "pdf_name": "explain_how_to_set_up_a_python_environment_using_jupyter_notebooks_and_google_colab_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-09-09T21:55:02.150883+00:00",
+    "caption": "Can you explain how to set up a Python environment using Jupyter Notebooks and Google Colab and show their example use cases?",
+    "model": "automated",
+    "order": 120
+  },
+  {
+    "topic": "Can you explain how to set up a Python environment using Jupyter Notebooks and Google Colab and show their example use cases?",
+    "pdf_name": "can_you_explain_how_to_set_up_a_python_environment.pdf",
+    "created_time": "2026-09-10T00:57:46",
+    "caption": "Stop wasting time on complex software installations and start coding in Python today. In our latest tutorial, we show you how to quickly set up your Python environment using two of the most powerful tools in data science: Jupyter Notebooks and Google Colab. You will learn the key differences between a local and a cloud-based setup, along with practical, hands-on examples using pandas and numpy for interactive data analysis. Whether you want to build projects locally or collaborate in the cloud with zero setup, this step-by-step guide has everything you need to build momentum. Click the link to watch the full tutorial and launch your first notebook today.\n\n#Python #DataScience #JupyterNotebook #GoogleColab #CodingForBeginners",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain how to set up a Python environment using Jupyter Notebooks and Google Colab and show their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-09T23:34:21+00:00",
+    "caption": "Want to start coding in Python but not sure where to set up your workspace? Choosing the right environment can make or break your learning journey. In this step-by-step tutorial, we break down how to set up Jupyter Notebooks for local power and Google Colab for instant cloud coding. We also walk you through real-world use cases for both so you can choose the perfect tool for your projects. Click the link to watch the full guide and kickstart your Python development today.\n\n#Python #JupyterNotebook #GoogleColab #CodingTutorial #DataScience",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain how the print and input functions work in python and show their example use cases?",
+    "pdf_name": "explain_how_the_print_and_input_functions_work_in_python_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-09-10T21:55:04.302217+00:00",
+    "caption": "Can you explain how the print and input functions work in python and show their example use cases?",
+    "model": "automated",
+    "order": 119
+  },
+  {
+    "topic": "Can you explain how the print and input functions work in python and show their example use cases?",
+    "pdf_name": "can_you_explain_how_the_print_and_input_functions.pdf",
+    "created_time": "2026-09-11T01:04:10",
+    "caption": "Every great Python program starts with a conversation. In this tutorial, we break down the absolute essentials of user interaction in Python: the print and input functions. You will learn how to display clean, dynamic outputs using f-strings and capture user data seamlessly. We also cover crucial tips like handling data types so your interactive scripts run without a hitch. Whether you are just starting your coding journey or refreshing your basics, this quick guide will help you build programs that actually talk back. Watch the full tutorial now to start coding, and let us know in the comments what you are building today!\n\n#PythonProgramming #LearnToCode #PythonTutorial #CodingBasics #ProgrammingForBeginners",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain how the print and input functions work in python and show their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-11T00:01:56+00:00",
+    "caption": "Ever wonder how to make your Python programs truly interactive? In this quick tutorial, we break down the two most essential functions every beginner needs to know: print and input. You will learn how to display information to your users and capture their responses to build dynamic, real-world scripts. Whether you are writing your very first line of code or looking for a solid refresher, this step-by-step guide will help you master the basics of Python output and input. Watch the full video now to level up your coding skills and start building interactive programs today. #PythonProgramming #LearnPython #CodingTips #PythonTutorial #CodeNewbie",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what are comments, indentation, and python syntax rules and show their example use cases?",
+    "pdf_name": "explain_what_are_comments_indentation_and_python_syntax_rules_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-09-11T23:39:32.198771+00:00",
+    "caption": "Can you explain what are comments, indentation, and python syntax rules and show their example use cases?",
+    "model": "automated",
+    "order": 118
+  },
+  {
+    "topic": "Can you explain what are comments, indentation, and python syntax rules and show their example use cases?",
+    "pdf_name": "can_you_explain_what_are_comments_indentation_and.pdf",
+    "created_time": "2026-09-12T03:16:47",
+    "caption": "One misplaced space can completely break your Python program. While Python is famous for its clean and readable style, mastering its fundamental rules—like indentation, comments, and basic syntax—is crucial to writing code that actually runs. In this tutorial, we break down how Python uses consistent whitespace instead of messy curly braces to define code blocks, and how to effectively use comments so your code is easy for anyone to understand. Whether you are just starting out or looking to brush up on the essentials, this guide will help you write cleaner, error-free code from day one. Click the link to watch the full tutorial and level up your Python skills today! #PythonProgramming #CodingBeginner #LearnPython #CleanCode #ProgrammingTips",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what are comments, indentation, and python syntax rules and show their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-12T01:52:50+00:00",
+    "caption": "Master the unwritten rules of Python and write clean, error-free code from day one. In this tutorial, we break down the absolute essentials of Python syntax, including the power of comments, the critical importance of indentation, and key formatting rules with practical, real-world examples. Whether you are just starting out or looking to brush up on your skills, this guide will help you write readable, professional code and avoid common mistakes. Click the link to watch the full video and build a solid foundation for your programming journey. #PythonProgramming #LearnToCode #CodingBasics #PythonSyntax #TechTutorials",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what are variables, variable naming rules, and dynamic typing in python and show their example use cases?",
+    "pdf_name": "explain_what_are_variables_variable_naming_rules_and_dynamic_typing_in_python_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-09-12T22:27:42.517392+00:00",
+    "caption": "Can you explain what are variables, variable naming rules, and dynamic typing in python and show their example use cases?",
+    "model": "automated",
+    "order": 117
+  },
+  {
+    "topic": "Can you explain what are variables, variable naming rules, and dynamic typing in python and show their example use cases?",
+    "pdf_name": "can_you_explain_what_are_variables_variable_naming.pdf",
+    "created_time": "2026-09-13T01:31:32",
+    "caption": "Master the absolute building blocks of Python coding in just a few minutes. Ever wonder how Python stores data behind the scenes, or why some variable names cause unexpected syntax errors? In this new tutorial, we break down Python variables, the essential naming rules to follow, and how dynamic typing gives Python its famous flexibility. Understanding these core concepts is the secret to writing clean, professional code that works every time. Watch the full tutorial now to build your foundation and start coding with confidence. #PythonProgramming #LearnToCode #CodingForBeginners #PythonTutorial #DeveloperSkills",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what are variables, variable naming rules, and dynamic typing in python and show their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-13T04:25:59+00:00",
+    "caption": "Ever wondered how Python handles data behind the scenes? Dive into the essentials with our latest tutorial where we break down variables, explain Python's variable naming rules, and demystify dynamic typing. Mastering these core concepts isn't just about syntax; it's about writing clean, efficient, and robust Python code. Get ready to strengthen your foundation and see practical examples! Watch the full video to truly understand these powerful features. #Python #Variables #DynamicTyping #PythonProgramming #CodeEasier #PythonForBeginners",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you explain what are basic primitive data types in python integers floats booleans strings and show their example use cases?",
+    "pdf_name": "explain_what_are_basic_primitive_data_types_in_python_integers_floats_booleans_strings_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-09-13T23:28:56.997536+00:00",
+    "caption": "Can you explain what are basic primitive data types in python integers floats booleans strings and show their example use cases?",
+    "model": "automated",
+    "order": 116
+  },
+  {
+    "topic": "Can you explain what are basic primitive data types in python integers floats booleans strings and show their example use cases?",
+    "pdf_name": "can_you_explain_what_are_basic_primitive_data_type.pdf",
+    "created_time": "2026-09-14T02:40:06",
+    "caption": "Ever wonder how Python actually understands and processes your data? In this tutorial, we break down the absolute essentials every developer needs to know: the four basic primitive data types. You will learn how to work with integers for counting, floats for decimals, booleans for logic, and strings for text. We do not just show you the theory; we walk through practical, real-world use cases and demonstrate how to use the type function to inspect your data. Mastering these building blocks is the secret to writing clean, bug-free code from day one. Click the link to watch the full tutorial and level up your coding skills today, and let us know in the comments which programming language you are learning next! #PythonProgramming #CodingBasics #LearnToCode #PythonTutorial #TechEducation",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what are basic primitive data types in python integers floats booleans strings and show their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-14T02:04:05+00:00",
+    "caption": "Every great Python program starts with understanding its core building blocks. In our latest tutorial, we break down the four essential primitive data types you need to know: integers, floats, booleans, and strings. You will not only learn what they are but also see practical, real-world examples of how to use them in your own projects. Whether you are just starting out or looking for a quick refresher, this video will give you the solid foundation needed to write clean and efficient code. Watch the full tutorial now to level up your programming skills today. #PythonProgramming #CodingForBeginners #LearnToCode #PythonTutorial #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what is type conversion and type casting in python and show their example use cases?",
+    "pdf_name": "explain_what_is_type_conversion_and_type_casting_in_python_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-09-14T21:55:01.569626+00:00",
+    "caption": "Can you explain what is type conversion and type casting in python and show their example use cases?",
+    "model": "automated",
+    "order": 115
+  },
+  {
+    "topic": "Can you explain what is type conversion and type casting in python and show their example use cases?",
+    "pdf_name": "can_you_explain_what_is_type_conversion_and_type_c.pdf",
+    "created_time": "2026-09-15T00:57:58",
+    "caption": "Ever wondered why Python sometimes changes your data types automatically, while other times your code throws a frustrating TypeError? Understanding the difference between implicit type conversion and explicit type casting is a game-changer for writing clean, bug-free code. In this practical tutorial, we break down how Python automatically handles mixed data types to prevent data loss, and how you can manually force conversions using functions like int and str to keep your data in the perfect format. Watch the full tutorial now to master Python data types and level up your coding skills today. #PythonProgramming #CodingTips #PythonTutorial #LearnToCode #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what is type conversion and type casting in python and show their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-15T01:56:37+00:00",
+    "caption": "Ever wondered why Python sometimes changes your data types automatically, while other times you have to force it yourself? Understanding the difference between implicit type conversion and explicit type casting is essential for writing clean, error-free code. In this quick tutorial, we break down how Python handles these processes behind the scenes and share practical, real-world examples so you can easily avoid common TypeErrors. Watch the full guide now to master your data types, and share your thoughts or questions in the comments below! #PythonProgramming #CodingTips #LearnPython #SoftwareDevelopment #PythonTutorial",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what are arithmetic and assignment operators in python and show their example use cases?",
+    "pdf_name": "explain_what_are_arithmetic_and_assignment_operators_in_python_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-09-15T23:39:58.624919+00:00",
+    "caption": "Can you explain what are arithmetic and assignment operators in python and show their example use cases?",
+    "model": "automated",
+    "order": 114
+  },
+  {
+    "topic": "Can you explain what are arithmetic and assignment operators in python and show their example use cases?",
+    "pdf_name": "explain_what_are_arithmetic_and_assignment_operators_in_python_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-09-15T23:55:02.004966+00:00",
+    "caption": "Can you explain what are arithmetic and assignment operators in python and show their example use cases?",
+    "model": "automated",
+    "order": 114
+  },
+  {
+    "topic": "Can you explain what are arithmetic and assignment operators in python and show their example use cases?",
+    "pdf_name": "explain_what_are_arithmetic_and_assignment_operators_in_python_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-09-16T00:02:45.545618+00:00",
+    "caption": "Can you explain what are arithmetic and assignment operators in python and show their example use cases?",
+    "model": "automated",
+    "order": 114
+  },
+  {
+    "topic": "Can you explain what are arithmetic and assignment operators in python and show their example use cases?",
+    "pdf_name": "can_you_explain_what_are_arithmetic_and_assignment.pdf",
+    "created_time": "2026-09-16T03:11:38",
+    "caption": "Want to write cleaner, faster Python code? Master the essential building blocks of coding math today. In this tutorial, we break down Pythons arithmetic and assignment operators with clear, practical examples. You will learn how to perform standard calculations and how to use clever shorthand compound operators to modify variables in place. Whether you are a beginner looking to build a strong foundation or a developer brushing up on the basics, this guide will help you write more readable and efficient code. Watch the full step-by-step breakdown now to level up your programming skills. #PythonProgramming #LearnToCode #PythonTutorial #CodingTips #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what are arithmetic and assignment operators in python and show their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-16T02:42:01+00:00",
+    "caption": "Unlocking the power of Python starts with understanding its core mechanics! Dive into our latest tutorial where we demystify arithmetic and assignment operators. We'll show you practical examples and explain how these essential tools drive all your Python calculations and data manipulations, empowering you to write cleaner, more effective code. Ready to level up your Python game? Watch the full tutorial today! #PythonTutorial #PythonBeginner #CodingTips #OperatorsInPython #Programming #LearnToCode",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you explain what are comparison and logical operators in python and show their example use cases?",
+    "pdf_name": "explain_what_are_comparison_and_logical_operators_in_python_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-09-17T01:05:39.335327+00:00",
+    "caption": "Can you explain what are comparison and logical operators in python and show their example use cases?",
+    "model": "automated",
+    "order": 113
+  },
+  {
+    "topic": "Can you explain what are comparison and logical operators in python and show their example use cases?",
+    "pdf_name": "explain_what_are_comparison_and_logical_operators_in_python_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-09-17T01:21:02.726163+00:00",
+    "caption": "Can you explain what are comparison and logical operators in python and show their example use cases?",
+    "model": "automated",
+    "order": 113
+  },
+  {
+    "topic": "Can you explain what are comparison and logical operators in python and show their example use cases?",
+    "pdf_name": "can_you_explain_what_are_comparison_and_logical_op.pdf",
+    "created_time": "2026-09-17T04:30:34",
+    "caption": "Ever wonder how software actually makes decisions behind the scenes? It all comes down to comparison and logical operators. In this quick and practical tutorial, we break down these essential programming concepts using real-world Python examples. You will learn how to initialize diverse variables, compare values using operators like greater than and equal to, and combine conditions with logical and, or, and not. Mastering these core building blocks is the key to writing smarter, more efficient code. Watch the full tutorial now to level up your programming skills and start coding with confidence. #PythonProgramming #LearnToCode #PythonOperators #SoftwareDevelopment #CodingTutorial",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what are comparison and logical operators in python and show their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-17T10:18:46+00:00",
+    "caption": "Ever wonder how Python actually makes decisions behind the scenes? It all comes down to comparison and logical operators. In this quick tutorial, we break down exactly how these essential tools work, using clear, real-world examples to help you write smarter conditional statements and control your code's flow like a pro. Whether you are just starting out or need a quick refresher, this guide will simplify Python logic for you. Watch the full tutorial now to level up your coding skills, and let us know in the comments which operator you use the most. #PythonProgramming #LearnToCode #PythonTutorial #CodingLogic #DeveloperTips",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what are identity and membership operators in python and show their example use cases?",
+    "pdf_name": "explain_what_are_identity_and_membership_operators_in_python_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-09-18T01:20:05.990145+00:00",
+    "caption": "Can you explain what are identity and membership operators in python and show their example use cases?",
+    "model": "automated",
+    "order": 112
+  },
+  {
+    "topic": "Can you explain what are identity and membership operators in python and show their example use cases?",
+    "pdf_name": "can_you_explain_what_are_identity_and_membership_o.pdf",
+    "created_time": "2026-09-18T04:31:26",
+    "caption": "Ever wondered what actually happens under the hood when you compare objects in Python? Many developers confuse the double equals operator with the is operator, but they serve completely different purposes. In this tutorial, we demystify Pythons identity and membership operators with practical, real-world examples. You will learn how Python handles memory allocation for different data types, why lists and strings behave differently, and how to use the id function to inspect memory addresses. Mastering these concepts is essential for writing clean, bug-free, and highly optimized code. Click the link to watch the full tutorial and elevate your Python skills today. #PythonProgramming #CodingTips #SoftwareDevelopment #LearnPython #PythonTutorial",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what are identity and membership operators in python and show their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-18T06:35:31+00:00",
+    "caption": "Ever wonder why using double equals and the is keyword can lead to completely different results in Python? In this quick tutorial, we break down the crucial differences between Python identity and membership operators. You will learn exactly when to use is versus in, backed by practical, real-world examples that will make your code cleaner and more efficient. Whether you are debugging a tricky conditional or searching through data, mastering these operators is a game-changer for your daily programming workflow. Watch the full video now to level up your Python skills, and let us know in the comments which operator you use most often. #PythonProgramming #LearnToCode #CodingTips #SoftwareEngineering",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what are conditional statements if elif and else in python and show their example use cases?",
+    "pdf_name": "explain_what_are_conditional_statements_if_elif_and_else_in_python_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-09-18T11:15:21.214911+00:00",
+    "caption": "Can you explain what are conditional statements if elif and else in python and show their example use cases?",
+    "model": "automated",
+    "order": 111
+  },
+  {
+    "topic": "Can you explain what are conditional statements if elif and else in python and show their example use cases?",
+    "pdf_name": "can_you_explain_what_are_conditional_statements_if.pdf",
+    "created_time": "2026-09-18T14:29:37",
+    "caption": "How does your code make decisions when faced with different scenarios? In this tutorial, we break down Pythons conditional statements—if, elif, and else—to show you exactly how to control the flow of your programs. From simple temperature checks and even-odd number filters to complex grading systems, you will learn how to write clean logic that responds to any condition. Watch the full tutorial to master Python decision-making and level up your coding skills today! #PythonProgramming #CodingTips #LearnPython #PythonTutorial #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what are conditional statements if elif and else in python and show their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-18T17:38:34+00:00",
+    "caption": "A practical tutorial with clear examples and step-by-step guidance aimed at improving and refreshing your PYTHON skills. Learn Python your way to freedom with practical examples.#Codingforfreedom #Python #Tutorial #Learning #Programming #Coding",
+    "model": "fallback"
+  },
+  {
+    "topic": "Can you explain what are conditional statements if elif and else in python and show their example use cases?",
+    "pdf_name": "explain_what_are_conditional_statements_if_elif_and_else_in_python_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-09-18T23:26:00.361266+00:00",
+    "caption": "Can you explain what are conditional statements if elif and else in python and show their example use cases?",
+    "model": "automated",
+    "order": 111
+  },
+  {
+    "topic": "Can you explain what are conditional statements if elif and else in python and show their example use cases?",
+    "pdf_name": "explain_what_are_conditional_statements_if_elif_and_else_in_python_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-09-20T20:28:31.412224+00:00",
+    "caption": "Can you explain what are conditional statements if elif and else in python and show their example use cases?",
+    "model": "automated",
+    "order": 111
+  },
+  {
+    "topic": "Can you explain what are conditional statements if elif and else in python and show their example use cases?",
+    "pdf_name": "can_you_explain_what_are_conditional_statements_if.pdf",
+    "created_time": "2026-09-20T23:35:22",
+    "caption": "How do programs actually make decisions? In this quick tutorial, we demystify Python conditional statements—if, elif, and else—using practical, real-world examples. You will learn how to control code flow, from simple checks like weather updates to building a complete grading system. Master these essential logic tools to start writing smarter, more efficient code today. Watch the full video to level up your programming skills. #PythonProgramming #LearnPython #CodingBeginner #PythonTutorial #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what are conditional statements if elif and else in python and show their example use cases?",
+    "pdf_name": "explain_what_are_conditional_statements_if_elif_and_else_in_python_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-09-22T22:33:14.126708+00:00",
+    "caption": "Can you explain what are conditional statements if elif and else in python and show their example use cases?",
+    "model": "automated",
+    "order": 111
+  },
+  {
+    "topic": "Can you explain what are conditional statements if elif and else in python and show their example use cases?",
+    "pdf_name": "can_you_explain_what_are_conditional_statements_if.pdf",
+    "created_time": "2026-09-23T01:40:28",
+    "caption": "Want to make your Python code truly intelligent? 🧠 Our latest tutorial is your key to mastering conditional statements: if, elif, and else! Learn how to empower your programs to make decisions, execute specific actions based on conditions, and unlock dynamic behavior. From simple choices to complex logic, we break down essential use cases that will transform your coding skills. Dive in and start writing smarter Python today! #PythonTutorial #PythonProgramming #ConditionalStatements #IfElifElse #LearnPython #CodeLogic",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you explain what are conditional statements if elif and else in python and show their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-23T03:45:48+00:00",
+    "caption": "How do you make your Python code smart enough to make decisions? It all comes down to mastering conditional statements. In this step-by-step tutorial, we break down how if, elif, and else work using practical, real-world examples. You will learn exactly how to control the flow of your programs and write cleaner, more efficient code. Watch the full tutorial to level up your Python skills today, and let us know in the comments if you have any questions. #PythonProgramming #CodingTips #LearnToCode #PythonTutorial #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what are conditional statements if elif and else in python and show their example use cases?",
+    "pdf_name": "explain_what_are_conditional_statements_if_elif_and_else_in_python_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-09-23T08:53:24.484599+00:00",
+    "caption": "Can you explain what are conditional statements if elif and else in python and show their example use cases?",
+    "model": "automated",
+    "order": 111
+  },
+  {
+    "topic": "Can you explain what are conditional statements if elif and else in python and show their example use cases?",
+    "pdf_name": "can_you_explain_what_are_conditional_statements_if.pdf",
+    "created_time": "2026-09-23T12:02:23",
+    "caption": "Ever wonder how software programs make decisions just like humans do? In this tutorial, we demystify Python's conditional statements—if, elif, and else—so you can write smarter, more dynamic code. We walk you through everything from basic binary choices to complex, multi-condition chains using practical examples like checking the temperature and building a grading system. Master these essential programming blocks today to take your coding skills to the next level. Click the link to watch the full tutorial and start writing conditional logic like a pro. #PythonProgramming #CodingTutorial #LearnPython #PythonForBeginners #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what are conditional statements if elif and else in python and show their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-23T13:15:04+00:00",
+    "caption": "A practical tutorial with clear examples and step-by-step guidance aimed at improving and refreshing your PYTHON skills. Learn Python your way to freedom with practical examples.#Codingforfreedom #Python #Tutorial #Learning #Programming #Coding",
+    "model": "fallback"
+  },
+  {
+    "topic": "Can you explain what are python lists creation indexing and slicing and show their example use cases?",
+    "pdf_name": "explain_what_are_python_lists_creation_indexing_and_slicing_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-09-24T00:42:03.012777+00:00",
+    "caption": "Can you explain what are python lists creation indexing and slicing and show their example use cases?",
+    "model": "automated",
+    "order": 110
+  },
+  {
+    "topic": "Can you explain what are python lists creation indexing and slicing and show their example use cases?",
+    "pdf_name": "can_you_explain_what_are_python_lists_creation_ind.pdf",
+    "created_time": "2026-09-24T03:50:10",
+    "caption": "Ready to conquer data manipulation in Python? This tutorial is your ultimate guide to mastering Python lists! We break down everything from effortlessly creating lists (including powerful list comprehensions) to precisely accessing elements with indexing (positive, negative, and nested), and skillfully extracting sub-sections using slicing. You'll gain practical, essential skills to organize, access, and modify your data like a pro. Don't just code – code smarter! Watch now and elevate your Python game. #Python #PythonLists #CodingTutorial #ProgrammingSkills #DataStructures #PythonProgramming",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you explain what are python lists creation indexing and slicing and show their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-24T03:40:54+00:00",
+    "caption": "Ready to unlock the full potential of Python lists? In this tutorial, we break down the essentials of list creation, indexing, and slicing with clear, real-world examples. You will learn how to efficiently store, access, and manipulate your data, turning complex coding tasks into simple, readable scripts. Watch the video now to level up your programming skills and start writing cleaner Python code today! #PythonProgramming #LearnToCode #PythonLists #CodingTutorial #TechEducation",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what the pass keyword in python and what is its example use cases?",
+    "pdf_name": "what_the_pass_keyword_in_python_and_what_is_its_example_use_cases.pdf",
+    "created_time": "2026-09-24T07:59:29.119734+00:00",
+    "caption": "Can you what the pass keyword in python and what is its example use cases?",
+    "model": "automated",
+    "order": 109
+  },
+  {
+    "topic": "Can you what the pass keyword in python and what is its example use cases?",
+    "pdf_name": "what_the_pass_keyword_in_python_and_what_is_its_example_use_cases.pdf",
+    "created_time": "2026-09-24T08:01:27.883856+00:00",
+    "caption": "Can you what the pass keyword in python and what is its example use cases?",
+    "model": "automated",
+    "order": 109
+  },
+  {
+    "topic": "Can you what the pass keyword in python and what is its example use cases?",
+    "pdf_name": "can_you_what_the_pass_keyword_in_python_and_what_i.pdf",
+    "created_time": "2026-09-24T11:06:29",
+    "caption": "Ever written a Python function outline and immediately got hit with a syntax error because it was empty? That is where the pass keyword comes to the rescue. In this quick tutorial, we break down exactly how the pass keyword acts as a crucial placeholder in your code. You will learn how to use it to structure future functions, define skeleton classes, and handle conditional logic smoothly without breaking your application. Watch the full video to master this simple yet essential Python tool and keep your development workflow seamless. #PythonProgramming #CodingTips #PythonTutorial #LearnToCode #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what the pass keyword in python and what is its example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-24T13:55:13+00:00",
+    "caption": "Ever needed a temporary placeholder in your Python code to prevent syntax errors? Meet the pass keyword. While it might seem like a command that does nothing, pass is actually incredibly useful for structuring your programs, building empty classes, and planning out your logic before writing the full implementation. In this quick tutorial, we break down exactly how it works with real-world examples so you can write cleaner, more efficient Python code. Watch the full video to master this essential coding tool and let us know your thoughts in the comments. #PythonProgramming #LearnToCode #CodingTips #PythonTutorial #SoftwareEngineering",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what are tuples in python and what is its example use cases?",
+    "pdf_name": "what_are_tuples_in_python_and_what_is_its_example_use_cases.pdf",
+    "created_time": "2026-09-24T20:21:02.416005+00:00",
+    "caption": "Can you what are tuples in python and what is its example use cases?",
+    "model": "automated",
+    "order": 108
+  },
+  {
+    "topic": "Can you what are tuples in python and what is its example use cases?",
+    "pdf_name": "can_you_what_are_tuples_in_python_and_what_is_its.pdf",
+    "created_time": "2026-09-24T23:25:47",
+    "caption": "If you think Python tuples are just immutable lists, you are missing out on some of their most powerful features. In this quick tutorial, we break down everything you need to know about tuples, from the essential single-element trailing comma trick to advanced packing and unpacking techniques. You will also discover practical, real-world use cases where tuples outperform lists, helping you write cleaner, faster, and more secure code. Watch the full video now to level up your Python skills, and let us know in the comments how you use tuples in your own projects. #PythonProgramming #CodingTutorial #LearnPython #SoftwareDevelopment #PythonTuples",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what are tuples in python and what is its example use cases?",
+    "pdf_name": "what_are_tuples_in_python_and_what_is_its_example_use_cases.pdf",
+    "created_time": "2026-09-24T20:31:02.209723+00:00",
+    "caption": "Can you what are tuples in python and what is its example use cases?",
+    "model": "automated",
+    "order": 108
+  },
+  {
+    "topic": "Can you what are tuples in python and what is its example use cases?",
+    "pdf_name": "what_are_tuples_in_python_and_what_is_its_example_use_cases.pdf",
+    "created_time": "2026-09-24T20:43:01.525087+00:00",
+    "caption": "Can you what are tuples in python and what is its example use cases?",
+    "model": "automated",
+    "order": 108
+  },
+  {
+    "topic": "Can you what are tuples in python and what is its example use cases?",
+    "pdf_name": "can_you_what_are_tuples_in_python_and_what_is_its.pdf",
+    "created_time": "2026-09-24T23:53:27",
+    "caption": "If you want to write safer and more efficient Python code, mastering tuples is a must. While they might look similar to lists, tuples have unique superpowers, like immutability, that make them essential for protecting your data from accidental changes. In our latest tutorial, we break down everything from creation syntax and single-element gotchas to advanced slicing and practical use cases. Watch the full tutorial today to elevate your programming skills and write cleaner code. #PythonProgramming #LearnToCode #PythonTuples #CodingTutorial #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what are tuples in python and what is its example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-25T00:58:58+00:00",
+    "caption": "Ready to master one of Python's fundamental data types? Dive into the world of tuples! Often overlooked but incredibly powerful, tuples are crucial for managing immutable data collections and writing more robust, efficient code. This tutorial provides a clear, example-rich guide to understanding exactly what tuples are and how to leverage their unique features in your projects. Boost your Python expertise – click through and learn all about tuples! #Python #Tuples #PythonProgramming #DataStructures #CodingTips #PythonTutorial",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you what are tuples in python and what is its example use cases?",
+    "pdf_name": "what_are_tuples_in_python_and_what_is_its_example_use_cases.pdf",
+    "created_time": "2026-09-25T02:24:28.769426+00:00",
+    "caption": "Can you what are tuples in python and what is its example use cases?",
+    "model": "automated",
+    "order": 108
+  },
+  {
+    "topic": "Can you what are tuples in python and what is its example use cases?",
+    "pdf_name": "can_you_what_are_tuples_in_python_and_what_is_its.pdf",
+    "created_time": "2026-09-25T05:31:13",
+    "caption": "Ever wondered when you should use a tuple instead of a list in Python? While they might look similar, tuples are powerful, immutable tools that can make your code safer, faster, and much cleaner. In our latest tutorial, we break down everything you need to know about tuples, from basic syntax and packing to advanced techniques like effortless variable swapping and using namedtuples. You will walk away knowing exactly how to use them to protect your data from accidental changes and write more Pythonic code. Click the link to watch the full tutorial and level up your Python skills today. #Python #PythonProgramming #CodingTutorial #LearnToCode #SoftwareEngineering",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what are tuples in python and what is its example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-25T06:53:21+00:00",
+    "caption": "Ever wondered why Python developers use tuples instead of lists, and when you should do the same? In this quick tutorial, we break down exactly what Python tuples are, how they work, and the real-world scenarios where they outshine other data structures. You will discover how tuples protect your data from accidental changes and make your code run faster. Check out the full video to level up your Python skills today. #PythonProgramming #CodingTutorial #PythonTuples #LearnToCode #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what are tuples in python and what is its example use cases?",
+    "pdf_name": "what_are_tuples_in_python_and_what_is_its_example_use_cases.pdf",
+    "created_time": "2026-09-25T07:36:56.791605+00:00",
+    "caption": "Can you what are tuples in python and what is its example use cases?",
+    "model": "automated",
+    "order": 108
+  },
+  {
+    "topic": "Can you what are tuples in python and what is its example use cases?",
+    "pdf_name": "what_are_tuples_in_python_and_what_is_its_example_use_cases.pdf",
+    "created_time": "2026-09-25T07:44:10.138239+00:00",
+    "caption": "Can you what are tuples in python and what is its example use cases?",
+    "model": "automated",
+    "order": 108
+  },
+  {
+    "topic": "Can you what are tuples in python and what is its example use cases?",
+    "pdf_name": "can_you_what_are_tuples_in_python_and_what_is_its.pdf",
+    "created_time": "2026-09-25T10:48:19",
+    "caption": "Are you confused about when to use a tuple instead of a list in Python? While they might look similar, understanding the unique power of tuples is key to writing faster, safer, and more efficient code. In this comprehensive tutorial, we break down everything you need to know about Python tuples, from basic creation and the tricky single-element syntax to core concepts like immutability and ordered indexing. You will also learn how to handle mutable objects inside a tuple, explore essential operations, and discover practical use cases for your daily projects. Watch the full tutorial now to level up your Python skills and write cleaner code. #PythonProgramming #CodingTips #LearnPython #PythonTutorial #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what are tuples in python and what is its example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-25T12:48:28+00:00",
+    "caption": "Unlock the often-overlooked power of tuples in Python! This essential tutorial demystifies what tuples are, dives into their unique immutable nature, and provides clear, practical examples of their best use cases. Stop guessing and start structuring your Python data smarter for more robust code. Ready to master this fundamental data type? Tap the link and elevate your programming today!\n#Python #Tuples #PythonProgramming #DataStructures #CodingTips #LearnPython",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you what are the set operations in python and what are their example use cases?",
+    "pdf_name": "what_are_the_set_operations_in_python_and_what_are_their_example_use_cases.pdf",
+    "created_time": "2026-09-25T20:48:42.925127+00:00",
+    "caption": "Can you what are the set operations in python and what are their example use cases?",
+    "model": "automated",
+    "order": 107
+  },
+  {
+    "topic": "Can you what are the set operations in python and what are their example use cases?",
+    "pdf_name": "can_you_what_are_the_set_operations_in_python_and.pdf",
+    "created_time": "2026-09-26T00:07:08",
+    "caption": "Ever wonder how to efficiently manage unique data, find common elements, or pinpoint distinct differences in your Python projects? This tutorial demystifies Python's powerful set operations! We'll walk you through creating sets that automatically handle duplicates and demonstrate practical use cases for union, intersection, difference, and symmetric_difference. Master these essential techniques to write cleaner, more efficient code, whether you're identifying shared skills, finding unique strengths, or combining diverse datasets. Dive into the full tutorial to unlock smarter data handling in Python! #Python #PythonSets #DataManipulation #ProgrammingTutorial #PythonTips #CodingSkills",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you what are the set operations in python and what are their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-26T01:41:15+00:00",
+    "caption": "Need to efficiently manage unique data points, find common elements, or identify differences between collections in Python? This tutorial is for you! We'll demystify Python's powerful set operations – like union, intersection, and difference – with clear examples and practical use cases. Master these essential techniques to write more robust and optimized Python code, making your data handling tasks a breeze. #Python #PythonSets #DataManipulation #Programming #PythonTutorial #Coding For a deep dive into these powerful concepts, watch the full tutorial!",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you what is the difference between pop and remove set operations in python and what are their example use cases?",
+    "pdf_name": "what_is_the_difference_between_pop_and_remove_set_operations_in_python_and_what_are_their_example_use_cases.pdf",
+    "created_time": "2026-09-27T03:36:35.013854+00:00",
+    "caption": "Can you what is the difference between pop and remove set operations in python and what are their example use cases?",
+    "model": "automated",
+    "order": 106
+  },
+  {
+    "topic": "Can you what is the difference between pop and remove set operations in python and what are their example use cases?",
+    "pdf_name": "can_you_what_is_the_difference_between_pop_and_rem.pdf",
+    "created_time": "2026-09-27T06:42:07",
+    "caption": "Ever wondered when to use pop versus remove on a Python set? While they might seem similar, choosing the wrong one can easily break your code. In this quick tutorial, we break down the critical differences between these two essential set operations. You will learn how pop removes and returns an arbitrary element, how remove targets specific items, and how to gracefully handle the KeyErrors that both methods can throw. Check out the full video to master these Python fundamentals and write cleaner, more efficient code today. #PythonProgramming #CodingTips #LearnPython #PythonSets #SoftwareEngineering",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what is the difference between pop and remove set operations in python and what are their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-27T06:03:45+00:00",
+    "caption": "A practical tutorial with clear examples and step-by-step guidance aimed at improving and refreshing your PYTHON skills. Learn Python your way to freedom with practical examples.#Codingforfreedom #Python #Tutorial #Learning #Programming #Coding",
+    "model": "fallback"
+  },
+  {
+    "topic": "Can you what is the difference between pop and remove list operations in python and what are their example use cases?",
+    "pdf_name": "what_is_the_difference_between_pop_and_remove_list_operations_in_python_and_what_are_their_example_use_cases.pdf",
+    "created_time": "2026-09-27T08:04:29.800065+00:00",
+    "caption": "Can you what is the difference between pop and remove list operations in python and what are their example use cases?",
+    "model": "automated",
+    "order": 105
+  },
+  {
+    "topic": "Can you what is the difference between pop and remove list operations in python and what are their example use cases?",
+    "pdf_name": "can_you_what_is_the_difference_between_pop_and_rem.pdf",
+    "created_time": "2026-09-27T11:11:37",
+    "caption": "Unsure when to use pop() versus remove() for Python lists? This fundamental distinction is crucial for robust code! Our latest tutorial dives deep into the precise differences between these two common list operations: how they handle indices versus values, what they return, and the specific errors each can raise. Understand these nuances to prevent bugs and write more efficient Python. Click to watch and master your list manipulations today! #Python #PythonTips #Coding #Programming #PythonLists #DataStructures",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you what is the difference between pop and remove list operations in python and what are their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-27T12:12:23+00:00",
+    "caption": "Ever wondered about the real difference between Python's pop() and remove() list operations? Stop guessing! This tutorial demystifies both methods, providing clear explanations, practical examples, and highlighting their best use cases. Learn to confidently choose the right operation for efficient list manipulation and write cleaner, more effective Python code. Tap the link to master this fundamental concept! #Python #PythonTips #Coding #Lists #PythonTutorial #Programming",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you what is the difference between sort and sorted list operations in python and what are their example use cases?",
+    "pdf_name": "what_is_the_difference_between_sort_and_sorted_list_operations_in_python_and_what_are_their_example_use_cases.pdf",
+    "created_time": "2026-09-28T20:43:02.565825+00:00",
+    "caption": "Can you what is the difference between sort and sorted list operations in python and what are their example use cases?",
+    "model": "automated",
+    "order": 104
+  },
+  {
+    "topic": "Can you what is the difference between sort and sorted list operations in python and what are their example use cases?",
+    "pdf_name": "can_you_what_is_the_difference_between_sort_and_so.pdf",
+    "created_time": "2026-09-28T23:48:41",
+    "caption": "Are you using the right sorting tool in Python, or are you accidentally modifying your original data? Understanding the difference between list.sort and the sorted function is a fundamental skill that every developer needs. In this tutorial, we break down how list.sort modifies your data in-place to save memory, while the built-in sorted function leaves your original object untouched and works on tuples, strings, and sets. You will learn the exact memory mechanics of both operations and when to use each one to write cleaner, more efficient code. Watch the video now to master Python sorting and boost your programming skills today. #PythonProgramming #CodingTips #PythonTutorial #LearnToCode #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what is the difference between sort and sorted list operations in python and what are their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-09-28T22:55:26+00:00",
+    "caption": "Ever written a Python script only to find your original data unexpectedly modified? While .sort() and sorted() might seem identical at first glance, using the wrong one can lead to subtle bugs in your code. In this tutorial, we break down the critical differences between these two common operations, including when to modify your lists in-place and when to preserve your original data with a new sorted copy. Master this essential concept to write cleaner, more efficient Python code today. Click the link to watch the full tutorial and elevate your coding skills. #PythonProgramming #CodingTips #PythonTutorial #SoftwareDevelopment #LearnToCode",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what is the return keyword in python and what is its use cases?",
+    "pdf_name": "what_is_the_return_keyword_in_python_and_what_is_its_use_cases.pdf",
+    "created_time": "2026-09-30T20:43:01.489263+00:00",
+    "caption": "Can you what is the return keyword in python and what is its use cases?",
+    "model": "automated",
+    "order": 103
+  },
+  {
+    "topic": "Can you what is the return keyword in python and what is its use cases?",
+    "pdf_name": "can_you_what_is_the_return_keyword_in_python_and_w.pdf",
+    "created_time": "2026-09-30T23:47:23",
+    "caption": "Stop just printing your results—it is time to master the return keyword and write cleaner, more professional Python code! In this practical tutorial, we break down exactly how the return keyword works and why it is essential for your programs. You will learn how to pass a single value back to your main code, return multiple values at once using tuples, and use conditional early exits to simplify your logic and improve performance. Watch the full video now to take your Python coding skills to the next level. #PythonProgramming #LearnToCode #PythonTips #CodingTutorial #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what is the return keyword in python and what is its use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-10-01T03:05:29+00:00",
+    "caption": "Ever wondered how your Python functions deliver specific results? Understanding the `return` keyword is fundamental to writing effective and powerful Python code. This tutorial demystifies `return`, explaining its core purpose and diving into practical use cases that will immediately elevate your function design. Don't just write functions, make them *perform*! #Python #PythonProgramming #PythonFunctions #LearnPython #CodingTutorial Ready to master your function outputs? Dive into the full tutorial!",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you what is the for loop in python and what is its example use cases?",
+    "pdf_name": "what_is_the_for_loop_in_python_and_what_is_its_example_use_cases.pdf",
+    "created_time": "2026-10-01T10:24:05.137552+00:00",
+    "caption": "Can you what is the for loop in python and what is its example use cases?",
+    "model": "automated",
+    "order": 102
+  },
+  {
+    "topic": "Can you what is the for loop in python and what is its example use cases?",
+    "pdf_name": "can_you_what_is_the_for_loop_in_python_and_what_is.pdf",
+    "created_time": "2026-10-01T13:33:27",
+    "caption": "Stop repeating your code and start automating it. In this quick and practical tutorial, we break down the Python for loop, which is the ultimate tool for iterating through data. You will learn exactly how it works with real-world examples like looping through lists and breaking down individual strings character by character. Whether you are brand new to programming or just looking for a quick refresher, this guide will help you write cleaner, more efficient code. Click the link to watch the full tutorial and let us know what Python topic you want to learn next. #PythonProgramming #LearnToCode #CodingTips #PythonBeginner #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what is the for loop in python and what is its example use cases?",
+    "pdf_name": "what_is_the_for_loop_in_python_and_what_is_its_example_use_cases.pdf",
+    "created_time": "2026-10-01T13:18:19.841503+00:00",
+    "caption": "Can you what is the for loop in python and what is its example use cases?",
+    "model": "automated",
+    "order": 102
+  },
+  {
+    "topic": "Can you what is the for loop in python and what is its example use cases?",
+    "pdf_name": "can_you_what_is_the_for_loop_in_python_and_what_is.pdf",
+    "created_time": "2026-10-01T16:27:16",
+    "caption": "Want to write cleaner, more efficient Python code? It all starts with mastering the for loop. In this practical tutorial, we break down exactly how to loop through lists effortlessly and use the versatile range function to control your counts and step intervals. Whether you are automating repetitive tasks or processing data, this guide will help you write smarter code in minutes. Watch the video now to level up your Python skills, and let us know in the comments how you plan to use loops in your next project! #PythonProgramming #CodingTips #LearnPython #PythonForBeginners #ProgrammingTutorial",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what is the for loop in python and what is its example use cases?",
+    "pdf_name": "what_is_the_for_loop_in_python_and_what_is_its_example_use_cases.pdf",
+    "created_time": "2026-10-02T20:43:02.069211+00:00",
+    "caption": "Can you what is the for loop in python and what is its example use cases?",
+    "model": "automated",
+    "order": 102
+  },
+  {
+    "topic": "Can you what is the for loop in python and what is its example use cases?",
+    "pdf_name": "can_you_what_is_the_for_loop_in_python_and_what_is.pdf",
+    "created_time": "2026-10-02T23:52:17",
+    "caption": "Ready to automate repetitive tasks and write cleaner code? In this tutorial, we demystify the Python for loop, one of the most essential tools in any programmer’s toolkit. You will learn exactly how for loops work to iterate over sequences like lists and ranges, complete with practical, step-by-step examples like processing item lists and using the range function. Whether you are a beginner or looking to brush up on your basics, this quick guide will help you write more efficient code in minutes. Watch the full tutorial now to level up your coding skills, and let us know in the comments what you are building next. #PythonProgramming #LearnToCode #PythonTutorial #CodingTips #ForLoop",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what is the for loop in python and what is its example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-10-03T00:08:37+00:00",
+    "caption": "Ever wonder how developers automate repetitive tasks with just a few lines of code? It all starts with mastering the Python for loop. In our latest tutorial, we break down exactly how the for loop works, how to write clean syntax, and look at real-world use cases like data processing and automating daily tasks. Whether you are a beginner or looking for a quick refresher, this guide will help you write more efficient code in minutes. Watch the full tutorial now to level up your Python skills, and tell us in the comments what you are building next. #PythonProgramming #LearnToCode #PythonForBeginners #CodingTutorial #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what is the while loop in python how does it differ from for loop and what is its example use cases?",
+    "pdf_name": "what_is_the_while_loop_in_python_how_does_it_differ_from_for_loop_and_what_is_its_example_use_cases.pdf",
+    "created_time": "2026-10-03T07:13:31.020745+00:00",
+    "caption": "Can you what is the while loop in python how does it differ from for loop and what is its example use cases?",
+    "model": "automated",
+    "order": 101
+  },
+  {
+    "topic": "Can you what is the while loop in python how does it differ from for loop and what is its example use cases?",
+    "pdf_name": "can_you_what_is_the_while_loop_in_python_how_does.pdf",
+    "created_time": "2026-10-03T10:22:23",
+    "caption": "Loops are the backbone of efficient programming, but do you know when to choose a while loop over a for loop in Python? In our latest tutorial, we break down exactly how these two loops differ using clear, side-by-side code examples. You will discover how a while loop runs based on a conditional state that you control, compared to the automatic sequence tracking of a for loop. Mastering this concept is key to writing cleaner, bug-free code and avoiding the dreaded infinite loop. Watch the full video today to level up your Python skills! #PythonProgramming #LearnToCode #PythonTutorial #CodingTips #SoftwareEngineering",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what is the while loop in python how does it differ from for loop and what is its example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-10-03T18:41:08+00:00",
+    "caption": "Ever wonder when to actually use a while loop instead of a for loop in Python? While both are essential for control flow, choosing the wrong one can lead to inefficient code or those dreaded infinite loops. In our latest tutorial, we break down exactly how the while loop works, how it differs from the for loop, and the specific real-world scenarios where it shines. Master the logic behind conditional looping and start writing cleaner, more efficient Python code today. Click the link to watch the full video and level up your programming skills. #PythonProgramming #CodingTips #PythonLoops #LearnToCode",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what is the difference between strip and split string methods in python and what are their example use cases?",
+    "pdf_name": "what_is_the_difference_between_strip_and_split_string_methods_in_python_and_what_are_their_example_use_cases.pdf",
+    "created_time": "2026-10-04T20:43:01.650496+00:00",
+    "caption": "Can you what is the difference between strip and split string methods in python and what are their example use cases?",
+    "model": "automated",
+    "order": 100
+  },
+  {
+    "topic": "Can you what is the difference between strip and split string methods in python and what are their example use cases?",
+    "pdf_name": "can_you_what_is_the_difference_between_strip_and_s.pdf",
+    "created_time": "2026-10-04T23:49:42",
+    "caption": "Ever wonder when to clean up your data versus when to break it apart? In Python, text processing is a daily task, but choosing the right tool is key to writing clean code. In this quick tutorial, we break down the exact differences between the strip and split string methods. You will learn how to use strip to clean up messy whitespace or unwanted characters, and how to use split to chop strings into organized, usable lists. With practical, step-by-step examples, you will master these essential string manipulation techniques in no time. Watch the full video now to level up your Python skills, and let us know in the comments which method you find yourself using most often. \n\n#PythonProgramming #LearnPython #CodingTips #PythonTutorial #WebDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what is the difference between strip and split string methods in python and what are their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-10-05T01:42:30+00:00",
+    "caption": "Are you tired of messy data clogging up your Python code? While strip and split sound like they do similar things, using the wrong one can easily break your script. In our latest tutorial, we break down the exact differences between these two essential string methods. You will learn how strip cleans up unwanted whitespace and how split breaks your text into organized lists, complete with practical, real-world examples. Whether you are cleaning user input or parsing data files, this quick guide will help you write cleaner, more efficient code. Click the link to watch the full breakdown and level up your Python skills today. #PythonProgramming #CodingTips #LearnPython #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what is the difference between strip and split string methods in python and what are their example use cases?",
+    "pdf_name": "what_is_the_difference_between_strip_and_split_string_methods_in_python_and_what_are_their_example_use_cases.pdf",
+    "created_time": "2026-10-05T18:12:06.867752+00:00",
+    "caption": "Can you what is the difference between strip and split string methods in python and what are their example use cases?",
+    "model": "automated",
+    "order": 100
+  },
+  {
+    "topic": "Can you what is the difference between strip and split string methods in python and what are their example use cases?",
+    "pdf_name": "can_you_what_is_the_difference_between_strip_and_s.pdf",
+    "created_time": "2026-10-05T21:25:03",
+    "caption": "A practical tutorial with clear examples and step-by-step guidance aimed at improving and refreshing your PYTHON skills. Learn Python your way to freedom with practical examples.#Codingforfreedom #Python #Tutorial #Learning #Programming #Coding",
+    "model": "fallback"
+  },
+  {
+    "topic": "Can you what is the difference between strip and split string methods in python and what are their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-10-05T22:54:52+00:00",
+    "caption": "Are you confusing strip and split in your Python code? While they sound similar, these two essential string methods serve completely different purposes. In this quick tutorial, we break down the key differences and share practical, real-world examples for both. You will learn how to clean up messy whitespace with strip and how to divide data into organized lists with split. Watch the full video now to master these functions and write cleaner, more efficient code. Let us know in the comments which string method you use most in your projects! #PythonProgramming #CodingTips #LearnPython #PythonTutorial",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what is the difference between upper and capitalize string methods in python and what are their example use cases?",
+    "pdf_name": "what_is_the_difference_between_upper_and_capitalize_string_methods_in_python_and_what_are_their_example_use_cases.pdf",
+    "created_time": "2026-10-06T20:43:01.948621+00:00",
+    "caption": "Can you what is the difference between upper and capitalize string methods in python and what are their example use cases?",
+    "model": "automated",
+    "order": 99
+  },
+  {
+    "topic": "Can you what is the difference between upper and capitalize string methods in python and what are their example use cases?",
+    "pdf_name": "can_you_what_is_the_difference_between_upper_and_c.pdf",
+    "created_time": "2026-10-06T23:48:26",
+    "caption": "Ever wondered if you should use upper or capitalize in your Python projects? While they might seem similar, using the wrong one can easily disrupt your data formatting. In our latest tutorial, we break down the exact differences between these two essential string methods. You will see how they handle tricky real-world scenarios, including mixed-case text, leading spaces, numbers, and symbols, so you can write cleaner, more efficient code. Watch the tutorial now to master your Python string formatting skills! #PythonProgramming #CodingTutorial #LearnPython #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what is the difference between upper and capitalize string methods in python and what are their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-10-06T22:37:28+00:00",
+    "caption": "Ever wondered why Python has both upper() and capitalize() string methods, and when you should use each? While they might seem similar, using the wrong one can easily mess up your text formatting. In our latest tutorial, we break down the exact differences between these two essential methods and share real-world use cases so you can write cleaner, more efficient code. Watch the full guide now to level up your Python string manipulation skills. #Python #CodingTips #LearnPython #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what is the difference between find and replace string methods in python and what are their example use cases?",
+    "pdf_name": "what_is_the_difference_between_find_and_replace_string_methods_in_python_and_what_are_their_example_use_cases.pdf",
+    "created_time": "2026-10-09T14:57:45.661358+00:00",
+    "caption": "Can you what is the difference between find and replace string methods in python and what are their example use cases?",
+    "model": "automated",
+    "order": 98
+  },
+  {
+    "topic": "Can you what is the difference between find and replace string methods in python and what are their example use cases?",
+    "pdf_name": "can_you_what_is_the_difference_between_find_and_re.pdf",
+    "created_time": "2026-10-09T18:06:04",
+    "caption": "Ever wondered when to use find versus replace in Python? While they both manipulate strings, they serve completely different purposes in your code. In this quick tutorial, we break down the practical differences between these two essential string methods. You will learn how to locate substrings, handle missing search terms safely, and swap out text efficiently with real-world examples. Watch the full video to master these string manipulation techniques and write cleaner Python code today.\n\n#PythonProgramming #CodingTutorial #PythonStrings #LearnToCode #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what is the difference between find and replace string methods in python and what are their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-10-09T20:01:26+00:00",
+    "caption": "Want to make your Python code cleaner and more efficient when handling text? Mastering string manipulation is a must, but knowing when to use .find() versus .replace() can save you tons of debugging time. In this quick tutorial, we break down the fundamental differences between these two essential string methods and walk through practical, real-world use cases for both. Whether you need to locate a substring or swap out text dynamically, you will walk away knowing exactly how to apply each method like a pro. Click the link to watch the full breakdown and level up your Python skills today. Let us know in the comments which string method you find yourself using the most! #PythonProgramming #CodingTips #PythonTutorial #LearnToCode #WebDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you how does the join string methods in python work and what is its example use cases?",
+    "pdf_name": "how_does_the_join_string_methods_in_python_work_and_what_is_its_example_use_cases.pdf",
+    "created_time": "2026-10-10T20:43:01.915759+00:00",
+    "caption": "Can you how does the join string methods in python work and what is its example use cases?",
+    "model": "automated",
+    "order": 97
+  },
+  {
+    "topic": "Can you how does the join string methods in python work and what is its example use cases?",
+    "pdf_name": "can_you_how_does_the_join_string_methods_in_python.pdf",
+    "created_time": "2026-10-10T23:52:27",
+    "caption": "Still manually looping through lists just to build a single string in Python? There is a much cleaner, more Pythonic way to handle text formatting. In this quick tutorial, we break down how the join string method works and walk through practical use cases. You will learn how to effortlessly transform lists of strings into readable sentences, comma-separated outputs, and custom-delimited text using spaces, commas, and custom separators. Watch the video now to master this essential Python tool and write cleaner, more efficient code today. #Python #PythonProgramming #CodingTutorial #LearnToCode #PythonTips",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you how does the join string methods in python work and what is its example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-10-11T01:28:41+00:00",
+    "caption": "Unlock a cleaner, more efficient way to combine strings in Python! Ever wondered how the powerful join string method truly works and where it shines in real-world scenarios? This tutorial breaks down its mechanics and shows you practical examples, transforming the way you handle string concatenation. Elevate your Python skills and write more elegant code. Dive in now! #Python #PythonProgramming #JoinMethod #StringManipulation #CodingTutorial #PythonTips",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you how does the join string methods in python work and what is its example use cases?",
+    "pdf_name": "how_does_the_join_string_methods_in_python_work_and_what_is_its_example_use_cases.pdf",
+    "created_time": "2026-10-12T20:43:02.189787+00:00",
+    "caption": "Can you how does the join string methods in python work and what is its example use cases?",
+    "model": "automated",
+    "order": 97
+  },
+  {
+    "topic": "Can you how does the join string methods in python work and what is its example use cases?",
+    "pdf_name": "how_does_the_join_string_methods_in_python_work_and_what_is_its_example_use_cases.pdf",
+    "created_time": "2026-10-14T20:43:02.207786+00:00",
+    "caption": "Can you how does the join string methods in python work and what is its example use cases?",
+    "model": "automated",
+    "order": 97
+  },
+  {
+    "topic": "Can you how does the join string methods in python work and what is its example use cases?",
+    "pdf_name": "can_you_how_does_the_join_string_methods_in_python.pdf",
+    "created_time": "2026-10-14T23:51:17",
+    "caption": "Unlock a cleaner, more efficient way to combine strings in Python! Our latest tutorial dives deep into the versatile str.join() method. You'll learn exactly how it works, explore practical use cases from constructing sentences to formatting lists of names, and supercharge your string manipulation skills. Stop struggling with manual concatenation and start writing more elegant Python code today! Watch the full tutorial now. #Python #PythonTips #Coding #Programming #PythonTutorial #StringMethods",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you how does the join string methods in python work and what is its example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-10-15T02:50:31+00:00",
+    "caption": "Struggling with clunky string concatenation in Python? Unlock the elegance and efficiency of Python's powerful join string method! Our tutorial breaks down exactly how join works, offering clear examples and practical use cases to help you write cleaner, more Pythonic code for combining sequences of strings. Master this indispensable technique and elevate your string manipulation skills. Dive into the tutorial and transform your Python projects today! #Python #PythonTips #Coding #Programming #StringMethods #PythonTutorial",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you what is the difference between startswith and endswith string methods in python and what are their example use cases?",
+    "pdf_name": "what_is_the_difference_between_startswith_and_endswith_string_methods_in_python_and_what_are_their_example_use_cases.pdf",
+    "created_time": "2026-10-16T20:43:02.025083+00:00",
+    "caption": "Can you what is the difference between startswith and endswith string methods in python and what are their example use cases?",
+    "model": "automated",
+    "order": 96
+  },
+  {
+    "topic": "Can you what is the difference between startswith and endswith string methods in python and what are their example use cases?",
+    "pdf_name": "can_you_what_is_the_difference_between_startswith.pdf",
+    "created_time": "2026-10-16T23:48:46",
+    "caption": "Ever need to quickly check if a string starts or ends a specific way? Our new tutorial dives deep into Python's `startswith()` and `endswith()` methods! Learn the subtle differences, understand case sensitivity, and see practical applications for everything from validating file names to identifying secure URLs. This concise guide will simplify your conditional logic and make your Python code more robust. Ready to master these essential string checks? Watch the full tutorial now! #Python #PythonProgramming #StringMethods #LearnPython #CodeTips #startswith",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you what is the difference between startswith and endswith string methods in python and what are their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-10-17T00:26:00+00:00",
+    "caption": "Ever wondered how to easily validate user inputs or filter file types in Python without writing complex code? In this quick tutorial, we break down the key differences between the startswith and endswith string methods. You will see exactly how each method functions along with practical use cases, such as checking website protocols or finding specific file extensions like .csv and .pdf. Watch the full video now to clean up your code and boost your Python string manipulation skills.\n\n#PythonProgramming #PythonTutorial #LearnToCode #CodingTips #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you make a clarification on python s capitalize and title string methods and show their example use cases?",
+    "pdf_name": "make_a_clarification_on_python_s_capitalize_and_title_string_methods_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-10-18T20:43:02.025653+00:00",
+    "caption": "Can you make a clarification on python s capitalize and title string methods and show their example use cases?",
+    "model": "automated",
+    "order": 95
+  },
+  {
+    "topic": "Can you make a clarification on python s capitalize and title string methods and show their example use cases?",
+    "pdf_name": "can_you_make_a_clarification_on_python_s_capitaliz.pdf",
+    "created_time": "2026-10-18T23:46:37",
+    "caption": "Think you know the exact difference between Pythons capitalize and title methods? The results might surprise you when hyphens, numbers, and symbols get involved. In this practical tutorial, we walk through a side-by-side comparison of both methods across 9 real-world string scenarios. You will see how each method behaves under the hood so you can write cleaner text-formatting code and avoid tricky bugs in your projects. Give it a watch to sharpen your Python skills! #Python #PythonProgramming #CodingTips #LearnToCode #SoftwareEngineering",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you make a clarification on python s capitalize and title string methods and show their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-10-18T22:11:04+00:00",
+    "caption": "Ever wondered why your Python text formatting is not turning out quite right? While .capitalize() and .title() might seem almost identical at first glance, choosing the wrong one can easily lead to unexpected output in your applications. In this quick tutorial, we clear up the confusion between these two essential string methods once and for all. You will discover exactly how they work under the hood and see practical use cases for both, from cleaning up user input to correctly styling article headlines. Watch the full breakdown to master your string manipulation skills, and let us know in the comments which method you rely on most in your projects. #PythonProgramming #CodingTips #LearnPython #PythonTutorial #SoftwareEngineering",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you how does the strip string method work clarify lstrip and rstrip methods in python and show their example use cases?",
+    "pdf_name": "how_does_the_strip_string_method_work_clarify_lstrip_and_rstrip_methods_in_python_and_show_their_example_use_cases.pdf",
+    "created_time": "2026-10-20T20:43:01.762139+00:00",
+    "caption": "Can you how does the strip string method work clarify lstrip and rstrip methods in python and show their example use cases?",
+    "model": "automated",
+    "order": 94
+  },
+  {
+    "topic": "Can you how does the strip string method work clarify lstrip and rstrip methods in python and show their example use cases?",
+    "pdf_name": "can_you_how_does_the_strip_string_method_work_clar.pdf",
+    "created_time": "2026-10-20T23:50:00",
+    "caption": "Ever wondered how to quickly clean up messy text in Python without writing extra code? In this step-by-step tutorial, we clarify the exact differences between the strip, lstrip, and rstrip string methods. You will see practical examples of how to easily remove leading spaces, trailing spaces, or both from your text data. Mastering these essential Python methods will make your data processing much faster and cleaner. Watch the full video to master string cleanup today, and feel free to leave a comment below if you have any questions! #Python #PythonProgramming #CodingTutorial #LearnPython #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you how does the strip string method work clarify lstrip and rstrip methods in python and show their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-10-21T00:12:30+00:00",
+    "caption": "Ever wondered why hidden spaces in your text data keep breaking your Python code? Cleaning up strings is an essential skill for every developer, and Python makes it remarkably easy once you master the right tools. In this tutorial, we clarify exactly how strip, lstrip, and rstrip work, showing you how to trim whitespace or specific characters from the left, right, or both sides. You will learn real-world use cases like sanitizing user inputs and formatting raw text files efficiently. Watch the full video to level up your string manipulation skills, and let us know in the comments which method you use most often. #Python #CodingTips #PythonProgramming #LearnToCode #SoftwareEngineering",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you make a clarification on python s append extend and insert list methods and when to utilize each show their example use cases?",
+    "pdf_name": "make_a_clarification_on_python_s_append_extend_and_insert_list_methods_and_when_to_utilize_each_show_their_example_use_cases.pdf",
+    "created_time": "2026-10-22T20:43:01.711873+00:00",
+    "caption": "Can you make a clarification on python s append extend and insert list methods and when to utilize each show their example use cases?",
+    "model": "automated",
+    "order": 93
+  },
+  {
+    "topic": "Can you make a clarification on python s append extend and insert list methods and when to utilize each show their example use cases?",
+    "pdf_name": "can_you_make_a_clarification_on_python_s_append_ex.pdf",
+    "created_time": "2026-10-22T23:49:41",
+    "caption": "Are you ever confused about when to use append, extend, or insert when modifying Python lists? Using the wrong method can quickly lead to unexpected bugs, like accidentally adding an entire list inside another instead of combining them. In this tutorial, we clear up the confusion with simple, step-by-step code examples that show exactly how each method works and when to utilize them for cleaner, more efficient code. Watch the full video to level up your Python skills, and let us know in the comments which list method you use the most. #PythonProgramming #LearnPython #CodingTips #PythonTutorial #SoftwareEngineering",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you make a clarification on python s append extend and insert list methods and when to utilize each show their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-10-23T00:16:07+00:00",
+    "caption": "Ever wonder when to use Python's append, extend, or insert? Stop the confusion! This essential tutorial clearly breaks down each list method with practical examples and use cases, empowering you to write cleaner, more efficient Python code. Master these fundamental operations and elevate your programming skills. Dive into the tutorial now! #Python #PythonTips #Programming #Coding #Developer #ListMethods",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you explain the reverse and clear list methods in python and their example use cases?",
+    "pdf_name": "explain_the_reverse_and_clear_list_methods_in_python_and_their_example_use_cases.pdf",
+    "created_time": "2026-10-24T20:43:01.753745+00:00",
+    "caption": "Can you explain the reverse and clear list methods in python and their example use cases?",
+    "model": "automated",
+    "order": 92
+  },
+  {
+    "topic": "Can you explain the reverse and clear list methods in python and their example use cases?",
+    "pdf_name": "can_you_explain_the_reverse_and_clear_list_methods.pdf",
+    "created_time": "2026-10-24T23:49:00",
+    "caption": "Mastering Python list methods is simpler than you think, but do you know what actually happens to your data behind the scenes? In this practical tutorial, we break down two essential Python list methods: reverse() and clear(). You will learn how reverse() reorders your elements in-place, why it returns None instead of a new list, and how to properly reset your data using clear(). Understanding these key concepts will help you write cleaner code and avoid common programming mistakes. Watch the full step-by-step guide now to level up your Python skills today! #PythonProgramming #CodingTutorial #LearnPython #PythonTips #CodeNewbie",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain the reverse and clear list methods in python and their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-10-24T22:41:35+00:00",
+    "caption": "Looking to manipulate data in Python faster and cleaner? Understanding built-in list methods like reverse and clear is a simple way to instantly elevate your code quality. In this concise tutorial, we break down how both methods work and explore practical, real-world use cases, from flipping chronological data logs to efficiently resetting application buffers. Watch the full breakdown to sharpen your Python fundamentals today, and drop a comment below to let us know how you handle list management in your own projects. #PythonProgramming #LearnPython #CodingTips #PythonTutorial #SoftwareDeveloper",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you make a clarification on count and copy list methods in python and their example use cases?",
+    "pdf_name": "make_a_clarification_on_count_and_copy_list_methods_in_python_and_their_example_use_cases.pdf",
+    "created_time": "2026-10-26T20:43:01.714420+00:00",
+    "caption": "Can you make a clarification on count and copy list methods in python and their example use cases?",
+    "model": "automated",
+    "order": 91
+  },
+  {
+    "topic": "Can you make a clarification on count and copy list methods in python and their example use cases?",
+    "pdf_name": "can_you_make_a_clarification_on_count_and_copy_lis.pdf",
+    "created_time": "2026-10-26T23:49:15",
+    "caption": "Ever wondered how to track element frequencies or duplicate lists in Python without running into unexpected bugs? In this quick walkthrough, we break down two fundamental list methods: count and copy. You will learn how to easily count specific items in a dataset and safely create separate list copies to protect your original data structure. Watch the full tutorial now to level up your Python skills and write cleaner code! #PythonProgramming #LearnPython #CodingTutorial #PythonLists #DeveloperTips",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you make a clarification on count and copy list methods in python and their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-10-27T00:10:17+00:00",
+    "caption": "Ever wonder if you are using Python list methods to their full potential? While count and copy seem simple on the surface, knowing when and how to apply them correctly can save you from unexpected bugs and messy code. In this tutorial, we clarify the exact differences between the count and copy methods, walk through real-world example use cases, and show you how to handle list data with confidence. Watch the full breakdown to sharpen your Python skills today, and feel free to drop your questions or topic requests in the comments below. #Python #LearnPython #CodingTips #PythonProgramming #DevCommunity",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you make a clarification on the boolean checks is methods in python and their example use cases?",
+    "pdf_name": "make_a_clarification_on_the_boolean_checks_is_methods_in_python_and_their_example_use_cases.pdf",
+    "created_time": "2026-10-28T20:43:02.825204+00:00",
+    "caption": "Can you make a clarification on the boolean checks is methods in python and their example use cases?",
+    "model": "automated",
+    "order": 90
+  },
+  {
+    "topic": "Can you make a clarification on the boolean checks is methods in python and their example use cases?",
+    "pdf_name": "can_you_make_a_clarification_on_the_boolean_checks.pdf",
+    "created_time": "2026-10-28T23:48:17",
+    "caption": "A practical tutorial with clear examples and step-by-step guidance aimed at improving and refreshing your PYTHON skills. Learn Python your way to freedom with practical examples.#Codingforfreedom #Python #Tutorial #Learning #Programming #Coding",
+    "model": "fallback"
+  },
+  {
+    "topic": "Can you make a clarification on the boolean checks is methods in python and their example use cases?",
+    "pdf_name": "make_a_clarification_on_the_boolean_checks_is_methods_in_python_and_their_example_use_cases.pdf",
+    "created_time": "2026-10-30T20:43:02.305933+00:00",
+    "caption": "Can you make a clarification on the boolean checks is methods in python and their example use cases?",
+    "model": "automated",
+    "order": 90
+  },
+  {
+    "topic": "Can you make a clarification on the boolean checks is methods in python and their example use cases?",
+    "pdf_name": "can_you_make_a_clarification_on_the_boolean_checks.pdf",
+    "created_time": "2026-10-30T23:53:00",
+    "caption": "Ever gotten confused about how object type checking and inheritance actually work in Python? In this tutorial, we clear up the mystery behind essential Python boolean checks using the isinstance() function. You will discover how to reliably verify object types across custom inheritance chains, validate built-in data types, and use tuples for multi-type checks to keep your code clean and bug-free. Watch the full guide now to level up your Python skills! #PythonProgramming #LearnPython #CodingTutorial #PythonTips #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you make a clarification on the boolean checks is methods in python and their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-10-31T04:45:08+00:00",
+    "caption": "Ever wondered how to write cleaner Python code when validating data? Python comes packed with built-in boolean check methods that make inspecting text effortless, but knowing when and how to use them is key. In this quick tutorial, we clarify the most useful boolean check methods, break down how they work behind the scenes, and walk through real-world example use cases to help you write more efficient code. Check out the video to level up your Python skills today, and let us know in the comments which method you use the most! #PythonProgramming #CodingTips #LearnPython #PythonTutorial #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you make a clarification on the boolean checks is methods in python and their example use cases?",
+    "pdf_name": "make_a_clarification_on_the_boolean_checks_is_methods_in_python_and_their_example_use_cases.pdf",
+    "created_time": "2026-11-01T20:43:01.535709+00:00",
+    "caption": "Can you make a clarification on the boolean checks is methods in python and their example use cases?",
+    "model": "automated",
+    "order": 90
+  },
+  {
+    "topic": "Can you make a clarification on the boolean checks is methods in python and their example use cases?",
+    "pdf_name": "can_you_make_a_clarification_on_the_boolean_checks.pdf",
+    "created_time": "2026-11-01T23:53:45",
+    "caption": "Ever wondered how to quickly validate text inputs in Python without writing complex code? In this tutorial, we break down built-in Python boolean is methods like isalpha, isdigit, isalnum, and more. You will see practical examples demonstrating how to handle different character types, from basic text and numbers to spaces and specialized identifiers. Mastering these string checks will make your data processing and user input validation much cleaner and more efficient. Watch the full tutorial to level up your Python coding skills, and let us know in the comments which method you find most helpful in your daily projects.\n\n#Python #LearnPython #CodingTutorial #PythonTips #Developer",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you make a clarification on the boolean checks is methods in python and their example use cases?",
+    "pdf_name": "make_a_clarification_on_the_boolean_checks_is_methods_in_python_and_their_example_use_cases.pdf",
+    "created_time": "2026-11-03T20:43:02.692007+00:00",
+    "caption": "Can you make a clarification on the boolean checks is methods in python and their example use cases?",
+    "model": "automated",
+    "order": 90
+  },
+  {
+    "topic": "Can you make a clarification on the boolean checks is methods in python and their example use cases?",
+    "pdf_name": "can_you_make_a_clarification_on_the_boolean_checks.pdf",
+    "created_time": "2026-11-03T23:57:49",
+    "caption": "Ever wonder if your Python conditional logic is truly bulletproof? This tutorial cuts through the confusion around Python's is methods and intrinsic truthiness, providing crystal-clear explanations and diverse examples. We'll explore everything from isalpha() and isdigit() on strings to isinstance() with custom classes, lists, and even None, helping you build robust and precise checks. Gain the confidence to write impeccable Python code. Hit play and master your boolean logic! #Python #PythonProgramming #BooleanLogic #ConditionalStatements #PythonTips #CodingTutorial",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you make a clarification on the boolean checks is methods in python and their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-11-04T08:36:06+00:00",
+    "caption": "Ever get confused about Python's is keyword versus == for boolean checks? You're not alone! This essential tutorial demystifies Python's is methods, explaining their precise use cases with clear examples. Understand the nuances to write more robust, bug-free Python code and elevate your programming expertise. Dive in and clarify your Python understanding today!\n#Python #PythonTips #BooleanLogic #PythonProgramming #CodingTutorial #PythonBasics",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you make a clarification on the boolean checks is methods in python and their example use cases?",
+    "pdf_name": "make_a_clarification_on_the_boolean_checks_is_methods_in_python_and_their_example_use_cases.pdf",
+    "created_time": "2026-11-05T20:43:02.598881+00:00",
+    "caption": "Can you make a clarification on the boolean checks is methods in python and their example use cases?",
+    "model": "automated",
+    "order": 90
+  },
+  {
+    "topic": "Can you make a clarification on the boolean checks is methods in python and their example use cases?",
+    "pdf_name": "can_you_make_a_clarification_on_the_boolean_checks.pdf",
+    "created_time": "2026-11-05T23:51:27",
+    "caption": "Are you using the identity operator is and double equals interchangeably in Python? Doing so can introduce subtle, hard-to-spot bugs into your code. In this tutorial, we break down the crucial difference between checking for value equality and checking for exact memory identity. You will discover how Python manages memory under the hood using the id function, and why integers, floats, and strings respond differently to boolean checks due to built-in memory caching. Watch the full lesson to master this essential Python fundamental and write cleaner, more reliable code. If you find this breakdown helpful, please give it a like and subscribe for more practical developer guides.\n\n#Python #LearnPython #CodingTips #PythonTutorial #SoftwareEngineering",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you make a clarification on the boolean checks is methods in python and their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-11-06T02:02:39+00:00",
+    "caption": "Are you using Pythons built-in boolean check methods the right way? Functions like isdigit, isalpha, and isalnum are powerful tools for input validation and data cleaning, but their subtle differences often trip developers up. In this tutorial, we clarify how these check methods work and share practical example use cases to help you write cleaner, more reliable code. Watch the full breakdown to level up your Python skills, and let us know which method you use most in the comments! #Python #PythonProgramming #CodingTips #LearnPython #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you make a clarification on the boolean checks is methods isalpha isdigit isalnum and isspace in python and their example use cases?",
+    "pdf_name": "make_a_clarification_on_the_boolean_checks_is_methods_isalpha_isdigit_isalnum_and_isspace_in_python_and_their_example_use_cases.pdf",
+    "created_time": "2026-11-07T20:43:01.517464+00:00",
+    "caption": "Can you make a clarification on the boolean checks is methods isalpha isdigit isalnum and isspace in python and their example use cases?",
+    "model": "automated",
+    "order": 89
+  },
+  {
+    "topic": "Can you make a clarification on the boolean checks is methods isalpha isdigit isalnum and isspace in python and their example use cases?",
+    "pdf_name": "can_you_make_a_clarification_on_the_boolean_checks.pdf",
+    "created_time": "2026-11-07T23:48:30",
+    "caption": "Are you using the right Python methods to validate your string data? Python offers powerful built-in boolean methods like isalpha, isdigit, isalnum, and isspace, but understanding how they handle spaces, empty strings, and special characters is crucial for writing bug-free code. In this quick tutorial, we clear up the confusion by breaking down exactly what each method checks, how they evaluate different character types, and practical example use cases for your everyday projects. Watch the full walkthrough to master string validation and elevate your Python skills today. Let us know in the comments which method you find most useful in your workflow! #Python #LearnPython #CodingTips #PythonProgramming #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you make a clarification on the boolean checks is methods isalpha isdigit isalnum and isspace in python and their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-11-07T23:50:07+00:00",
+    "caption": "Ever struggled with validating user inputs cleanly in Python without writing complex code? In this straightforward tutorial, we clear up the confusion around Python's essential string validation methods: isalpha, isdigit, isalnum, and isspace. You will learn exactly what each boolean check does, common edge cases to watch out for, and practical real-world use cases to make your code cleaner and more robust. Watch the full breakdown to level up your Python skills, and let us know in the comments which method you use most often in your projects. #PythonProgramming #LearnPython #CodingTutorial #PythonTips #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you make a clarification on the boolean checks is methods istitle isupper and islower in python and their example use cases?",
+    "pdf_name": "make_a_clarification_on_the_boolean_checks_is_methods_istitle_isupper_and_islower_in_python_and_their_example_use_cases.pdf",
+    "created_time": "2026-11-09T20:43:01.934205+00:00",
+    "caption": "Can you make a clarification on the boolean checks is methods istitle isupper and islower in python and their example use cases?",
+    "model": "automated",
+    "order": 88
+  },
+  {
+    "topic": "Can you make a clarification on the boolean checks is methods istitle isupper and islower in python and their example use cases?",
+    "pdf_name": "can_you_make_a_clarification_on_the_boolean_checks.pdf",
+    "created_time": "2026-11-09T23:47:31",
+    "caption": "Ever wonder how to precisely check a string's case in Python? Dive into our latest tutorial for clear, practical examples of islower(), isupper(), and istitle() methods. We break down each with diverse test cases—including mixed, Unicode, and special characters—to equip you for robust data cleaning and validation. Stop guessing and start validating with confidence! #Python #PythonTips #Programming #Coding #StringMethods #DataValidation Click through to watch and master these essential checks!",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you make a clarification on the boolean checks is methods istitle isupper and islower in python and their example use cases?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-11-09T22:55:41+00:00",
+    "caption": "Ever wondered how Python actually decides if a string is uppercase, lowercase, or title case behind the scenes? It seems simple, but string validation methods like istitle, isupper, and islower can sometimes produce unexpected results if you do not know how they handle numbers, symbols, and whitespace. In this tutorial, we break down exactly how these boolean checks work in Python, clear up common misconceptions, and walk through real-world example use cases like data cleaning and user input validation. Watch the full video now to level up your Python text processing skills, and let us know in the comments which string method you use most often in your projects. #Python #PythonProgramming #Coding #DataValidation #LearnPython",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what is the type function in python how and when do i use it in my programs?",
+    "pdf_name": "what_is_the_type_function_in_python_how_and_when_do_i_use_it_in_my_programs.pdf",
+    "created_time": "2026-11-11T20:43:01.866221+00:00",
+    "caption": "Can you what is the type function in python how and when do i use it in my programs?",
+    "model": "automated",
+    "order": 87
+  },
+  {
+    "topic": "Can you what is the type function in python how and when do i use it in my programs?",
+    "pdf_name": "can_you_what_is_the_type_function_in_python_how_an.pdf",
+    "created_time": "2026-11-11T23:51:46",
+    "caption": "Ever wondered what Python is actually seeing behind the scenes when you create a variable? Understanding data types is essential for writing bug-free code and inspecting objects during runtime. In this quick tutorial, you will learn how and when to use the built-in type function in Python. We walk through clear examples using integers, floats, strings, lists, dictionaries, booleans, and more, showing you how to easily reveal the exact class of any variable. Watch the full lesson to sharpen your core Python skills, and let us know in the comments what topic you want to learn next! #PythonProgramming #LearnPython #CodingTutorial #PythonTips #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what is the type function in python how and when do i use it in my programs?",
+    "pdf_name": "what_is_the_type_function_in_python_how_and_when_do_i_use_it_in_my_programs.pdf",
+    "created_time": "2026-11-14T03:04:34.149479+00:00",
+    "caption": "Can you what is the type function in python how and when do i use it in my programs?",
+    "model": "automated",
+    "order": 87
+  },
+  {
+    "topic": "Can you what is the type function in python how and when do i use it in my programs?",
+    "pdf_name": "what_is_the_type_function_in_python_how_and_when_do_i_use_it_in_my_programs.pdf",
+    "created_time": "2026-11-15T20:43:02.673122+00:00",
+    "caption": "Can you what is the type function in python how and when do i use it in my programs?",
+    "model": "automated",
+    "order": 87
+  },
+  {
+    "topic": "Can you what is the type function in python how and when do i use it in my programs?",
+    "pdf_name": "can_you_what_is_the_type_function_in_python_how_an.pdf",
+    "created_time": "2026-11-15T23:52:49",
+    "caption": "Ever get stuck in Python because a variable was not the data type you expected? Understanding how Python handles your data is essential for writing bug-free code. In this quick tutorial, we break down Python's built-in type() function and show you how to inspect your variables, from basic numbers and strings to lists, dictionaries, booleans, and None. You will learn exactly how and when to use type() to debug faster and write cleaner, more reliable programs. Watch the full walkthrough now to level up your coding skills today! #Python #LearnPython #CodingTips #PythonProgramming #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you what is the type function in python how and when do i use it in my programs?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-11-16T03:27:04+00:00",
+    "caption": "Ever wondered what kind of data your Python variable is actually holding, or gotten a frustrating error you just could not solve? The built-in type function is one of the most essential tools in Python for inspecting objects, debugging code, and ensuring your data behaves as expected. In this concise tutorial, you will learn exactly what the type function does, how to use it step-by-step, and the best scenarios to apply it in your own projects to save hours of troubleshooting. Watch the full video to master this core programming concept, and let us know in the comments how you plan to use it in your next script!\n\n#Python #CodingTips #LearnPython #PythonTutorial #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain and illustrate the two ways of formatting strings in python?",
+    "pdf_name": "explain_and_illustrate_the_two_ways_of_formatting_strings_in_python.pdf",
+    "created_time": "2026-11-17T20:43:02.241485+00:00",
+    "caption": "Can you explain and illustrate the two ways of formatting strings in python?",
+    "model": "automated",
+    "order": 86
+  },
+  {
+    "topic": "Can you explain and illustrate the two ways of formatting strings in python?",
+    "pdf_name": "can_you_explain_and_illustrate_the_two_ways_of_for.pdf",
+    "created_time": "2026-11-17T23:53:57",
+    "caption": "Are you looking for a cleaner way to handle text and numbers in Python? Formatting strings is an essential skill for writing polished, professional code, and it is much simpler than you might think. In this tutorial, you will discover how to master Pythons format method using both positional and keyword arguments. You will also learn how to precisely control numerical outputs, like formatting currency with exact decimal places. Watch the full guide to level up your Python syntax, and drop a comment below to share your favorite coding shortcut. #PythonProgramming #CodingTutorial #LearnPython #SoftwareDevelopment #PythonTips",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain and illustrate the two ways of formatting strings in python?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-11-18T05:14:02+00:00",
+    "caption": "Are you still struggling to write clean, readable dynamic strings in Python? String formatting is an essential skill every developer needs, but knowing which method to use can make a huge difference in your code quality. In this tutorial, we break down the two main ways to format strings in Python using clear, practical illustrations. You will learn how both techniques work, their key differences, and how to choose the right one to write cleaner, more efficient Python code. Watch the full video to level up your programming skills today, and let us know in the comments which formatting style you prefer using. #Python #PythonProgramming #LearnToCode #CodingTips #SoftwareDeveloper",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain and illustrate the two ways of formatting strings in python?",
+    "pdf_name": "explain_and_illustrate_the_two_ways_of_formatting_strings_in_python.pdf",
+    "created_time": "2026-11-19T20:43:02.220466+00:00",
+    "caption": "Can you explain and illustrate the two ways of formatting strings in python?",
+    "model": "automated",
+    "order": 86
+  },
+  {
+    "topic": "Can you explain and illustrate the two ways of formatting strings in python?",
+    "pdf_name": "can_you_explain_and_illustrate_the_two_ways_of_for.pdf",
+    "created_time": "2026-11-19T23:53:13",
+    "caption": "Ever wondered how Python developers cleanly insert variables into text without messy string concatenation? Formatting strings effectively is a fundamental skill that every programmer needs, whether you are building new projects from scratch or reading legacy codebases. In this tutorial, we break down the two primary ways to format strings in Python, showing you how to work with text, integers, and precise floating-point numbers using clear practical examples. Check out the full video to make your Python code cleaner and more readable today, and let us know in the comments which string formatting style you prefer using. #Python #LearnPython #PythonProgramming #CodeTutorial #CodingTips",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain and illustrate the two ways of formatting strings in python?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-11-20T06:05:17+00:00",
+    "caption": "String formatting is a fundamental skill every Python developer needs, but are you using the most efficient method for your code? In this quick tutorial, we break down the two primary ways to format strings in Python with clear explanations and practical code illustrations to help you write cleaner, more modern scripts. Watch the full video now to level up your Python skills and let us know in the comments which formatting style you prefer using in your projects! #Python #PythonProgramming #CodingTips #SoftwareDevelopment #LearnToCode",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain and illustrate the two methods split and splitlines and their example use cases in python?",
+    "pdf_name": "explain_and_illustrate_the_two_methods_split_and_splitlines_and_their_example_use_cases_in_python.pdf",
+    "created_time": "2026-11-21T20:43:02.250059+00:00",
+    "caption": "Can you explain and illustrate the two methods split and splitlines and their example use cases in python?",
+    "model": "automated",
+    "order": 85
+  },
+  {
+    "topic": "Can you explain and illustrate the two methods split and splitlines and their example use cases in python?",
+    "pdf_name": "can_you_explain_and_illustrate_the_two_methods_spl.pdf",
+    "created_time": "2026-11-21T23:46:52",
+    "caption": "Handling multi-line text in Python can quickly get tricky, especially when your data comes from different operating systems with mixed newline characters. In this step-by-step tutorial, we break down the key differences between str.split() and str.splitlines() so you always know which method to choose. You will see practical examples handling Windows, Unix, and legacy Mac line breaks, along with how default whitespace splitting behaves on raw text. Check out the full video to level up your Python string manipulation skills, and feel free to share your thoughts or questions in the comments below! #Python #PythonTutorial #CodingTips #LearnPython #SoftwareEngineering",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain and illustrate the two methods split and splitlines and their example use cases in python?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-11-21T21:41:22+00:00",
+    "caption": "Are you misusing Pythons split and splitlines methods without realizing it? While both are designed to break apart strings, using the wrong one can easily create unexpected bugs in your data processing scripts. In this quick tutorial, we break down the key differences between both methods and walk through practical, real-world use cases like parsing multi-line files and processing user inputs. You will leave with a clear understanding of how to handle string manipulation efficiently in your own projects. Watch the full guide to elevate your Python skills, and let us know in the comments which method you rely on most. #Python #PythonProgramming #CodingTips #LearnToCode",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what is an identifier in python and the use of the isidentifier method in python?",
+    "pdf_name": "explain_what_is_an_identifier_in_python_and_the_use_of_the_isidentifier_method_in_python.pdf",
+    "created_time": "2026-11-23T20:43:01.821790+00:00",
+    "caption": "Can you explain what is an identifier in python and the use of the isidentifier method in python?",
+    "model": "automated",
+    "order": 84
+  },
+  {
+    "topic": "Can you explain what is an identifier in python and the use of the isidentifier method in python?",
+    "pdf_name": "can_you_explain_what_is_an_identifier_in_python_an.pdf",
+    "created_time": "2026-11-23T23:46:46",
+    "caption": "Ever wondered if a string can actually be used as a valid variable or function name in Python? Naming your objects correctly is a fundamental part of writing clean, bug-free code. In this quick tutorial, you will learn what Python identifiers are, the core rules behind them, and how to use the built-in isidentifier method to instantly test if a string is a valid name. Mastering this simple check will help you validate user input, avoid syntax errors, and write smarter Python scripts. Check out the video to level up your Python knowledge today, and drop a comment below to let us know what Python topic you want to learn next.\n\n#PythonProgramming #LearnPython #CodingTips #PythonTutorial #CodeNewbie",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what is an identifier in python and the use of the isidentifier method in python?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-11-23T21:37:08+00:00",
+    "caption": "Ever wondered how Python decides if a variable, function, or class name is actually valid? In Python, these names are called identifiers, and using the wrong naming format can instantly break your code. In this tutorial, we break down what identifiers are, the core rules for creating them, and how to automatically validate any string using the built-in isidentifier method. You will learn how to avoid common syntax errors and handle dynamic code naming with confidence. Watch the video now to level up your Python skills today.\n\n#PythonProgramming #LearnPython #PythonTips #CodingTutorial #CodeNewbie",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain what a function is in python and why they are important then illustrate how to define and utilize a function in python?",
+    "pdf_name": "explain_what_a_function_is_in_python_and_why_they_are_important_then_illustrate_how_to_define_and_utilize_a_function_in_python.pdf",
+    "created_time": "2026-11-25T20:43:01.670056+00:00",
+    "caption": "Can you explain what a function is in python and why they are important then illustrate how to define and utilize a function in python?",
+    "model": "automated",
+    "order": 83
+  },
+  {
+    "topic": "Can you explain what a function is in python and why they are important then illustrate how to define and utilize a function in python?",
+    "pdf_name": "can_you_explain_what_a_function_is_in_python_and_w.pdf",
+    "created_time": "2026-11-25T23:49:44",
+    "caption": "Ready to write Python code that's organized, reusable, and easy to maintain? This tutorial demystifies Python functions, explaining what they are, why they're essential for modularity and readability, and illustrating exactly how to define and utilize them in your projects. Elevate your coding practices and become a more effective Python developer. Click to start learning now! #PythonFunctions #PythonTutorial #PythonCoding #LearnToCode #ProgrammingTips #CodeEfficiency",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you explain what a function is in python and why they are important then illustrate how to define and utilize a function in python?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-11-25T22:32:41+00:00",
+    "caption": "Writing repetitive code in Python? It is time to work smarter, not harder. In this tutorial, we break down what functions are, why they are essential for writing clean, reusable code, and exactly how to define and use them in your projects. Mastering this fundamental concept will instantly make your code more efficient and easier to read. Watch the video to level up your programming skills today, and drop a comment below if you have any questions! #PythonProgramming #LearnPython #CodingTips #PythonTutorial #LearnToCode",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain the difference betwwen a functions arguments and parameters then make an illustration for the same in python?",
+    "pdf_name": "explain_the_difference_betwwen_a_functions_arguments_and_parameters_then_make_an_illustration_for_the_same_in_python.pdf",
+    "created_time": "2026-11-27T20:43:02.385346+00:00",
+    "caption": "Can you explain the difference betwwen a functions arguments and parameters then make an illustration for the same in python?",
+    "model": "automated",
+    "order": 82
+  },
+  {
+    "topic": "Can you explain the difference betwwen a functions arguments and parameters then make an illustration for the same in python?",
+    "pdf_name": "can_you_explain_the_difference_betwwen_a_functions.pdf",
+    "created_time": "2026-11-27T23:47:17",
+    "caption": "Ever get confused about the difference between function parameters and arguments in Python? You are not alone, but clearing up this distinction is key to becoming a confident developer. In this concise tutorial, we break down the exact difference using a simple, step-by-step Python illustration. You will learn how variable placeholders act as parameters during function definition and how concrete values become arguments when the function is actually called. Watch the full breakdown to master this core concept, level up your coding vocabulary, and write clearer code today. Let us know in the comments if this helped clear things up for you! #Python #LearnPython #CodingTutorial #PythonProgramming #DevCommunity",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain the difference betwwen a functions arguments and parameters then make an illustration for the same in python?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-11-27T21:39:46+00:00",
+    "caption": "Ever wondered if function arguments and parameters are actually the same thing? While developers often use these terms interchangeably, knowing the distinction is key to writing cleaner code and speaking confidently in technical interviews. In this quick tutorial, we break down the exact difference between parameters and arguments, complete with a clear, practical Python illustration that shows how data moves into your functions. By the end, you will never mix up these two concepts again. Watch the full lesson to level up your Python fundamentals, and let us know in the comments if this cleared things up for you! #PythonProgramming #CodingTips #LearnPython #SoftwareDevelopment #PythonTutorial",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain the difference betwwen a functions default arguments and positional arguments then make an illustration for the same in python?",
+    "pdf_name": "explain_the_difference_betwwen_a_functions_default_arguments_and_positional_arguments_then_make_an_illustration_for_the_same_in_python.pdf",
+    "created_time": "2026-11-29T20:43:01.597992+00:00",
+    "caption": "Can you explain the difference betwwen a functions default arguments and positional arguments then make an illustration for the same in python?",
+    "model": "automated",
+    "order": 81
+  },
+  {
+    "topic": "Can you explain the difference betwwen a functions default arguments and positional arguments then make an illustration for the same in python?",
+    "pdf_name": "can_you_explain_the_difference_betwwen_a_functions.pdf",
+    "created_time": "2026-11-29T23:52:52",
+    "caption": "Ever wondered how to make your Python functions more flexible without breaking your code? Understanding the difference between positional arguments and default arguments is a game-changer for writing clean software. In this quick tutorial, we clear up the confusion using a practical Python example. You will learn why positional arguments rely on their exact order, while default arguments provide smart fallbacks when values are left out. Mastering this concept will make your code much more adaptable and easier to read. Watch the full video now to see it in action, and drop a comment below if you have any questions! #PythonProgramming #LearnPython #CodingTips #PythonTutorial #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain the difference betwwen a functions default arguments and positional arguments then make an illustration for the same in python?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-11-29T21:51:07+00:00",
+    "caption": "Ever get confused by how Python handles function inputs? Understanding the difference between positional arguments and default arguments is key to writing clean, flexible code. Positional arguments rely strictly on the order you pass them, while default arguments provide smart fallback values when inputs are left out. In this quick tutorial, we break down these fundamental concepts and walk you through clear Python code examples so you can write better functions with confidence. Check out the full video to level up your Python skills today, and let us know in the comments what topic you want to learn next. #PythonProgramming #LearnPython #CodingTutorial #PythonTips #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain the difference betwwen a functions keyword arguments and arbitrary keyword arguments then make an illustration for the same in python?",
+    "pdf_name": "explain_the_difference_betwwen_a_functions_keyword_arguments_and_arbitrary_keyword_arguments_then_make_an_illustration_for_the_same_in_python.pdf",
+    "created_time": "2026-12-01T20:43:01.601204+00:00",
+    "caption": "Can you explain the difference betwwen a functions keyword arguments and arbitrary keyword arguments then make an illustration for the same in python?",
+    "model": "automated",
+    "order": 80
+  },
+  {
+    "topic": "Can you explain the difference betwwen a functions keyword arguments and arbitrary keyword arguments then make an illustration for the same in python?",
+    "pdf_name": "can_you_explain_the_difference_betwwen_a_functions.pdf",
+    "created_time": "2026-12-01T23:48:56",
+    "caption": "Unlock the secrets to Python's flexible functions! Ever wondered about the real difference between defining a keyword argument (like city=\"Unknown\") and using arbitrary keyword arguments (**details)? This tutorial provides crystal-clear Python examples, illustrating precisely when and why you'd choose each. Master these distinctions to write more robust, adaptable, and professional Python code. Dive in now to supercharge your function-writing skills! #Python #PythonFunctions #KeywordArgs #ArbitraryArguments #PythonDev #CodingTutorial Discover the full explanation by watching!",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you explain the difference betwwen a functions keyword arguments and arbitrary keyword arguments then make an illustration for the same in python?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-12-01T22:11:01+00:00",
+    "caption": "Ever wondered when to use standard keyword arguments versus arbitrary keyword arguments in Python? It is a common point of confusion, but mastering the distinction will instantly make your functions cleaner and far more flexible. In this tutorial, we break down the core differences between explicit keyword parameters and double-asterisk kwargs, backed by practical Python code illustrations to show you exactly how each behaves under the hood. Watch the breakdown now to level up your Python skills, and let us know in the comments which concept you want us to cover next! #PythonProgramming #LearnPython #CodingTutorial #PythonKwargs #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain the difference betwwen a functions arbitrary positional arguments and positional only arguments then make an illustration for the same in python?",
+    "pdf_name": "explain_the_difference_betwwen_a_functions_arbitrary_positional_arguments_and_positional_only_arguments_then_make_an_illustration_for_the_same_in_python.pdf",
+    "created_time": "2026-12-03T20:43:01.632112+00:00",
+    "caption": "Can you explain the difference betwwen a functions arbitrary positional arguments and positional only arguments then make an illustration for the same in python?",
+    "model": "automated",
+    "order": 79
+  },
+  {
+    "topic": "Can you explain the difference betwwen a functions arbitrary positional arguments and positional only arguments then make an illustration for the same in python?",
+    "pdf_name": "can_you_explain_the_difference_betwwen_a_functions.pdf",
+    "created_time": "2026-12-03T23:50:37",
+    "caption": "Ever wondered how Python handles arguments that must be strictly positional versus those that accept anything you throw at them? Master these advanced function signatures with our latest tutorial, where we break down positional-only parameters and arbitrary positional arguments using clear, practical code examples including a hands-on error-handling demo. Watch now to level up your Python skills and write cleaner, more robust code. PythonProgramming CodingTutorial SoftwareEngineering PythonTips\n\nLet us know in the comments if you have any questions about this tutorial!",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you explain the difference betwwen a functions arbitrary positional arguments and positional only arguments then make an illustration for the same in python?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-12-03T21:38:58+00:00",
+    "caption": "Ever wondered where to draw the line between flexibility and strict control in your Python functions? Mastering arbitrary positional arguments and positional-only arguments is a game-changer for writing cleaner and more maintainable code. In our latest tutorial, we break down these two essential concepts with a clear, practical illustration so you can use them with confidence in your next project. Watch now to level up your Python skills, and let us know in the comments which argument type you find yourself using the most.\n\n#PythonProgramming #CodingTutorial #PythonTips #SoftwareDevelopment #LearnToCode",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "topic": "Can you explain the type of functions in pythonand illustrate an example use case for each?",
+    "pdf_name": "explain_the_type_of_functions_in_pythonand_illustrate_an_example_use_case_for_each.pdf",
+    "created_time": "2026-12-05T20:43:02.396586+00:00",
+    "caption": "Can you explain the type of functions in pythonand illustrate an example use case for each?",
+    "model": "automated",
+    "order": 78
+  },
+  {
+    "topic": "Can you explain the type of functions in pythonand illustrate an example use case for each?",
+    "pdf_name": "can_you_explain_the_type_of_functions_in_pythonand.pdf",
+    "created_time": "2026-12-05T23:49:31",
+    "caption": "Functions are the true building blocks of clean Python code, but knowing when to use each type can completely change how you write programs. In this concise tutorial, we break down built-in functions, user-defined logic, compact lambda expressions, and recursive functions using practical, real-world examples. Whether you need to quickly analyze data, write custom reusable tools, or handle complex mathematical calculations like factorials, this guide gives you the exact blueprint you need to write smarter code. Watch the full tutorial today to sharpen your coding skills, and drop a comment letting us know which Python function type is your favorite to work with.\n\n#PythonProgramming #LearnPython #PythonFunctions #CodingTutorial #TechEducation",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Can you explain the type of functions in pythonand illustrate an example use case for each?",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-12-05T21:18:10+00:00",
+    "caption": "Are you writing clean, efficient Python code, or are you overcomplicating your logic? Functions are the core building blocks of great software, but knowing when to use built-in, user-defined, lambda, or recursive functions makes all the difference. In this practical tutorial, we break down each function type step-by-step and walk through real-world examples to help you write smarter, more readable code. Watch the full walkthrough to level up your programming skills, and let us know in the comments which function type you use the most.\n\n#Python #LearnPython #CodingTutorial #PythonFunctions #SoftwareDevelopment",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Beginner project, Bill Splitter, part 1 of 3: read the bill and tip percent, convert them with float(), and calculate and print the tip and total with formatted output",
+    "pdf_name": "beginner_project_bill_splitter_part_1_of_3_read_the_bill_and_tip_percent_convert_them_with_float_and_calculate.pdf",
+    "created_time": "2026-12-08T00:25:31.776469+00:00",
+    "caption": "Python Project: Bill Splitter (Part 1/3) - Calculate the Tip\n\nToday we start a real mini project: a bill splitter. Part 1 calculates the tip.\n\nProject series: Bill Splitter - Part 1 of 3. Next part: Service Rating and Validation.\nWatch the parts in order from the project playlist.\n\nChallenge: Change the tip to 18 percent and tell me the new total in the comments. Part 2 tomorrow adds service ratings.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonproject #billsplitter\n",
+    "model": "automated",
+    "order": 127
+  },
+  {
+    "topic": "Beginner project, Bill Splitter, part 1 of 3: read the bill and tip percent, convert them with float(), and calculate and print the tip and total with formatted output",
+    "pdf_name": "beginner_project_bill_splitter_part_1_of_3_read_th.pdf",
+    "created_time": "2026-12-08T03:29:48",
+    "caption": "Ready to build a real-world tool while mastering Python basics? Welcome to part 1 of our 3-part Bill Splitter project! In this lesson, you will learn how to turn text inputs into numbers using float, calculate tip and total amounts, and format your output to two decimal places using f-strings. Here is a quick challenge for you: if the bill is 86.50 and you change the tip to 18 percent, what is the new total? Share your answer in the comments below! Be sure to subscribe for a new Python lesson every day, and tune in tomorrow for part 2 where we add custom service ratings.\n\n#Python #LearnPython #CodingForBeginners #PythonTutorial #CodeNewbie",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Beginner project, Bill Splitter, part 1 of 3: read the bill and tip percent, convert them with float(), and calculate and print the tip and total with formatted output",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-12-08T00:50:46+00:00",
+    "caption": "Python Project: Bill Splitter (Part 1/3) - Calculate the Tip\n\nToday we start a real mini project: a bill splitter. Part 1 calculates the tip.\n\nProject series: Bill Splitter - Part 1 of 3. Next part: Service Rating and Validation.\nWatch the parts in order from the project playlist.\n\nChallenge: Change the tip to 18 percent and tell me the new total in the comments. Part 2 tomorrow adds service ratings.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonproject #billsplitter",
+    "model": "prepared"
+  },
+  {
+    "topic": "Beginner project, Bill Splitter, part 2 of 3: choose a suggested tip from a service rating with if, elif and else, and reject a bill that is zero or negative",
+    "pdf_name": "beginner_project_bill_splitter_part_2_of_3_choose_a_suggested_tip_from_a_service_rating_with_if_elif_and_else.pdf",
+    "created_time": "2026-12-08T05:02:38.718580+00:00",
+    "caption": "Python Project: Bill Splitter (Part 2/3) - Service Rating and Validation\n\nYesterday our bill splitter used a fixed tip. Today the tip depends on the service.\n\nProject series: Bill Splitter - Part 2 of 3. Next part: Split Between Friends (Final).\nWatch the parts in order from the project playlist.\n\nChallenge: Add a new rating called 'excellent' with a 25 percent tip and share your code. Part 3 splits the bill between friends.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonproject #billsplitter\n",
+    "model": "automated",
+    "order": 193
+  },
+  {
+    "topic": "Beginner project, Bill Splitter, part 2 of 3: choose a suggested tip from a service rating with if, elif and else, and reject a bill that is zero or negative",
+    "pdf_name": "beginner_project_bill_splitter_part_2_of_3_choose.pdf",
+    "created_time": "2026-12-08T08:04:32",
+    "caption": "Ready to take your Python skills from basic syntax to real-world logic? Welcome to Part 2 of our Beginner Bill Splitter project! In this tutorial, we are making our app smarter using if, elif, and else statements. You will learn how to automatically assign suggested tips based on service ratings and implement simple validation to handle zero or negative bill amounts. It is a quick, practical lesson designed to build your confidence with essential control flow concepts in Python. Check out the full video to code along with us, and drop a comment if you have any questions! #PythonForBeginners #LearnPython #CodingTutorial #PythonProgramming #CodeWithMe",
+    "model": "gemini-3.5-flash"
+  },
+  {
+    "topic": "Beginner project, Bill Splitter, part 2 of 3: choose a suggested tip from a service rating with if, elif and else, and reject a bill that is zero or negative",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-12-08T05:33:42+00:00",
+    "caption": "Python Project: Bill Splitter (Part 2/3) - Service Rating and Validation\n\nYesterday our bill splitter used a fixed tip. Today the tip depends on the service.\n\nProject series: Bill Splitter - Part 2 of 3. Next part: Split Between Friends (Final).\nWatch the parts in order from the project playlist.\n\nChallenge: Add a new rating called 'excellent' with a 25 percent tip and share your code. Part 3 splits the bill between friends.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonproject #billsplitter",
+    "model": "prepared"
+  },
+  {
+    "topic": "Beginner project, Bill Splitter, part 3 of 3: split the final total between several people with int(), divide, round to two decimals and print a neat aligned receipt with f-strings",
+    "pdf_name": "beginner_project_bill_splitter_part_3_of_3_split_the_final_total_between_several_people_with_int_divide_round.pdf",
+    "created_time": "2026-12-08T10:30:27.160704+00:00",
+    "caption": "Python Project: Bill Splitter (Part 3/3) - Split Between Friends (Final)\n\nFinal part: the bill splitter divides the total between friends and prints a receipt.\n\nProject series: Bill Splitter - Part 3 of 3. This is the final part - the project is complete!\nWatch the parts in order from the project playlist.\n\nChallenge: Our project is finished! Change the number of people and post your receipt. Tomorrow we start loops.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonproject #billsplitter\n",
+    "model": "automated",
+    "order": 192
+  },
+  {
+    "topic": "Beginner project, Bill Splitter, part 3 of 3: split the final total between several people with int(), divide, round to two decimals and print a neat aligned receipt with f-strings",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-12-08T11:06:00+00:00",
+    "caption": "Python Project: Bill Splitter (Part 3/3) - Split Between Friends (Final)\n\nFinal part: the bill splitter divides the total between friends and prints a receipt.\n\nProject series: Bill Splitter - Part 3 of 3. This is the final part - the project is complete!\nWatch the parts in order from the project playlist.\n\nChallenge: Our project is finished! Change the number of people and post your receipt. Tomorrow we start loops.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonproject #billsplitter",
+    "model": "prepared"
+  },
+  {
+    "topic": "The break and continue statements in Python loops, how they differ from pass, with examples such as stopping a search early and skipping invalid items",
+    "pdf_name": "the_break_and_continue_statements_in_python_loops_how_they_differ_from_pass_with_examples_such_as_stopping_a_s.pdf",
+    "created_time": "2026-12-08T22:57:50.588703+00:00",
+    "caption": "Python break vs continue: Control Your Loops\n\nYour loop keeps running after it found the answer. break stops it and continue skips one round.\n\nChallenge: What does continue do inside a for loop? Comment your answer.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonbasics\n",
+    "model": "automated",
+    "order": 191
+  },
+  {
+    "topic": "The break and continue statements in Python loops, how they differ from pass, with examples such as stopping a search early and skipping invalid items",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-12-09T00:34:23+00:00",
+    "caption": "Python break vs continue: Control Your Loops\n\nYour loop keeps running after it found the answer. break stops it and continue skips one round.\n\nChallenge: What does continue do inside a for loop? Comment your answer.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonbasics",
+    "model": "prepared"
+  },
+  {
+    "topic": "The break and continue statements in Python loops, how they differ from pass, with examples such as stopping a search early and skipping invalid items",
+    "pdf_name": "the_break_and_continue_statements_in_python_loops_how_they_differ_from_pass_with_examples_such_as_stopping_a_s.pdf",
+    "created_time": "2026-12-09T20:43:02.284288+00:00",
+    "caption": "Python break vs continue: Control Your Loops\n\nYour loop keeps running after it found the answer. break stops it and continue skips one round.\n\nChallenge: What does continue do inside a for loop? Comment your answer.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonbasics\n",
+    "model": "automated",
+    "order": 191
+  },
+  {
+    "topic": "The break and continue statements in Python loops, how they differ from pass, with examples such as stopping a search early and skipping invalid items",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-12-09T21:42:28+00:00",
+    "caption": "Python break vs continue: Control Your Loops\n\nYour loop keeps running after it found the answer. break stops it and continue skips one round.\n\nChallenge: What does continue do inside a for loop? Comment your answer.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonbasics",
+    "model": "prepared"
+  },
+  {
+    "topic": "The else clause on for and while loops in Python, when it runs and when it does not, with a prime number search or item search example",
+    "pdf_name": "the_else_clause_on_for_and_while_loops_in_python_when_it_runs_and_when_it_does_not_with_a_prime_number_search.pdf",
+    "created_time": "2026-12-11T20:43:02.724015+00:00",
+    "caption": "Python for/else and while/else: The Loop Feature Beginners Miss\n\nPython loops have an else block, and almost nobody uses it correctly.\n\nChallenge: When does a loop's else block NOT run? Comment your answer.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonbasics\n",
+    "model": "automated",
+    "order": 190
+  },
+  {
+    "topic": "The else clause on for and while loops in Python, when it runs and when it does not, with a prime number search or item search example",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-12-11T21:59:03+00:00",
+    "caption": "Python for/else and while/else: The Loop Feature Beginners Miss\n\nPython loops have an else block, and almost nobody uses it correctly.\n\nChallenge: When does a loop's else block NOT run? Comment your answer.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonbasics",
+    "model": "prepared"
+  },
+  {
+    "topic": "Nested for loops in Python, how the inner loop restarts for every outer step, with a multiplication table and a simple star pattern",
+    "pdf_name": "nested_for_loops_in_python_how_the_inner_loop_restarts_for_every_outer_step_with_a_multiplication_table_and_a.pdf",
+    "created_time": "2026-12-13T20:43:02.080066+00:00",
+    "caption": "Python Nested Loops: Build a Multiplication Table\n\nA loop inside a loop sounds scary. Let's build a multiplication table with it.\n\nChallenge: How many times does the inner body run for range(3) inside range(4)? Comment it.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonbasics\n",
+    "model": "automated",
+    "order": 189
+  },
+  {
+    "topic": "Nested for loops in Python, how the inner loop restarts for every outer step, with a multiplication table and a simple star pattern",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-12-13T21:33:30+00:00",
+    "caption": "Python Nested Loops: Build a Multiplication Table\n\nA loop inside a loop sounds scary. Let's build a multiplication table with it.\n\nChallenge: How many times does the inner body run for range(3) inside range(4)? Comment it.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonbasics",
+    "model": "prepared"
+  },
+  {
+    "topic": "The difference between enumerate and zip in Python, looping with an index and looping over two lists at the same time, including zip stopping at the shortest list",
+    "pdf_name": "the_difference_between_enumerate_and_zip_in_python_looping_with_an_index_and_looping_over_two_lists_at_the_sam.pdf",
+    "created_time": "2026-12-15T20:43:02.051297+00:00",
+    "caption": "Python enumerate() vs zip(): Loop Over Two Lists Together\n\nStop using range(len(list)). enumerate() and zip() are cleaner.\n\nChallenge: Zip names and scores into pairs and comment the first pair.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonbasics\n",
+    "model": "automated",
+    "order": 188
+  },
+  {
+    "topic": "The difference between enumerate and zip in Python, looping with an index and looping over two lists at the same time, including zip stopping at the shortest list",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-12-15T21:20:38+00:00",
+    "caption": "Python enumerate() vs zip(): Loop Over Two Lists Together\n\nStop using range(len(list)). enumerate() and zip() are cleaner.\n\nChallenge: Zip names and scores into pairs and comment the first pair.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonbasics",
+    "model": "prepared"
+  },
+  {
+    "topic": "The None value and truthy and falsy values in Python, which values count as False in an if statement, with empty lists, zero and empty strings",
+    "pdf_name": "the_none_value_and_truthy_and_falsy_values_in_python_which_values_count_as_false_in_an_if_statement_with_empty.pdf",
+    "created_time": "2026-12-17T20:43:05.221575+00:00",
+    "caption": "Python None, Truthy and Falsy Values: Why if [] Is False\n\nWhy does Python treat an empty list as False? Truthiness explained.\n\nChallenge: Is the string '0' truthy or falsy? Comment your answer.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonbasics\n",
+    "model": "automated",
+    "order": 187
+  },
+  {
+    "topic": "The None value and truthy and falsy values in Python, which values count as False in an if statement, with empty lists, zero and empty strings",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-12-17T21:38:16+00:00",
+    "caption": "Python None, Truthy and Falsy Values: Why if [] Is False\n\nWhy does Python treat an empty list as False? Truthiness explained.\n\nChallenge: Is the string '0' truthy or falsy? Comment your answer.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonbasics",
+    "model": "prepared"
+  },
+  {
+    "topic": "Python's built-in number helpers round, abs, divmod, min, max, sum and pow, including the banker's rounding surprise of round(2.5), with small examples",
+    "pdf_name": "python_s_built_in_number_helpers_round_abs_divmod_min_max_sum_and_pow_including_the_banker_s_rounding_surprise.pdf",
+    "created_time": "2026-12-19T20:43:01.795387+00:00",
+    "caption": "Python round(), abs(), divmod(), min(), max() and sum() Explained\n\nround(2.5) gives 2 in Python. Here is why, and the built-ins you will use every day.\n\nChallenge: What does divmod(17, 5) return? Comment it.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonbasics\n",
+    "model": "automated",
+    "order": 186
+  },
+  {
+    "topic": "Python's built-in number helpers round, abs, divmod, min, max, sum and pow, including the banker's rounding surprise of round(2.5), with small examples",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-12-19T22:27:08+00:00",
+    "caption": "Python round(), abs(), divmod(), min(), max() and sum() Explained\n\nround(2.5) gives 2 in Python. Here is why, and the built-ins you will use every day.\n\nChallenge: What does divmod(17, 5) return? Comment it.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonbasics",
+    "model": "prepared"
+  },
+  {
+    "topic": "Nested lists in Python used as a grid or table, reading and changing items with two indexes, looping over rows and columns, and the classic [[0]*3]*3 mistake",
+    "pdf_name": "nested_lists_in_python_used_as_a_grid_or_table_reading_and_changing_items_with_two_indexes_looping_over_rows_a.pdf",
+    "created_time": "2026-12-21T20:43:02.648774+00:00",
+    "caption": "Python Nested Lists (2D Lists): Rows, Columns and Loops\n\nA list of lists is how Python stores a table. Careful with how you build one.\n\nChallenge: How do you read the item in row 2, column 1? Comment your code.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonlists\n",
+    "model": "automated",
+    "order": 185
+  },
+  {
+    "topic": "Nested lists in Python used as a grid or table, reading and changing items with two indexes, looping over rows and columns, and the classic [[0]*3]*3 mistake",
+    "pdf_name": "nested_lists_in_python_used_as_a_grid_or_table_reading_and_changing_items_with_two_indexes_looping_over_rows_a.pdf",
+    "created_time": "2026-12-23T20:43:02.005285+00:00",
+    "caption": "Python Nested Lists (2D Lists): Rows, Columns and Loops\n\nA list of lists is how Python stores a table. Careful with how you build one.\n\nChallenge: How do you read the item in row 2, column 1? Comment your code.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonlists\n",
+    "model": "automated",
+    "order": 185
+  },
+  {
+    "topic": "Nested lists in Python used as a grid or table, reading and changing items with two indexes, looping over rows and columns, and the classic [[0]*3]*3 mistake",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-12-23T22:05:47+00:00",
+    "caption": "Python Nested Lists (2D Lists): Rows, Columns and Loops\n\nA list of lists is how Python stores a table. Careful with how you build one.\n\nChallenge: How do you read the item in row 2, column 1? Comment your code.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonlists",
+    "model": "prepared"
+  }
+]

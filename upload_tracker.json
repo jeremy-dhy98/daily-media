@@ -1,0 +1,437 @@
+{
+    "educational_motivation": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1798075769/coding_for_freedom/educational_motivation.mp4",
+        "timestamp": 1798075770.1159132,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\manim\\Output\\videos\\spectacular_pro\\1080p60\\AnimatedQuoteWithBackground.mp4",
+        "mtime": 1797974400.0,
+        "size": 925269
+    },
+    "curated_pipeline": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1798075798/coding_for_freedom/curated_pipeline.mp4",
+        "timestamp": 1798075799.071784,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\StellarViewsDaily\\bing_media.mp4",
+        "mtime": 1797994286.0,
+        "size": 8432306
+    },
+    "apod_feature": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1798075755/coding_for_freedom/apod_feature.mp4",
+        "timestamp": 1798075756.42011,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\PROJECTS\\TUTOR_001\\TUTORIALS_MOTIVATION\\apod_media\\archive\\2026-12-23\\video.mp4",
+        "mtime": 1797993592.0,
+        "size": 13201594
+    },
+    "logo": {
+        "url": "https://res.cloudinary.com/dakbuiffu/image/upload/v1789136816/coding_for_freedom/static/logo.jpg",
+        "timestamp": 1789447709.36529,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\StellarViewsDaily\\logo.jpg",
+        "mtime": 1788857793.3919535,
+        "size": 91870
+    },
+    "bg2": {
+        "url": "https://res.cloudinary.com/dakbuiffu/image/upload/v1786009735/coding_for_freedom/static/bg2.png",
+        "timestamp": 1789447715.2427793,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\StellarViewsDaily\\bg2.png",
+        "mtime": 1788857749.435114,
+        "size": 2054523
+    },
+    "bg3": {
+        "url": "https://res.cloudinary.com/dakbuiffu/image/upload/v1786009741/coding_for_freedom/static/bg3.png",
+        "timestamp": 1789447722.0124981,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\StellarViewsDaily\\bg3.png",
+        "mtime": 1788857767.2073157,
+        "size": 1810252
+    },
+    "_tutorial_path_v3": true,
+    "tiktok_automation": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1798073566/coding_for_freedom/tiktok_automation.mp4",
+        "timestamp": 1798073571.1437008,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\74_tiktok_ready_tutorial.mp4",
+        "mtime": 1798065144.812068,
+        "size": 171260914
+    },
+    "youtube_tutorial_008": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1788961428/coding_for_freedom/tutorials/youtube_tutorial_008.mp4",
+        "timestamp": 1789449509.2224436,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\8_youtube_ready_tutorial.mp4",
+        "mtime": 1788955353.424294,
+        "size": 179472545
+    },
+    "youtube_tutorial_009": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1789016375/coding_for_freedom/tutorials/youtube_tutorial_009.mp4",
+        "timestamp": 1789450267.3264306,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\9_youtube_ready_tutorial.mp4",
+        "mtime": 1789001585.3059795,
+        "size": 95707819
+    },
+    "youtube_tutorial_010": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1789138580/coding_for_freedom/tutorials/youtube_tutorial_010.mp4",
+        "timestamp": 1789451468.13283,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\10_youtube_ready_tutorial.mp4",
+        "mtime": 1789098993.83159,
+        "size": 287691437
+    },
+    "youtube_tutorial_011": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1789216862/coding_for_freedom/tutorials/youtube_tutorial_011.mp4",
+        "timestamp": 1789452115.3960164,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\11_youtube_ready_tutorial.mp4",
+        "mtime": 1789192503.8905027,
+        "size": 69573578
+    },
+    "youtube_tutorial_012": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1789291969/coding_for_freedom/tutorials/youtube_tutorial_012.mp4",
+        "timestamp": 1789452881.297629,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\12_youtube_ready_tutorial.mp4",
+        "mtime": 1789286607.3624172,
+        "size": 79925623
+    },
+    "youtube_tutorial_013": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1789419023/coding_for_freedom/tutorials/youtube_tutorial_013.mp4",
+        "timestamp": 1789419032.733212,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\13_youtube_ready_tutorial.mp4",
+        "mtime": 1789362288.7939687,
+        "size": 471509181
+    },
+    "youtube_tutorial_014": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1789453864/coding_for_freedom/tutorials/youtube_tutorial_014.mp4",
+        "timestamp": 1789453868.4383998,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\14_youtube_ready_tutorial.mp4",
+        "mtime": 1789442633.0065975,
+        "size": 197618567
+    },
+    "youtube_tutorial_015": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1789537860/coding_for_freedom/tutorials/youtube_tutorial_015.mp4",
+        "timestamp": 1789537863.3304217,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\15_youtube_ready_tutorial.mp4",
+        "mtime": 1789536462.965037,
+        "size": 74492777
+    },
+    "youtube_tutorial_016": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1789686257/coding_for_freedom/tutorials/youtube_tutorial_016.mp4",
+        "timestamp": 1789686261.50901,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\16_youtube_ready_tutorial.mp4",
+        "mtime": 1789680295.4670408,
+        "size": 144689279
+    },
+    "youtube_tutorial_017": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1789729697/coding_for_freedom/tutorials/youtube_tutorial_017.mp4",
+        "timestamp": 1789729701.6490667,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\17_youtube_ready_tutorial.mp4",
+        "mtime": 1789727368.5935616,
+        "size": 139711805
+    },
+    "youtube_tutorial_019": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1789803886/coding_for_freedom/tutorials/youtube_tutorial_019.mp4",
+        "timestamp": 1789803892.4603996,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\19_youtube_ready_tutorial.mp4",
+        "mtime": 1789792777.5656593,
+        "size": 214265169
+    },
+    "youtube_tutorial_021": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1790213480/coding_for_freedom/tutorials/youtube_tutorial_021.mp4",
+        "timestamp": 1790213490.8203638,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\21_youtube_ready_tutorial.mp4",
+        "mtime": 1790178545.479483,
+        "size": 160921522
+    },
+    "youtube_tutorial_022": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1790261533/coding_for_freedom/tutorials/youtube_tutorial_022.mp4",
+        "timestamp": 1790261538.6991053,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\22_youtube_ready_tutorial.mp4",
+        "mtime": 1790229999.7701004,
+        "size": 270672911
+    },
+    "youtube_tutorial_023": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1790279042/coding_for_freedom/tutorials/youtube_tutorial_023.mp4",
+        "timestamp": 1790279051.2963924,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\23_youtube_ready_tutorial.mp4",
+        "mtime": 1790272946.3535695,
+        "size": 138832149
+    },
+    "youtube_tutorial_026": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1790367939/coding_for_freedom/tutorials/youtube_tutorial_026.mp4",
+        "timestamp": 1790367940.694049,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\26_youtube_ready_tutorial.mp4",
+        "mtime": 1790354668.265784,
+        "size": 41200129
+    },
+    "youtube_tutorial_027": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1790432645/coding_for_freedom/tutorials/youtube_tutorial_027.mp4",
+        "timestamp": 1790432647.08533,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\27_youtube_ready_tutorial.mp4",
+        "mtime": 1790400676.5449996,
+        "size": 100595628
+    },
+    "youtube_tutorial_028": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1790496964/coding_for_freedom/tutorials/youtube_tutorial_028.mp4",
+        "timestamp": 1790496963.5243828,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\28_youtube_ready_tutorial.mp4",
+        "mtime": 1790495134.2332437,
+        "size": 36048768
+    },
+    "youtube_tutorial_029": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1790576896/coding_for_freedom/tutorials/youtube_tutorial_029.mp4",
+        "timestamp": 1790670144.3502185,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\29_youtube_ready_tutorial.mp4",
+        "mtime": 1790523061.433625,
+        "size": 100500034
+    },
+    "youtube_tutorial_030": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1790670777/coding_for_freedom/tutorials/youtube_tutorial_030.mp4",
+        "timestamp": 1790670782.351378,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\30_youtube_ready_tutorial.mp4",
+        "mtime": 1790641727.8971043,
+        "size": 97359768
+    },
+    "youtube_tutorial_031": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1790835049/coding_for_freedom/tutorials/youtube_tutorial_031.mp4",
+        "timestamp": 1790835056.9451861,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\31_youtube_ready_tutorial.mp4",
+        "mtime": 1790833854.4802706,
+        "size": 199091482
+    },
+    "youtube_tutorial_032": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1791077955/coding_for_freedom/tutorials/youtube_tutorial_032.mp4",
+        "timestamp": 1791077958.0215511,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\32_youtube_ready_tutorial.mp4",
+        "mtime": 1791006305.3265493,
+        "size": 47563015
+    },
+    "youtube_tutorial_033": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1791078810/coding_for_freedom/tutorials/youtube_tutorial_033.mp4",
+        "timestamp": 1791078815.5587623,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\33_youtube_ready_tutorial.mp4",
+        "mtime": 1791064593.0491126,
+        "size": 212915990
+    },
+    "youtube_tutorial_035": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1791261504/coding_for_freedom/tutorials/youtube_tutorial_035.mp4",
+        "timestamp": 1791261511.7868667,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\35_youtube_ready_tutorial.mp4",
+        "mtime": 1791252775.3940837,
+        "size": 221070334
+    },
+    "youtube_tutorial_036": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1791341154/coding_for_freedom/tutorials/youtube_tutorial_036.mp4",
+        "timestamp": 1791341160.423745,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\36_youtube_ready_tutorial.mp4",
+        "mtime": 1791334072.4020174,
+        "size": 415027551
+    },
+    "youtube_tutorial_039": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1791778725/coding_for_freedom/tutorials/youtube_tutorial_039.mp4",
+        "timestamp": 1791778731.3625653,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\39_youtube_ready_tutorial.mp4",
+        "mtime": 1791706888.102589,
+        "size": 598118431
+    },
+    "youtube_tutorial_040": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1792075487/coding_for_freedom/tutorials/youtube_tutorial_040.mp4",
+        "timestamp": 1792075494.186417,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\40_youtube_ready_tutorial.mp4",
+        "mtime": 1792056284.4035482,
+        "size": 271339664
+    },
+    "youtube_tutorial_041": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1792223251/coding_for_freedom/tutorials/youtube_tutorial_041.mp4",
+        "timestamp": 1792223257.520872,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\41_youtube_ready_tutorial.mp4",
+        "mtime": 1792217042.5407703,
+        "size": 249057588
+    },
+    "youtube_tutorial_042": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1792646150/coding_for_freedom/tutorials/youtube_tutorial_042.mp4",
+        "timestamp": 1792646157.6565115,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\42_youtube_ready_tutorial.mp4",
+        "mtime": 1792367598.305709,
+        "size": 351096728
+    },
+    "youtube_tutorial_043": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1792650603/coding_for_freedom/tutorials/youtube_tutorial_043.mp4",
+        "timestamp": 1792650611.0957768,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\43_youtube_ready_tutorial.mp4",
+        "mtime": 1792555879.081196,
+        "size": 499900371
+    },
+    "youtube_tutorial_044": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1792820677/coding_for_freedom/tutorials/youtube_tutorial_044.mp4",
+        "timestamp": 1792820680.5955148,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\44_youtube_ready_tutorial.mp4",
+        "mtime": 1792724079.0443978,
+        "size": 177422681
+    },
+    "youtube_tutorial_046": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1793130557/coding_for_freedom/tutorials/youtube_tutorial_046.mp4",
+        "timestamp": 1793130560.9393587,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\46_youtube_ready_tutorial.mp4",
+        "mtime": 1793072797.5892017,
+        "size": 501053837
+    },
+    "youtube_tutorial_045": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1793093739/coding_for_freedom/tutorials/youtube_tutorial_045.mp4",
+        "timestamp": 1793132977.0179274,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\45_youtube_ready_tutorial.mp4",
+        "mtime": 1792888588.7780192,
+        "size": 350344723
+    },
+    "youtube_tutorial_048": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1793681694/coding_for_freedom/tutorials/youtube_tutorial_048.mp4",
+        "timestamp": 1793681700.7608168,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\48_youtube_ready_tutorial.mp4",
+        "mtime": 1793641071.2373197,
+        "size": 771474437
+    },
+    "youtube_tutorial_050": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1794108216/coding_for_freedom/tutorials/youtube_tutorial_050.mp4",
+        "timestamp": 1794108221.3378298,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\50_youtube_ready_tutorial.mp4",
+        "mtime": 1793951762.179661,
+        "size": 282898237
+    },
+    "youtube_tutorial_051": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1794109422/coding_for_freedom/tutorials/youtube_tutorial_051.mp4",
+        "timestamp": 1794109427.525483,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\51_youtube_ready_tutorial.mp4",
+        "mtime": 1794106244.2837205,
+        "size": 398815717
+    },
+    "youtube_tutorial_052": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1794274781/coding_for_freedom/tutorials/youtube_tutorial_052.mp4",
+        "timestamp": 1794274786.690733,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\52_youtube_ready_tutorial.mp4",
+        "mtime": 1794272685.9076993,
+        "size": 365901018
+    },
+    "youtube_tutorial_053": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1794817811/coding_for_freedom/tutorials/youtube_tutorial_053.mp4",
+        "timestamp": 1794817816.9404056,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\53_youtube_ready_tutorial.mp4",
+        "mtime": 1794815937.4919572,
+        "size": 268738515
+    },
+    "youtube_tutorial_056": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1795308578/coding_for_freedom/tutorials/youtube_tutorial_056.mp4",
+        "timestamp": 1795308582.826796,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\56_youtube_ready_tutorial.mp4",
+        "mtime": 1795307279.776112,
+        "size": 376158803
+    },
+    "youtube_tutorial_057": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1795476940/coding_for_freedom/tutorials/youtube_tutorial_057.mp4",
+        "timestamp": 1795476943.646227,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\57_youtube_ready_tutorial.mp4",
+        "mtime": 1795476025.344217,
+        "size": 230238030
+    },
+    "youtube_tutorial_058": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1795668123/coding_for_freedom/tutorials/youtube_tutorial_058.mp4",
+        "timestamp": 1795668129.5523348,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\58_youtube_ready_tutorial.mp4",
+        "mtime": 1795665059.6003754,
+        "size": 285693737
+    },
+    "youtube_tutorial_059": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1795823997/coding_for_freedom/tutorials/youtube_tutorial_059.mp4",
+        "timestamp": 1795824000.0923748,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\59_youtube_ready_tutorial.mp4",
+        "mtime": 1795823045.7506392,
+        "size": 111238117
+    },
+    "youtube_tutorial_060": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1796001236/coding_for_freedom/tutorials/youtube_tutorial_060.mp4",
+        "timestamp": 1796001239.8911216,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\60_youtube_ready_tutorial.mp4",
+        "mtime": 1795999385.8461187,
+        "size": 139232590
+    },
+    "youtube_tutorial_061": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1796177703/coding_for_freedom/tutorials/youtube_tutorial_061.mp4",
+        "timestamp": 1796177707.267622,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\61_youtube_ready_tutorial.mp4",
+        "mtime": 1796176612.7353644,
+        "size": 226956803
+    },
+    "youtube_tutorial_062": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1796342325/coding_for_freedom/tutorials/youtube_tutorial_062.mp4",
+        "timestamp": 1796342328.013941,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\62_youtube_ready_tutorial.mp4",
+        "mtime": 1796341114.1432934,
+        "size": 146612794
+    },
+    "youtube_tutorial_063": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1796510644/coding_for_freedom/tutorials/youtube_tutorial_063.mp4",
+        "timestamp": 1796510642.9492826,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\63_youtube_ready_tutorial.mp4",
+        "mtime": 1796510056.2862425,
+        "size": 86732928
+    },
+    "youtube_tutorial_064": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1796694495/coding_for_freedom/tutorials/youtube_tutorial_064.mp4",
+        "timestamp": 1796694498.4407978,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\64_youtube_ready_tutorial.mp4",
+        "mtime": 1796694125.0816774,
+        "size": 70548401
+    },
+    "youtube_tutorial_065": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1796712981/coding_for_freedom/tutorials/youtube_tutorial_065.mp4",
+        "timestamp": 1796712984.5514066,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\65_youtube_ready_tutorial.mp4",
+        "mtime": 1796712460.7844634,
+        "size": 131856897
+    },
+    "youtube_tutorial_066": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1796732850/coding_for_freedom/tutorials/youtube_tutorial_066.mp4",
+        "timestamp": 1796732853.7962928,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\66_youtube_ready_tutorial.mp4",
+        "mtime": 1796732187.5520735,
+        "size": 84528465
+    },
+    "youtube_tutorial_068": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1796863447/coding_for_freedom/tutorials/youtube_tutorial_068.mp4",
+        "timestamp": 1796863452.2004552,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\68_youtube_ready_tutorial.mp4",
+        "mtime": 1796862216.962913,
+        "size": 188779290
+    },
+    "youtube_tutorial_069": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1797040642/coding_for_freedom/tutorials/youtube_tutorial_069.mp4",
+        "timestamp": 1797040647.8166275,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\69_youtube_ready_tutorial.mp4",
+        "mtime": 1797037951.4108992,
+        "size": 467256550
+    },
+    "youtube_tutorial_070": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1797208126/coding_for_freedom/tutorials/youtube_tutorial_070.mp4",
+        "timestamp": 1797208131.7569764,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\70_youtube_ready_tutorial.mp4",
+        "mtime": 1797206140.3281243,
+        "size": 301587506
+    },
+    "youtube_tutorial_071": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1797375811/coding_for_freedom/tutorials/youtube_tutorial_071.mp4",
+        "timestamp": 1797375816.1572835,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\71_youtube_ready_tutorial.mp4",
+        "mtime": 1797374086.7298927,
+        "size": 389911083
+    },
+    "youtube_tutorial_072": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1797551277/coding_for_freedom/tutorials/youtube_tutorial_072.mp4",
+        "timestamp": 1797551279.571468,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\72_youtube_ready_tutorial.mp4",
+        "mtime": 1797550371.4232836,
+        "size": 127451700
+    },
+    "youtube_tutorial_073": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1797732240/coding_for_freedom/tutorials/youtube_tutorial_073.mp4",
+        "timestamp": 1797732245.5352418,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\73_youtube_ready_tutorial.mp4",
+        "mtime": 1797730546.726643,
+        "size": 217105345
+    },
+    "youtube_tutorial_074": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1798075706/coding_for_freedom/tutorials/youtube_tutorial_074.mp4",
+        "timestamp": 1798075712.2022796,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\74_youtube_ready_tutorial.mp4",
+        "mtime": 1798073062.013658,
+        "size": 477090910
+    }
+}

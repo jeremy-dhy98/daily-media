@@ -1,0 +1,23 @@
+{
+  "N-break-continue": {
+    "1": "variables/functions: shopping_cart, warehouse_bins, target_item, broken_total, cart_total, valid_count, item, found_at_index, audit_codes, code; sample values: 'Avocado', 'Bananas', 'Coffee Beans', 'Olive Oil', 'Pasta', 'OK', 'PASS_TEST', 'CONTINUE_TEST'"
+  },
+  "N-loop-else": {
+    "1": "variables/functions: shipment_alpha, shipment_beta, test_token_composite, test_token_prime, item, candidate, divisor, is_prime_status; sample values: 'Scanning Shipment Alpha:', 'Scanning Shipment Beta:', 'sku', 'name', 'defective', 'W-101', 'Ergonomic Mouse', 'W-102'"
+  },
+  "N-nested-loops": {
+    "1": "variables/functions: table_size, star_rows, outer_day, header_line, col_header, row_factor, current_tier, row_number, inner_task, row_text; sample values: '---', 'Multiplication Table ---', '----+', 'Outer step', '----', 'Tier', 'Caught', 'outer_day='"
+  },
+  "N-enumerate-zip": {
+    "1": "variables/functions: teams, round1_scores, round2_bonuses, total_round1, table_number, team, score, bonus, entry_number; sample values: 'Quizards', 'Brainiacs', 'Smarty Pints', 'Trivia Newton John', 'Teams count:', ', Bonus entries count:', 'Table #', 'points'"
+  },
+  "N-truthiness": {
+    "1": "variables/functions: customer_name, cart_items, delivery_note, promo_code, reward_points, gift_wrap_fee, extra_coupons, falsy_candidates, cleaned_promo, label; sample values: 'Maya Lin', 'Customer:', 'Promo code applied:', 'None', 'Boolean False', 'Integer zero (0)', 'Float zero (0.0)', \"Empty string ('')\""
+  },
+  "N-builtin-math": {
+    "1": "variables/functions: ledger_balance, cash_variance, exposure, absolute_variance, item_tax, rounded_tax, total_bags, crate_capacity, ticket_totals, smallest_ticket; sample values: 'Reported balance: $', '-> Financial exposure: $', '-> Total deviation: $', 'Tax rate result:', 'round(1.5) ->', '(rounds UP to even 2)', 'round(2.5) ->', 'round(3.5) ->'"
+  },
+  "N-nested-lists": {
+    "1": "variables/functions: broken_garage, garage, requested_row, requested_col, park_row, park_col, total_parked, row_index, current_status, row_label; sample values: 'Updated raw grid:', 'Spot 0  Spot 1  Spot 2', 'Spot status:', 'Before parking, spot (', ') holds:', 'After parking, spot (', 'Row', 'Total parked cars:'"
+  }
+}
