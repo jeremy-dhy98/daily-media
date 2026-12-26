@@ -75,6 +75,9 @@ jobs:
           Get-ChildItem $env:OUT -Force | Select-Object -ExpandProperty Name
           exit 0
 
+      - name: Install ffmpeg
+        run: choco install ffmpeg -y --no-progress
+
       # ---------- YouTube ----------
       - name: Upload to YouTube
         if: inputs.target == 'youtube'
@@ -92,6 +95,7 @@ jobs:
           printf '%s' "$TOKEN_PY" > youtube/tokens/python.json
           printf '%s' "$TOKEN_PO" > youtube/tokens/poetry.json
           printf '%s' "$TOKEN_SV" > youtube/tokens/StellarViewsDaily.json
+          python -c "import json; p='youtube/config.json'; c=json.load(open(p,encoding='utf-8-sig')); c['channels']={k:v for k,v in c['channels'].items() if k in ('python','poetry')}; json.dump(c,open(p,'w',encoding='utf-8'))"
           YT_SCRIPT_DIR="$GITHUB_WORKSPACE/youtube" python youtube/run_youtube_pc.py
 
       # ---------- Poster ----------
@@ -125,9 +129,6 @@ jobs:
           done
           exit $missing
 
-      - name: Install ffmpeg
-        if: inputs.target == 'poster'
-        run: choco install ffmpeg -y --no-progress
 
       - name: Post the tutorial
         if: inputs.target == 'poster'
