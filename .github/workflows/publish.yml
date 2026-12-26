@@ -84,12 +84,14 @@ jobs:
           CLIENT: ${{ secrets.YT_CLIENT_SECRET_JSON }}
           TOKEN_PY: ${{ secrets.YT_TOKEN_PYTHON_JSON }}
           TOKEN_PO: ${{ secrets.YT_TOKEN_POETRY_JSON }}
+          TOKEN_SV: ${{ secrets.YT_TOKEN_STELLAR_JSON }}
         run: |
           mkdir -p youtube/tokens
           printf '%s' "$CONFIG"   > youtube/config.json
           printf '%s' "$CLIENT"   > youtube/client_secret.json
           printf '%s' "$TOKEN_PY" > youtube/tokens/python.json
           printf '%s' "$TOKEN_PO" > youtube/tokens/poetry.json
+          printf '%s' "$TOKEN_SV" > youtube/tokens/StellarViewsDaily.json
           YT_SCRIPT_DIR="$GITHUB_WORKSPACE/youtube" python youtube/run_youtube_pc.py
 
       # ---------- Poster ----------
