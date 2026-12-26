@@ -21,6 +21,6 @@
     "1": "variables/functions: broken_garage, garage, requested_row, requested_col, park_row, park_col, total_parked, row_index, current_status, row_label; sample values: 'Updated raw grid:', 'Spot 0  Spot 1  Spot 2', 'Spot status:', 'Before parking, spot (', ') holds:', 'After parking, spot (', 'Row', 'Total parked cars:'"
   },
   "N-copy-deepcopy": {
-    "1": "variables/functions: original_gradebook, assigned_gradebook, shallow_gradebook, deep_gradebook, broken_copy; sample values: 'Original:', 'Assigned:', 'Shallow:', 'Deep:', 'Alice', 'Bob', 'Outer list ID:', \"Alice's scores ID:\""
+    "1": "variables/functions: monday_order, tuesday_shallow, item_to_remove, friday_deep, monday_turkey_index; sample values: 'Turkey Sandwich', 'Initial Monday order:', '| IDs:', 'vs', 'Falafel Bowl', 'Tuesday shallow copy:', 'Final Monday order:', 'Mains'"
   }
 }

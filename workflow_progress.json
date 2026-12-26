@@ -557,10 +557,23 @@
       "compress_exit": 0,
       "status": "success",
       "finished_at": "2026-12-24T01:30:08.223720+00:00"
+    },
+    {
+      "order": 184,
+      "uid": "N-copy-deepcopy",
+      "title": "Python copy() vs deepcopy(): Why Nested Lists Surprise You",
+      "topic": "Shallow copy versus deep copy in Python with the copy module, why changing a nested list through a copy changes the original, and when to use deepcopy",
+      "started_at": "2026-12-26T05:26:19.620741+00:00",
+      "tutor_exit": 0,
+      "teaser_exit": 0,
+      "inspector_exit": 0,
+      "compress_exit": 0,
+      "status": "success",
+      "finished_at": "2026-12-26T09:05:52.529083+00:00"
     }
   ],
-  "last_successful_run": "2026-12-24T01:30:08.223720+00:00",
-  "last_processed_order": 185,
+  "last_successful_run": "2026-12-26T09:05:52.529083+00:00",
+  "last_processed_order": 184,
   "legacy_processed_orders": [
     120,
     119,
@@ -607,7 +620,7 @@
     78
   ],
   "schema_version": 3,
-  "next_teaser_number": 11,
+  "next_teaser_number": 12,
   "copy_history": {
     "P-bill-1": [
       {
@@ -688,6 +701,14 @@
         "hook": "A list of lists is how Python stores a table. Careful with how you build one.",
         "challenge": "How do you read the item in row 2, column 1? Comment your code."
       }
+    ],
+    "N-copy-deepcopy": [
+      {
+        "cycle": 1,
+        "title": "Python copy() vs deepcopy(): Why Nested Lists Surprise You",
+        "hook": "You copied the list, changed the copy, and the original changed too. Shallow vs deep copy explained.",
+        "challenge": "Does copy() protect the inner lists of a list of lists? Comment yes or no."
+      }
     ]
   },
   "processed_uids": [
@@ -743,7 +764,8 @@
     "N-enumerate-zip",
     "N-truthiness",
     "N-builtin-math",
-    "N-nested-lists"
+    "N-nested-lists",
+    "N-copy-deepcopy"
   ],
   "previous_processed_orders": [
     88,
@@ -790,5 +812,16 @@
     139,
     140,
     127
-  ]
+  ],
+  "poetry_runs": [
+    {
+      "date": "2026-12-26",
+      "started_at": "2026-12-26T09:05:52.532858+00:00",
+      "finished_at": "2026-12-26T09:24:59.095002+00:00",
+      "exit": 0,
+      "attempts": 1,
+      "waiting_before": 0
+    }
+  ],
+  "last_poetry_success_date": "2026-12-26"
 }
