@@ -88,7 +88,7 @@ def make_noninteractive_get_credentials(yt):
         if not token_file.exists():
             raise AuthProblem(f"No saved login for '{channel_cfg.name}' ({token_file}).")
 
-        creds = Credentials.from_authorized_user_file(str(token_file), yt.SCOPES)
+        creds = Credentials.from_authorized_user_file(str(token_file))  # no scopes: keep what was granted
         if not creds.valid:  # access token missing or expired -> refresh it
             if not creds.refresh_token:
                 raise AuthProblem(f"The saved login for '{channel_cfg.name}' has no refresh token.")
