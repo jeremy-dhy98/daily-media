@@ -1551,5 +1551,13 @@
     "caption": "Python copy() vs deepcopy(): Why Nested Lists Surprise You\n\nYou copied the list, changed the copy, and the original changed too. Shallow vs deep copy explained.\n\nChallenge: Does copy() protect the inner lists of a list of lists? Comment yes or no.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonlists\n",
     "model": "automated",
     "order": 184
+  },
+  {
+    "topic": "Shallow copy versus deep copy in Python with the copy module, why changing a nested list through a copy changes the original, and when to use deepcopy",
+    "pdf_name": "shallow_copy_versus_deep_copy_in_python_with_the_copy_module_why_changing_a_nested_list_through_a_copy_changes.pdf",
+    "created_time": "2026-12-26T05:03:26.837928+00:00",
+    "caption": "Python copy() vs deepcopy(): Why Nested Lists Surprise You\n\nYou copied the list, changed the copy, and the original changed too. Shallow vs deep copy explained.\n\nChallenge: Does copy() protect the inner lists of a list of lists? Comment yes or no.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonlists\n",
+    "model": "automated",
+    "order": 184
   }
 ]
