@@ -570,10 +570,23 @@
       "compress_exit": 0,
       "status": "success",
       "finished_at": "2026-12-26T09:05:52.529083+00:00"
+    },
+    {
+      "order": 183,
+      "uid": "N-list-comprehension",
+      "title": "Python List Comprehension vs for Loop: Write Cleaner Code",
+      "topic": "List comprehensions in Python compared with the equivalent for loop, including a condition with if, an if-else expression and when a plain loop is more readable",
+      "started_at": "2026-12-27T20:38:55.799960+00:00",
+      "tutor_exit": 0,
+      "teaser_exit": 0,
+      "inspector_exit": 0,
+      "compress_exit": 0,
+      "status": "success",
+      "finished_at": "2026-12-28T00:34:55.832614+00:00"
     }
   ],
-  "last_successful_run": "2026-12-26T09:05:52.529083+00:00",
-  "last_processed_order": 184,
+  "last_successful_run": "2026-12-28T00:34:55.832614+00:00",
+  "last_processed_order": 183,
   "legacy_processed_orders": [
     120,
     119,
@@ -620,7 +633,7 @@
     78
   ],
   "schema_version": 3,
-  "next_teaser_number": 12,
+  "next_teaser_number": 13,
   "copy_history": {
     "P-bill-1": [
       {
@@ -709,6 +722,14 @@
         "hook": "You copied the list, changed the copy, and the original changed too. Shallow vs deep copy explained.",
         "challenge": "Does copy() protect the inner lists of a list of lists? Comment yes or no."
       }
+    ],
+    "N-list-comprehension": [
+      {
+        "cycle": 1,
+        "title": "Python List Comprehension vs for Loop: Write Cleaner Code",
+        "hook": "Turn a four-line loop into one readable line with a list comprehension.",
+        "challenge": "Write a list comprehension that squares the even numbers from 1 to 10. Comment it."
+      }
     ]
   },
   "processed_uids": [
@@ -765,7 +786,8 @@
     "N-truthiness",
     "N-builtin-math",
     "N-nested-lists",
-    "N-copy-deepcopy"
+    "N-copy-deepcopy",
+    "N-list-comprehension"
   ],
   "previous_processed_orders": [
     88,
@@ -821,7 +843,15 @@
       "exit": 0,
       "attempts": 1,
       "waiting_before": 0
+    },
+    {
+      "date": "2026-12-28",
+      "started_at": "2026-12-28T00:34:55.834634+00:00",
+      "finished_at": "2026-12-28T00:38:19.477025+00:00",
+      "exit": 0,
+      "attempts": 1,
+      "waiting_before": 0
     }
   ],
-  "last_poetry_success_date": "2026-12-26"
+  "last_poetry_success_date": "2026-12-28"
 }

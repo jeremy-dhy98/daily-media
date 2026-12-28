@@ -22,5 +22,8 @@
   },
   "N-copy-deepcopy": {
     "1": "variables/functions: monday_order, tuesday_shallow, item_to_remove, friday_deep, monday_turkey_index; sample values: 'Turkey Sandwich', 'Initial Monday order:', '| IDs:', 'vs', 'Falafel Bowl', 'Tuesday shallow copy:', 'Final Monday order:', 'Mains'"
+  },
+  "N-list-comprehension": {
+    "1": "variables/functions: cart_items, min_price_filter, line_totals_loop, item, line_totals_comp, premium_available_loop, premium_available_comp, order_labels_loop, order_labels_comp, order_subtotal; sample values: 'Line totals (for loop):', 'Order labels (for loop):', 'Backordered items:', 'name', 'price', 'quantity', 'in_stock', 'Sourdough Loaf'"
   }
 }
