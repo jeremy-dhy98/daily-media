@@ -596,10 +596,23 @@
       "compress_exit": 0,
       "status": "success",
       "finished_at": "2026-12-29T01:41:02.461931+00:00"
+    },
+    {
+      "order": 181,
+      "uid": "N-random",
+      "title": "Python random Module: randint, choice, shuffle and seed",
+      "topic": "The random module in Python with randint, random, choice, sample, shuffle and seed, and why seeding makes results repeatable, used for a dice roll and a random pick",
+      "started_at": "2026-12-29T20:39:00.601823+00:00",
+      "tutor_exit": 0,
+      "teaser_exit": 0,
+      "inspector_exit": 0,
+      "compress_exit": 0,
+      "status": "success",
+      "finished_at": "2026-12-29T23:42:13.186330+00:00"
     }
   ],
-  "last_successful_run": "2026-12-29T01:41:02.461931+00:00",
-  "last_processed_order": 182,
+  "last_successful_run": "2026-12-29T23:42:13.186330+00:00",
+  "last_processed_order": 181,
   "legacy_processed_orders": [
     120,
     119,
@@ -646,7 +659,7 @@
     78
   ],
   "schema_version": 3,
-  "next_teaser_number": 14,
+  "next_teaser_number": 15,
   "copy_history": {
     "P-bill-1": [
       {
@@ -751,6 +764,14 @@
         "hook": "Build a whole dictionary in one line. Dictionary and set comprehensions made simple.",
         "challenge": "Create a dictionary of numbers 1 to 5 and their squares in one line. Comment it."
       }
+    ],
+    "N-random": [
+      {
+        "cycle": 1,
+        "title": "Python random Module: randint, choice, shuffle and seed",
+        "hook": "Want your program to roll dice or pick a winner? The random module does it.",
+        "challenge": "What does random.seed(1) change about the numbers you get? Comment your answer."
+      }
     ]
   },
   "processed_uids": [
@@ -809,7 +830,8 @@
     "N-nested-lists",
     "N-copy-deepcopy",
     "N-list-comprehension",
-    "N-dict-set-comprehension"
+    "N-dict-set-comprehension",
+    "N-random"
   ],
   "previous_processed_orders": [
     88,

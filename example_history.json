@@ -28,5 +28,8 @@
   },
   "N-dict-set-comprehension": {
     "1": "variables/functions: skus, names, raw_categories, sku_features, catalog_loop, catalog_comp, clean_categories_loop, category, clean_categories_comp, inverted_catalog_loop; sample values: 'SKU-101', 'SKU-102', 'SKU-103', 'SKU-104', 'SKU-105', 'Desk Lamp', 'Mechanical Keyboard', 'Monitor Stand'"
+  },
+  "N-random": {
+    "1": "variables/functions: players, prizes, requested_winners, match_seed, die_one, die_two, dice_total, bonus_chance, turn_order, shuffle_return_value; sample values: 'Maya', 'Liam', 'Noah', 'Sofia', 'Ethan', 'Board Game', 'Cafe Mug', 'Sticker Pack'"
   }
 }
