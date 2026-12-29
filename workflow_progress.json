@@ -583,10 +583,23 @@
       "compress_exit": 0,
       "status": "success",
       "finished_at": "2026-12-28T00:34:55.832614+00:00"
+    },
+    {
+      "order": 182,
+      "uid": "N-dict-set-comprehension",
+      "title": "Python Dictionary and Set Comprehensions Explained",
+      "topic": "Dictionary comprehensions and set comprehensions in Python, building a dictionary from two lists, inverting a dictionary and removing duplicates, compared with loops",
+      "started_at": "2026-12-28T20:39:04.781696+00:00",
+      "tutor_exit": 0,
+      "teaser_exit": 0,
+      "inspector_exit": 0,
+      "compress_exit": 0,
+      "status": "success",
+      "finished_at": "2026-12-29T01:41:02.461931+00:00"
     }
   ],
-  "last_successful_run": "2026-12-28T00:34:55.832614+00:00",
-  "last_processed_order": 183,
+  "last_successful_run": "2026-12-29T01:41:02.461931+00:00",
+  "last_processed_order": 182,
   "legacy_processed_orders": [
     120,
     119,
@@ -633,7 +646,7 @@
     78
   ],
   "schema_version": 3,
-  "next_teaser_number": 13,
+  "next_teaser_number": 14,
   "copy_history": {
     "P-bill-1": [
       {
@@ -730,6 +743,14 @@
         "hook": "Turn a four-line loop into one readable line with a list comprehension.",
         "challenge": "Write a list comprehension that squares the even numbers from 1 to 10. Comment it."
       }
+    ],
+    "N-dict-set-comprehension": [
+      {
+        "cycle": 1,
+        "title": "Python Dictionary and Set Comprehensions Explained",
+        "hook": "Build a whole dictionary in one line. Dictionary and set comprehensions made simple.",
+        "challenge": "Create a dictionary of numbers 1 to 5 and their squares in one line. Comment it."
+      }
     ]
   },
   "processed_uids": [
@@ -787,7 +808,8 @@
     "N-builtin-math",
     "N-nested-lists",
     "N-copy-deepcopy",
-    "N-list-comprehension"
+    "N-list-comprehension",
+    "N-dict-set-comprehension"
   ],
   "previous_processed_orders": [
     88,
@@ -851,7 +873,15 @@
       "exit": 0,
       "attempts": 1,
       "waiting_before": 0
+    },
+    {
+      "date": "2026-12-29",
+      "started_at": "2026-12-29T01:41:02.465720+00:00",
+      "finished_at": "2026-12-29T01:47:45.211814+00:00",
+      "exit": 0,
+      "attempts": 1,
+      "waiting_before": 0
     }
   ],
-  "last_poetry_success_date": "2026-12-28"
+  "last_poetry_success_date": "2026-12-29"
 }

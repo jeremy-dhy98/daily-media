@@ -25,5 +25,8 @@
   },
   "N-list-comprehension": {
     "1": "variables/functions: cart_items, min_price_filter, line_totals_loop, item, line_totals_comp, premium_available_loop, premium_available_comp, order_labels_loop, order_labels_comp, order_subtotal; sample values: 'Line totals (for loop):', 'Order labels (for loop):', 'Backordered items:', 'name', 'price', 'quantity', 'in_stock', 'Sourdough Loaf'"
+  },
+  "N-dict-set-comprehension": {
+    "1": "variables/functions: skus, names, raw_categories, sku_features, catalog_loop, catalog_comp, clean_categories_loop, category, clean_categories_comp, inverted_catalog_loop; sample values: 'SKU-101', 'SKU-102', 'SKU-103', 'SKU-104', 'SKU-105', 'Desk Lamp', 'Mechanical Keyboard', 'Monitor Stand'"
   }
 }
