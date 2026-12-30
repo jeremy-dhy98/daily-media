@@ -609,10 +609,23 @@
       "compress_exit": 0,
       "status": "success",
       "finished_at": "2026-12-29T23:42:13.186330+00:00"
+    },
+    {
+      "order": 168,
+      "uid": "P-guess-1",
+      "title": "Python Project: Number Guessing Game (Part 1/4) - Secret Number",
+      "topic": "Beginner project, Number Guessing Game, part 1 of 4: pick a secret number with random.randint and compare one guess to it using if, elif and else",
+      "started_at": "2026-12-30T22:20:48.168605+00:00",
+      "tutor_exit": 0,
+      "teaser_exit": 0,
+      "inspector_exit": 0,
+      "compress_exit": 0,
+      "status": "success",
+      "finished_at": "2026-12-30T23:01:46.834359+00:00"
     }
   ],
-  "last_successful_run": "2026-12-29T23:42:13.186330+00:00",
-  "last_processed_order": 181,
+  "last_successful_run": "2026-12-30T23:01:46.834359+00:00",
+  "last_processed_order": 168,
   "legacy_processed_orders": [
     120,
     119,
@@ -659,7 +672,7 @@
     78
   ],
   "schema_version": 3,
-  "next_teaser_number": 15,
+  "next_teaser_number": 16,
   "copy_history": {
     "P-bill-1": [
       {
@@ -772,6 +785,14 @@
         "hook": "Want your program to roll dice or pick a winner? The random module does it.",
         "challenge": "What does random.seed(1) change about the numbers you get? Comment your answer."
       }
+    ],
+    "P-guess-1": [
+      {
+        "cycle": 1,
+        "title": "Python Project: Number Guessing Game (Part 1/4) - Secret Number",
+        "hook": "Let's build a game! Part 1: the computer picks a secret number.",
+        "challenge": "Change the range to 1 to 50 and tell me your secret number in the comments. Part 2 adds the loop."
+      }
     ]
   },
   "processed_uids": [
@@ -831,7 +852,8 @@
     "N-copy-deepcopy",
     "N-list-comprehension",
     "N-dict-set-comprehension",
-    "N-random"
+    "N-random",
+    "P-guess-1"
   ],
   "previous_processed_orders": [
     88,
@@ -903,7 +925,15 @@
       "exit": 0,
       "attempts": 1,
       "waiting_before": 0
+    },
+    {
+      "date": "2026-12-30",
+      "started_at": "2026-12-30T23:01:46.838119+00:00",
+      "finished_at": "2026-12-30T23:07:44.113010+00:00",
+      "exit": 0,
+      "attempts": 1,
+      "waiting_before": 0
     }
   ],
-  "last_poetry_success_date": "2026-12-29"
+  "last_poetry_success_date": "2026-12-30"
 }
