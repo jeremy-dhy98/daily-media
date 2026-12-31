@@ -1634,5 +1634,20 @@
     "created_time": "2026-12-30T22:32:07+00:00",
     "caption": "Python Project: Number Guessing Game (Part 1/4) - Secret Number\n\nLet's build a game! Part 1: the computer picks a secret number.\n\nProject series: Number Guessing Game - Part 1 of 4. Next part: Loop Until You Win.\nWatch the parts in order from the project playlist.\n\nChallenge: Change the range to 1 to 50 and tell me your secret number in the comments. Part 2 adds the loop.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonproject #numberguessinggame",
     "model": "prepared"
+  },
+  {
+    "topic": "Beginner project, Number Guessing Game, part 2 of 4: keep asking for guesses with a while loop, count the attempts and stop when the guess is correct",
+    "pdf_name": "beginner_project_number_guessing_game_part_2_of_4_keep_asking_for_guesses_with_a_while_loop_count_the_attempts.pdf",
+    "created_time": "2026-12-31T20:39:05.894765+00:00",
+    "caption": "Python Project: Number Guessing Game (Part 2/4) - Loop Until You Win\n\nOne guess is no game. Today a while loop keeps asking until you win.\n\nProject series: Number Guessing Game - Part 2 of 4. Next part: Attempt Limit and Hints.\nWatch the parts in order from the project playlist.\n\nChallenge: Add a guess to the list that wins faster and post how many attempts it took. Part 3 adds limits and hints.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonproject #numberguessinggame\n",
+    "model": "automated",
+    "order": 167
+  },
+  {
+    "topic": "Beginner project, Number Guessing Game, part 2 of 4: keep asking for guesses with a while loop, count the attempts and stop when the guess is correct",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2026-12-31T20:58:13+00:00",
+    "caption": "Python Project: Number Guessing Game (Part 2/4) - Loop Until You Win\n\nOne guess is no game. Today a while loop keeps asking until you win.\n\nProject series: Number Guessing Game - Part 2 of 4. Next part: Attempt Limit and Hints.\nWatch the parts in order from the project playlist.\n\nChallenge: Add a guess to the list that wins faster and post how many attempts it took. Part 3 adds limits and hints.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonproject #numberguessinggame",
+    "model": "prepared"
   }
 ]

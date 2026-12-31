@@ -622,10 +622,23 @@
       "compress_exit": 0,
       "status": "success",
       "finished_at": "2026-12-30T23:01:46.834359+00:00"
+    },
+    {
+      "order": 167,
+      "uid": "P-guess-2",
+      "title": "Python Project: Number Guessing Game (Part 2/4) - Loop Until You Win",
+      "topic": "Beginner project, Number Guessing Game, part 2 of 4: keep asking for guesses with a while loop, count the attempts and stop when the guess is correct",
+      "started_at": "2026-12-31T20:39:05.896774+00:00",
+      "tutor_exit": 0,
+      "teaser_exit": 0,
+      "inspector_exit": 0,
+      "compress_exit": 0,
+      "status": "success",
+      "finished_at": "2026-12-31T21:38:43.546965+00:00"
     }
   ],
-  "last_successful_run": "2026-12-30T23:01:46.834359+00:00",
-  "last_processed_order": 168,
+  "last_successful_run": "2026-12-31T21:38:43.546965+00:00",
+  "last_processed_order": 167,
   "legacy_processed_orders": [
     120,
     119,
@@ -672,7 +685,7 @@
     78
   ],
   "schema_version": 3,
-  "next_teaser_number": 16,
+  "next_teaser_number": 17,
   "copy_history": {
     "P-bill-1": [
       {
@@ -793,6 +806,14 @@
         "hook": "Let's build a game! Part 1: the computer picks a secret number.",
         "challenge": "Change the range to 1 to 50 and tell me your secret number in the comments. Part 2 adds the loop."
       }
+    ],
+    "P-guess-2": [
+      {
+        "cycle": 1,
+        "title": "Python Project: Number Guessing Game (Part 2/4) - Loop Until You Win",
+        "hook": "One guess is no game. Today a while loop keeps asking until you win.",
+        "challenge": "Add a guess to the list that wins faster and post how many attempts it took. Part 3 adds limits and hints."
+      }
     ]
   },
   "processed_uids": [
@@ -853,7 +874,8 @@
     "N-list-comprehension",
     "N-dict-set-comprehension",
     "N-random",
-    "P-guess-1"
+    "P-guess-1",
+    "P-guess-2"
   ],
   "previous_processed_orders": [
     88,
@@ -933,7 +955,15 @@
       "exit": 0,
       "attempts": 1,
       "waiting_before": 0
+    },
+    {
+      "date": "2026-12-31",
+      "started_at": "2026-12-31T21:38:43.549602+00:00",
+      "finished_at": "2026-12-31T21:49:32.582456+00:00",
+      "exit": 0,
+      "attempts": 1,
+      "waiting_before": 0
     }
   ],
-  "last_poetry_success_date": "2026-12-30"
+  "last_poetry_success_date": "2026-12-31"
 }
