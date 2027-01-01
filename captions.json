@@ -1649,5 +1649,20 @@
     "created_time": "2026-12-31T20:58:13+00:00",
     "caption": "Python Project: Number Guessing Game (Part 2/4) - Loop Until You Win\n\nOne guess is no game. Today a while loop keeps asking until you win.\n\nProject series: Number Guessing Game - Part 2 of 4. Next part: Attempt Limit and Hints.\nWatch the parts in order from the project playlist.\n\nChallenge: Add a guess to the list that wins faster and post how many attempts it took. Part 3 adds limits and hints.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonproject #numberguessinggame",
     "model": "prepared"
+  },
+  {
+    "topic": "Beginner project, Number Guessing Game, part 3 of 4: limit the number of attempts, store every guess in a list and give a 'very close' hint using abs()",
+    "pdf_name": "beginner_project_number_guessing_game_part_3_of_4_limit_the_number_of_attempts_store_every_guess_in_a_list_and.pdf",
+    "created_time": "2027-01-01T20:38:46.044264+00:00",
+    "caption": "Python Project: Number Guessing Game (Part 3/4) - Attempt Limit and Hints\n\nOur game is too easy. Today we add an attempt limit and a hint when you're close.\n\nProject series: Number Guessing Game - Part 3 of 4. Next part: Score Board and Levels (Final).\nWatch the parts in order from the project playlist.\n\nChallenge: Change max_attempts to 2 and tell me what the game prints. Part 4 adds a score board.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonproject #numberguessinggame\n",
+    "model": "automated",
+    "order": 166
+  },
+  {
+    "topic": "Beginner project, Number Guessing Game, part 3 of 4: limit the number of attempts, store every guess in a list and give a 'very close' hint using abs()",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2027-01-01T21:08:02+00:00",
+    "caption": "Python Project: Number Guessing Game (Part 3/4) - Attempt Limit and Hints\n\nOur game is too easy. Today we add an attempt limit and a hint when you're close.\n\nProject series: Number Guessing Game - Part 3 of 4. Next part: Score Board and Levels (Final).\nWatch the parts in order from the project playlist.\n\nChallenge: Change max_attempts to 2 and tell me what the game prints. Part 4 adds a score board.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonproject #numberguessinggame",
+    "model": "prepared"
   }
 ]

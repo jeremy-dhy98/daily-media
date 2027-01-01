@@ -635,10 +635,23 @@
       "compress_exit": 0,
       "status": "success",
       "finished_at": "2026-12-31T21:38:43.546965+00:00"
+    },
+    {
+      "order": 166,
+      "uid": "P-guess-3",
+      "title": "Python Project: Number Guessing Game (Part 3/4) - Attempt Limit and Hints",
+      "topic": "Beginner project, Number Guessing Game, part 3 of 4: limit the number of attempts, store every guess in a list and give a 'very close' hint using abs()",
+      "started_at": "2027-01-01T20:38:46.047194+00:00",
+      "tutor_exit": 0,
+      "teaser_exit": 0,
+      "inspector_exit": 0,
+      "compress_exit": 0,
+      "status": "success",
+      "finished_at": "2027-01-01T22:01:50.704723+00:00"
     }
   ],
-  "last_successful_run": "2026-12-31T21:38:43.546965+00:00",
-  "last_processed_order": 167,
+  "last_successful_run": "2027-01-01T22:01:50.704723+00:00",
+  "last_processed_order": 166,
   "legacy_processed_orders": [
     120,
     119,
@@ -685,7 +698,7 @@
     78
   ],
   "schema_version": 3,
-  "next_teaser_number": 17,
+  "next_teaser_number": 18,
   "copy_history": {
     "P-bill-1": [
       {
@@ -814,6 +827,14 @@
         "hook": "One guess is no game. Today a while loop keeps asking until you win.",
         "challenge": "Add a guess to the list that wins faster and post how many attempts it took. Part 3 adds limits and hints."
       }
+    ],
+    "P-guess-3": [
+      {
+        "cycle": 1,
+        "title": "Python Project: Number Guessing Game (Part 3/4) - Attempt Limit and Hints",
+        "hook": "Our game is too easy. Today we add an attempt limit and a hint when you're close.",
+        "challenge": "Change max_attempts to 2 and tell me what the game prints. Part 4 adds a score board."
+      }
     ]
   },
   "processed_uids": [
@@ -875,7 +896,8 @@
     "N-dict-set-comprehension",
     "N-random",
     "P-guess-1",
-    "P-guess-2"
+    "P-guess-2",
+    "P-guess-3"
   ],
   "previous_processed_orders": [
     88,
@@ -963,7 +985,15 @@
       "exit": 0,
       "attempts": 1,
       "waiting_before": 0
+    },
+    {
+      "date": "2027-01-01",
+      "started_at": "2027-01-01T22:01:50.708177+00:00",
+      "finished_at": "2027-01-01T22:08:27.990036+00:00",
+      "exit": 0,
+      "attempts": 1,
+      "waiting_before": 0
     }
   ],
-  "last_poetry_success_date": "2026-12-31"
+  "last_poetry_success_date": "2027-01-01"
 }
