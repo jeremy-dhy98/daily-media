@@ -111,7 +111,7 @@ jobs:
           set -eo pipefail
           latest=$(gh api "repos/$APOD_REPO/actions/artifacts?name=tiktok-bundle&per_page=10" --jq '[.artifacts[] | select(.expired|not)] | sort_by(.created_at) | last | "\(.id) \(.created_at)"')
           read -r id created <<< "$latest"
-          [ "$id" != "null" ] || { echo "::error::No unexpired tiktok-bundle in $APOD_REPO"; exit 1; }
+          [ "$id" != "null" ] || { echo "::warning::No unexpired tiktok-bundle in $APOD_REPO; skipping Manim stories"; exit 0; }
           age=$(( ($(date +%s) - $(date -d "$created" +%s)) / 3600 ))
           echo "Using the APOD bundle from $created (${age} h old)"
           [ "$age" -le 26 ] || echo "::warning::The bundle is ${age} h old: the last APOD run did not package one."
