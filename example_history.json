@@ -31,5 +31,8 @@
   },
   "N-random": {
     "1": "variables/functions: players, prizes, requested_winners, match_seed, die_one, die_two, dice_total, bonus_chance, turn_order, shuffle_return_value; sample values: 'Maya', 'Liam', 'Noah', 'Sofia', 'Ethan', 'Board Game', 'Cafe Mug', 'Sticker Pack'"
+  },
+  "N-str-slicing": {
+    "1": "variables/functions: tracking_code, code_length, last_char_positive, last_char_negative, first_char, first_char_neg, hub_first_letter, hub_last_letter, year_off_by_one, year_correct; sample values: 'ORD-2025-NYC-94', 'RADAR', 'Scanned tracking code:', 'Total characters:', 'Fixed year slice [4:8]:', 'Order prefix [:3]:', 'Box number [13:]:', 'and'"
   }
 }

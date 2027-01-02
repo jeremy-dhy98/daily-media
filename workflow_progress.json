@@ -661,10 +661,23 @@
       "compress_exit": 0,
       "status": "success",
       "finished_at": "2027-01-02T07:50:09.947814+00:00"
+    },
+    {
+      "order": 164,
+      "uid": "N-str-slicing",
+      "title": "Python String Indexing and Slicing: [start:stop:step] Explained",
+      "topic": "Indexing and slicing strings in Python with positive and negative indexes, the start stop step pattern, reversing a string with [::-1] and common off-by-one mistakes",
+      "started_at": "2027-01-02T12:14:54.328269+00:00",
+      "tutor_exit": 0,
+      "teaser_exit": 0,
+      "inspector_exit": 0,
+      "compress_exit": 0,
+      "status": "success",
+      "finished_at": "2027-01-02T14:53:56.243568+00:00"
     }
   ],
-  "last_successful_run": "2027-01-02T07:50:09.947814+00:00",
-  "last_processed_order": 165,
+  "last_successful_run": "2027-01-02T14:53:56.243568+00:00",
+  "last_processed_order": 164,
   "legacy_processed_orders": [
     120,
     119,
@@ -711,7 +724,7 @@
     78
   ],
   "schema_version": 3,
-  "next_teaser_number": 19,
+  "next_teaser_number": 20,
   "copy_history": {
     "P-bill-1": [
       {
@@ -856,6 +869,14 @@
         "hook": "Final part: difficulty levels and a score board for our guessing game.",
         "challenge": "Project complete! Add a 'legend' level from 1 to 500 and share your score board in the comments."
       }
+    ],
+    "N-str-slicing": [
+      {
+        "cycle": 1,
+        "title": "Python String Indexing and Slicing: [start:stop:step] Explained",
+        "hook": "How do you grab the first three letters or reverse a word? String slicing.",
+        "challenge": "What does 'python'[1:4] return? Comment it."
+      }
     ]
   },
   "processed_uids": [
@@ -919,7 +940,8 @@
     "P-guess-1",
     "P-guess-2",
     "P-guess-3",
-    "P-guess-4"
+    "P-guess-4",
+    "N-str-slicing"
   ],
   "previous_processed_orders": [
     88,
@@ -1015,7 +1037,15 @@
       "exit": 0,
       "attempts": 1,
       "waiting_before": 0
+    },
+    {
+      "date": "2027-01-02",
+      "started_at": "2027-01-02T14:53:56.246415+00:00",
+      "finished_at": "2027-01-02T15:11:29.744723+00:00",
+      "exit": 0,
+      "attempts": 1,
+      "waiting_before": 0
     }
   ],
-  "last_poetry_success_date": "2027-01-01"
+  "last_poetry_success_date": "2027-01-02"
 }
