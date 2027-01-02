@@ -6502,11 +6502,11 @@ def render_code_teaser(code: str, width: int = 960, max_lines: int = 4):
              if l.strip() and not l.lstrip().startswith(("#", "import ", "from ", '"""'))][:max_lines]
     if not lines:
         return None
-    lines = [l if len(l) <= 38 else l[:35] + "..." for l in lines]
+    lines = [l if len(l) <= 44 else l[:41] + "..." for l in lines]
     font = None
     for name in ("consolab.ttf", "consola.ttf", "DejaVuSansMono-Bold.ttf"):
         try:
-            font = ImageFont.truetype(name, 40)
+            font = ImageFont.truetype(name, 36)
             break
         except OSError:
             pass
@@ -6561,7 +6561,7 @@ def build_intro_from_template(template_path: str,
     teaser = render_code_teaser(code_snippet) if os.getenv("TUTORIAL_INTRO_CODE", "1") != "0" else None
     if teaser is not None:
         teaser_clip = set_duration_compat(ImageClip(np.array(teaser)), duration)
-        teaser_clip = set_position_compat(teaser_clip, ((width - teaser.width) // 2, title_box_y + title_box_h + 40))
+        teaser_clip = set_position_compat(teaser_clip, ((width - teaser.width) // 2, int(height * 0.07)))
         layers.append(teaser_clip)
 
     if portrait_path and os.path.isfile(portrait_path):
