@@ -50,8 +50,15 @@ def main() -> int:
     terms = _key_terms(req.get("title", ""))
 
     rules = [
-        "hook: ONE sentence, problem-first, at most 140 characters, no greeting, no emoji.",
-        "challenge: ONE sentence, a small task viewers answer in the comments, at most 140 characters.",
+        "hook: ONE sentence that opens on a surprising result or a bug a beginner would hit, at most 140 "
+        "characters, no greeting, no emoji, and nothing that is not true of Python.",
+        "challenge: " + {
+            "guess": "ONE question asking viewers to guess the output of a tiny piece of code written inline, "
+                     "with exactly one correct answer",
+            "bug": "show one short line of code containing exactly one real mistake and ask viewers to spot it",
+            "project": "ONE question asking how viewers would use this lesson in a project of their own",
+        }.get(req.get("ending_style"), "ONE sentence, a small task viewers answer in the comments")
+        + ", at most 140 characters, never using the characters < or >.",
     ]
     if not keep_title:
         rules.insert(0, "title: at most 70 characters, search-style (what a beginner would type into YouTube), "
@@ -91,7 +98,7 @@ def main() -> int:
     challenge = _one_line(data.get("challenge"))
     if 15 <= len(hook) <= 200 and hook.lower() not in seen:
         result["hook"] = hook
-    if 15 <= len(challenge) <= 200 and challenge.lower() not in seen:
+    if 15 <= len(challenge) <= 200 and challenge.lower() not in seen and not re.search(r"[<>]", challenge):
         result["challenge"] = challenge
     if not keep_title:
         title = _one_line(data.get("title"))

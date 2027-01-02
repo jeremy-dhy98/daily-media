@@ -6496,12 +6496,36 @@ def render_centered_link_image(
 # Intro / Outro template builders
 # =========================
 
+def render_code_teaser(code: str, width: int = 960, max_lines: int = 4):
+    """A small dark panel with the first few real lines of the lesson code, or None."""
+    lines = [l.rstrip() for l in (code or "").splitlines()
+             if l.strip() and not l.lstrip().startswith(("#", "import ", "from ", '"""'))][:max_lines]
+    if not lines:
+        return None
+    lines = [l if len(l) <= 38 else l[:35] + "..." for l in lines]
+    font = None
+    for name in ("consolab.ttf", "consola.ttf", "DejaVuSansMono-Bold.ttf"):
+        try:
+            font = ImageFont.truetype(name, 40)
+            break
+        except OSError:
+            pass
+    font = font or ImageFont.load_default()
+    img = Image.new("RGBA", (width, 60 + 56 * len(lines)), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(img)
+    draw.rounded_rectangle((0, 0, width - 1, img.height - 1), radius=28, fill=(13, 17, 23, 235))
+    for i, line in enumerate(lines):
+        draw.text((40, 30 + 56 * i), line, font=font, fill=(230, 237, 243, 255))
+    return img
+
+
 def build_intro_from_template(template_path: str,
                               display_title: str,
                               duration: float = 4.0,
                               portrait_path: str | None = None,
                               width: int = 1080,
-                              height: int = 1920):
+                              height: int = 1920,
+                              code_snippet: str = ""):
     """
     Intro frame based on your provided template image.
     """
@@ -6533,6 +6557,12 @@ def build_intro_from_template(template_path: str,
     title_clip = set_duration_compat(title_clip, duration)
     title_clip = set_position_compat(title_clip, (title_box_x, title_box_y))
     layers.append(title_clip)
+
+    teaser = render_code_teaser(code_snippet) if os.getenv("TUTORIAL_INTRO_CODE", "1") != "0" else None
+    if teaser is not None:
+        teaser_clip = set_duration_compat(ImageClip(np.array(teaser)), duration)
+        teaser_clip = set_position_compat(teaser_clip, ((width - teaser.width) // 2, title_box_y + title_box_h + 40))
+        layers.append(teaser_clip)
 
     if portrait_path and os.path.isfile(portrait_path):
         try:
@@ -6892,6 +6922,7 @@ def create_video_with_fetched_media(tutorial_topic: str,
             display_title=display_title,
             duration=intro_duration,
             portrait_path=creator_portrait_path if os.path.isfile(creator_portrait_path) else None,
+            code_snippet=_practical_code_for_script,
         )
         clips.append(intro_clip)
     except Exception as e:

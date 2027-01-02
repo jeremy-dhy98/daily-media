@@ -256,7 +256,7 @@ def build_carousel_caption(entry: dict) -> str:
         lines += ["Swipe through the steps and try the code yourself.", ""]
     challenge = (entry.get("challenge") or "").strip()
     if challenge:
-        lines += [f"Your turn: {challenge}", ""]
+        lines += [f"{entry.get('ending_label') or 'Your turn'}: {challenge}", ""]
     tags = list(entry.get("hashtags") or ["#codingforfreedom", "#python"])
     for extra in ("#learntocode", "#programming"):
         if extra not in tags:
@@ -307,13 +307,21 @@ def place_meta_sidecar(log: logging.Logger, meta: dict) -> None:
 
 
 # ── fresh wording for repeat cycles ─────────────────────────────────────────
+# The lesson's closing task rotates with the lesson number. Project parts keep their own wording.
+ENDINGS = [("challenge", "Challenge"), ("guess", "Guess the output"),
+           ("bug", "Spot the bug"), ("project", "Your project")]
+
+
 def refresh_copy_for_cycle(log: logging.Logger, entry: dict, tracking: dict) -> dict:
     """
     From cycle 2 on, ask Gemini for a new title, hook and challenge (same lesson, different
     wording).  Project parts keep their title.  Any problem falls back to the original wording.
     """
     cycle = int(tracking.get("cycle", 1))
-    if cycle <= 1 or not REFRESH_SCRIPT.exists():
+    style, label = ENDINGS[0]
+    if not entry.get("series"):
+        style, label = ENDINGS[int(entry.get("order", 0)) % len(ENDINGS)]
+    if (cycle <= 1 and style == "challenge") or not REFRESH_SCRIPT.exists():
         return entry
     previous = (tracking.get("copy_history") or {}).get(entry["uid"], [])
     request = {
@@ -323,6 +331,7 @@ def refresh_copy_for_cycle(log: logging.Logger, entry: dict, tracking: dict) -> 
         "challenge": entry.get("challenge"),
         "previous": previous,
         "keep_title": bool(entry.get("series")),
+        "ending_style": style,
         "series": entry.get("series"),
     }
     try:
@@ -342,10 +351,13 @@ def refresh_copy_for_cycle(log: logging.Logger, entry: dict, tracking: dict) -> 
         return entry
     updated = dict(entry)
     changed = []
-    for field in ("title", "hook", "challenge"):
+    # first time round only the ending changes; the title and hook stay as written
+    for field in (("challenge",) if cycle <= 1 else ("title", "hook", "challenge")):
         if result.get(field):
             updated[field] = result[field]
             changed.append(field)
+    if "challenge" in changed:
+        updated["ending_label"] = label
     log.info("Cycle %d: refreshed %s.", cycle, ", ".join(changed) or "nothing (kept the original wording)")
     return updated
 
@@ -375,7 +387,7 @@ def build_caption(entry: dict) -> str:
 
     challenge = (entry.get("challenge") or "").strip()
     if challenge:
-        lines += [f"Challenge: {challenge}", ""]
+        lines += [f"{entry.get('ending_label') or 'Challenge'}: {challenge}", ""]
 
     lines += [
         f"A new Python lesson every day on {CHANNEL_NAME}. Subscribe so you never miss the next one.",
