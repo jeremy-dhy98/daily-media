@@ -1691,6 +1691,22 @@ def create_text_clip(text, fontsize=34, color="white", size=(1000, None), method
             raise RuntimeError("Failed to create text clip: " + str(e))
 
 # ---------- NEW helper: create paragraph overlay fullframe with per-word highlight ----------
+def short_phrases(words, max_words: int = 6, max_chars: int = 32):
+    """For every spoken word: (the short phrase it belongs to, its position in that phrase)."""
+    groups, group = [], []
+    for word in words:
+        if group and (len(group) >= max_words or len(" ".join(group + [word])) > max_chars):
+            groups.append(group)
+            group = []
+        group.append(word)
+        if word[-1] in ".!?:;," and (word[-1] in ".!?" or len(group) >= 3):
+            groups.append(group)
+            group = []
+    if group:
+        groups.append(group)
+    return [(" ".join(g), i) for g in groups for i in range(len(g))]
+
+
 def create_paragraph_overlay_fullframe(paragraph: str, highlight_word_index: int,
                                       width: int = 1080, height: int = 1920,
                                       box_width: int = 1000, box_padding: int = 24,
@@ -1699,7 +1715,8 @@ def create_paragraph_overlay_fullframe(paragraph: str, highlight_word_index: int
                                       highlight_color: tuple = (255,215,0),
                                       box_color: tuple = (0,0,0,180),
                                       bottom_margin: int = 120,
-                                      crop_to_box: bool = False):
+                                      crop_to_box: bool = False,
+                                      min_lines: int = 0):
     """
     Create a full-frame RGBA ImageClip containing at bottom-center a semi-opaque rounded
     rectangle with the paragraph text wrapped inside. The word at highlight_word_index
@@ -1792,6 +1809,10 @@ def create_paragraph_overlay_fullframe(paragraph: str, highlight_word_index: int
         rect_h = int(chosen_line_height * len(chosen_lines) + 2 * box_padding)
         rect_y0 = rect_y1 - rect_h
 
+    # keep every box the same height, so one-line and two-line phrases line up
+    spare = max(0, min_lines - len(chosen_lines)) * chosen_line_height
+    rect_y0 -= spare
+
     # compute x coords (centered)
     rect_x0 = max(edge_pad, (width - rect_w) // 2)
     rect_x1 = rect_x0 + rect_w
@@ -1804,7 +1825,7 @@ def create_paragraph_overlay_fullframe(paragraph: str, highlight_word_index: int
 
     # draw words line by line, tracking cumulative word indices to find highlight
     word_idx = 0
-    y = rect_y0 + box_padding
+    y = rect_y0 + box_padding + spare // 2
     for line in chosen_lines:
         line_words = re.findall(r"\S+", line)
         total_line_w = 0
@@ -7229,11 +7250,13 @@ def create_video_with_fetched_media(tutorial_topic: str,
 
         word_clips = []
         _ov_xy = None
-        for w_idx in range(num_words):
+        phrases = short_phrases(words)
+        for w_idx in range(len(phrases)):
             try:
                 ov = create_paragraph_overlay_fullframe(
-                    paragraph=para_text,
-                    highlight_word_index=w_idx,
+                    paragraph=phrases[w_idx][0],
+                    highlight_word_index=phrases[w_idx][1],
+                    min_lines=2,
                     width=seg_w,
                     height=seg_h,
                     box_width=desired_box_width,
@@ -7242,7 +7265,7 @@ def create_video_with_fetched_media(tutorial_topic: str,
                     base_text_color=base_text_color,
                     highlight_color=highlight_color,
                     box_color=box_color,
-                    bottom_margin=bottom_margin,
+                    bottom_margin=int(seg_h * 0.25),      # above the app's own buttons and caption
                     crop_to_box=True,
                 )
                 if _ov_xy is None:
