@@ -648,10 +648,23 @@
       "compress_exit": 0,
       "status": "success",
       "finished_at": "2027-01-01T22:01:50.704723+00:00"
+    },
+    {
+      "order": 165,
+      "uid": "P-guess-4",
+      "title": "Python Project: Number Guessing Game (Part 4/4) - Score Board and Levels (Final)",
+      "topic": "Beginner project, Number Guessing Game, part 4 of 4: add difficulty levels with a dictionary, build a score board from a list of attempts and print best, worst and average results",
+      "started_at": "2027-01-02T05:47:27.418090+00:00",
+      "tutor_exit": 0,
+      "teaser_exit": 0,
+      "inspector_exit": 0,
+      "compress_exit": 0,
+      "status": "success",
+      "finished_at": "2027-01-02T07:50:09.947814+00:00"
     }
   ],
-  "last_successful_run": "2027-01-01T22:01:50.704723+00:00",
-  "last_processed_order": 166,
+  "last_successful_run": "2027-01-02T07:50:09.947814+00:00",
+  "last_processed_order": 165,
   "legacy_processed_orders": [
     120,
     119,
@@ -698,7 +711,7 @@
     78
   ],
   "schema_version": 3,
-  "next_teaser_number": 18,
+  "next_teaser_number": 19,
   "copy_history": {
     "P-bill-1": [
       {
@@ -835,6 +848,14 @@
         "hook": "Our game is too easy. Today we add an attempt limit and a hint when you're close.",
         "challenge": "Change max_attempts to 2 and tell me what the game prints. Part 4 adds a score board."
       }
+    ],
+    "P-guess-4": [
+      {
+        "cycle": 1,
+        "title": "Python Project: Number Guessing Game (Part 4/4) - Score Board and Levels (Final)",
+        "hook": "Final part: difficulty levels and a score board for our guessing game.",
+        "challenge": "Project complete! Add a 'legend' level from 1 to 500 and share your score board in the comments."
+      }
     ]
   },
   "processed_uids": [
@@ -897,7 +918,8 @@
     "N-random",
     "P-guess-1",
     "P-guess-2",
-    "P-guess-3"
+    "P-guess-3",
+    "P-guess-4"
   ],
   "previous_processed_orders": [
     88,

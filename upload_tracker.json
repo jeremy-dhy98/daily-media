@@ -22,32 +22,32 @@
     },
     "logo": {
         "url": "https://res.cloudinary.com/dakbuiffu/image/upload/v1789136816/coding_for_freedom/static/logo.jpg",
-        "timestamp": 1798840390.8650293,
+        "timestamp": 1798875509.7705765,
         "source_path": "C:\\Users\\Jeremy\\Desktop\\StellarViewsDaily\\logo.jpg",
-        "mtime": 1798835920.6584678,
+        "mtime": 1798868840.5856383,
         "size": 91870
     },
     "bg2": {
         "url": "https://res.cloudinary.com/dakbuiffu/image/upload/v1786009735/coding_for_freedom/static/bg2.png",
-        "timestamp": 1798840391.6753914,
+        "timestamp": 1798875510.5230696,
         "source_path": "C:\\Users\\Jeremy\\Desktop\\StellarViewsDaily\\bg2.png",
-        "mtime": 1798835920.6546786,
+        "mtime": 1798868840.583445,
         "size": 2054523
     },
     "bg3": {
         "url": "https://res.cloudinary.com/dakbuiffu/image/upload/v1786009741/coding_for_freedom/static/bg3.png",
-        "timestamp": 1798840392.3642666,
+        "timestamp": 1798875511.4167309,
         "source_path": "C:\\Users\\Jeremy\\Desktop\\StellarViewsDaily\\bg3.png",
-        "mtime": 1798835920.6567004,
+        "mtime": 1798868840.5856383,
         "size": 1810252
     },
     "_tutorial_path_v3": true,
     "tiktok_automation": {
-        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1798840537/coding_for_freedom/tiktok_automation.mp4",
-        "timestamp": 1798840539.1244392,
-        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\81_tiktok_ready_tutorial.mp4",
-        "mtime": 1798838196.26062,
-        "size": 47778274
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1798875711/coding_for_freedom/tiktok_automation.mp4",
+        "timestamp": 1798875713.5108728,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\82_tiktok_ready_tutorial.mp4",
+        "mtime": 1798872261.9187043,
+        "size": 62990940
     },
     "youtube_tutorial_008": {
         "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1788961428/coding_for_freedom/tutorials/youtube_tutorial_008.mp4",
@@ -482,5 +482,12 @@
         "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\81_youtube_ready_tutorial.mp4",
         "mtime": 1798840388.2295256,
         "size": 86172269
+    },
+    "youtube_tutorial_082": {
+        "url": "https://res.cloudinary.com/dakbuiffu/video/upload/v1798876204/coding_for_freedom/tutorials/youtube_tutorial_082.mp4",
+        "timestamp": 1798876207.6311429,
+        "source_path": "C:\\Users\\Jeremy\\Desktop\\Yt_Outputs\\82_youtube_ready_tutorial.mp4",
+        "mtime": 1798875507.6416297,
+        "size": 151122421
     }
 }

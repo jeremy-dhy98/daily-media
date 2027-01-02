@@ -1664,5 +1664,20 @@
     "created_time": "2027-01-01T21:08:02+00:00",
     "caption": "Python Project: Number Guessing Game (Part 3/4) - Attempt Limit and Hints\n\nOur game is too easy. Today we add an attempt limit and a hint when you're close.\n\nProject series: Number Guessing Game - Part 3 of 4. Next part: Score Board and Levels (Final).\nWatch the parts in order from the project playlist.\n\nChallenge: Change max_attempts to 2 and tell me what the game prints. Part 4 adds a score board.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonproject #numberguessinggame",
     "model": "prepared"
+  },
+  {
+    "topic": "Beginner project, Number Guessing Game, part 4 of 4: add difficulty levels with a dictionary, build a score board from a list of attempts and print best, worst and average results",
+    "pdf_name": "beginner_project_number_guessing_game_part_4_of_4_add_difficulty_levels_with_a_dictionary_build_a_score_board.pdf",
+    "created_time": "2027-01-02T05:47:27.414041+00:00",
+    "caption": "Python Project: Number Guessing Game (Part 4/4) - Score Board and Levels (Final)\n\nFinal part: difficulty levels and a score board for our guessing game.\n\nProject series: Number Guessing Game - Part 4 of 4. This is the final part - the project is complete!\nWatch the parts in order from the project playlist.\n\nChallenge: Project complete! Add a 'legend' level from 1 to 500 and share your score board in the comments.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonproject #numberguessinggame\n",
+    "model": "automated",
+    "order": 165
+  },
+  {
+    "topic": "Beginner project, Number Guessing Game, part 4 of 4: add difficulty levels with a dictionary, build a score board from a list of attempts and print best, worst and average results",
+    "video_name": "tiktok_tutorial.mp4",
+    "created_time": "2027-01-02T06:31:43+00:00",
+    "caption": "Python Project: Number Guessing Game (Part 4/4) - Score Board and Levels (Final)\n\nFinal part: difficulty levels and a score board for our guessing game.\n\nProject series: Number Guessing Game - Part 4 of 4. This is the final part - the project is complete!\nWatch the parts in order from the project playlist.\n\nChallenge: Project complete! Add a 'legend' level from 1 to 500 and share your score board in the comments.\n\nA new Python lesson every day on CODINGFORFREEDOM. Subscribe so you never miss the next one.\n\n#codingforfreedom #python #pythontutorial #pythonproject #numberguessinggame",
+    "model": "prepared"
   }
 ]
